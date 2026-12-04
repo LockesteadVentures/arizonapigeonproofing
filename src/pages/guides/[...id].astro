@@ -2,6 +2,13 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection, getEntry, render } from "astro:content";
 import GuideCta from "../../components/GuideCta.astro";
+import { Picture } from "astro:assets";
+import { GUIDE_IMAGE_ALTS } from "../../data/guideImageAlts.js";
+
+const guideImages = import.meta.glob<{ default: any }>("../../assets/guides/*.jpg", { eager: true });
+const imageKey = entry.id.replace("/", "--");
+const guideImage = guideImages[`../../assets/guides/${imageKey}.jpg`]?.default;
+const guideAlt = GUIDE_IMAGE_ALTS[entry.id] ?? entry.data.title;
 import PriceBlock from "../../components/PriceBlock.astro";
 
 export async function getStaticPaths() {
@@ -116,6 +123,11 @@ const breadcrumbSchema = hub
   </section>
   <section>
     <div class="wrap narrow article">
+      {guideImage && (
+        <figure class="guide-photo">
+          <Picture src={guideImage} alt={guideAlt} widths={[480, 680, 1020]} sizes="(max-width: 800px) 100vw, 680px" formats={["avif", "webp"]} loading="eager" decoding="async" />
+        </figure>
+      )}
       {ctaVariant && <GuideCta variant={ctaVariant} kind="inline" guideId={entry.id} />}
       <Content />
       {costGuide && (
@@ -141,6 +153,8 @@ const breadcrumbSchema = hub
   .page-hero .breadcrumb a:hover { color: #7fd1d6; }
   .page-hero h1 { font-size: 2rem; margin: 0.6rem 0 0; color: #fbfbf7; max-width: 30ch; }
   .wrap.narrow { max-width: 680px; }
+  .guide-photo { margin: 0 0 1.6rem; }
+  .guide-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
   .article :global(h2) { font-size: 1.3rem; margin: 2rem 0 0.8rem; }
   .article :global(p) { margin: 0.9rem 0; line-height: 1.7; color: var(--text); }
   .article :global(em) { color: var(--text-dim); }
