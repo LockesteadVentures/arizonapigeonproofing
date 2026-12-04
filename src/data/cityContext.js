@@ -70,7 +70,7 @@ export const CITY_CONTEXT = {
     content: {
       "pigeon-proofing-solar-panels": {
         intro:
-          "Oro Valley homeowners tend to notice the problem in late spring, right as nesting season ramps up and droppings start showing up on driveways and patios below the array.",
+          "In Oro Valley, the calls start in late spring, when nesting season hits the single-level rooflines of Sun City Oro Valley and droppings start appearing on Rancho Vistoso driveways and patios below the array.",
         whyItMatters:
           `Oro Valley incorporated in 1974 specifically so residents could set their own rules rather than be annexed by Tucson. Rancho Vistoso, its largest master-planned area, covers over 7,600 acres, and Sun City Oro Valley (formerly Sun City Vistoso) is a Del Webb 55+ community of roughly 2,500 single-level homes built 1987–1995 — the kind of low-slung roofline where a raised array creates an especially easy nesting gap. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">Signs pigeons are already using the space under your panels</a>.`,
         permitNote:
@@ -123,7 +123,7 @@ export const CITY_CONTEXT = {
         intro:
           "Marana's fast growth means a lot of newer solar installs — and newer installs often sit up on taller racking, which pigeons treat as prime real estate.",
         whyItMatters:
-          `Marana incorporated in 1977 and has grown fast since. Dove Mountain, in the Tortolita Mountain foothills, and Gladden Farms, with over 850 acres of parks and trails, are its two largest master-planned communities, both with active HOAs. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">How ground-mounted arrays compare to roof-mounted ones for nesting risk</a> — relevant here given how many newer Marana installs use taller racking.`,
+          `Marana incorporated in 1977 and has grown fast since. Dove Mountain, in the Tortolita Mountain foothills, and Gladden Farms, with over 850 acres of parks and trails, are its two largest master-planned communities, both with active HOAs. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">How ground-mounted arrays compare to roof-mounted ones for nesting risk</a> — relevant here given how many newer Marana installs use taller racking. Active construction and the open farm fields around Gladden Farms and the newer northwest subdivisions mean more grit in the air year-round, and more birds moving between the fields and the rooftops around them.`,
         permitNote:
           `Marana is incorporated, so permits and inspections go through the Town of Marana rather than the county.`,
         removalLocal:
@@ -178,7 +178,7 @@ export const CITY_CONTEXT = {
         permitNote:
           `Sahuarita is incorporated, so permits and inspections go through the Town of Sahuarita rather than the county.`,
         removalLocal:
-          "That applies in Rancho Sahuarita and Quail Creek alike, where the gap under a raised array is exactly what pigeons look for.",
+          "When pigeons have been nesting under an array in Rancho Sahuarita or Quail Creek, we start with the cleanup, not the mesh. Droppings and nesting debris come off the tile roofs first, the area under the panels is sanitized, and only then do we seal the gap, all in the same visit. Sealing over an active nest just traps the mess against the roof, so the removal is what makes the proofing hold.",
         faqs: [
           {
             q: "Is Quail Creek's HOA process different from Rancho Sahuarita's?",
@@ -223,11 +223,13 @@ export const CITY_CONTEXT = {
     content: {
       "pigeon-proofing-solar-panels": {
         intro:
-          "Green Valley homeowners tend to notice the problem in late spring, right as nesting season ramps up and droppings start showing up on driveways and patios below the array.",
+          "Many Green Valley homeowners spend the summer elsewhere, and the pigeons know it. A quiet, empty house with a raised array is an undisturbed nesting site for months, so the first sign of trouble is often what a returning resident finds on the driveway in the fall.",
         whyItMatters:
           `Green Valley itself has never incorporated — it's a cluster of 55+ communities managed largely through Green Valley Recreation's 13 shared facilities rather than a single town government. Canoa Ranch surrounds its own golf club on 480 acres, and Las Campanas, on the community's eastern side, is known for mature landscaping and single-level, retiree-focused homes — exactly the low roofline that makes a raised solar array such an easy nesting spot. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">Signs pigeons have already moved in under your panels</a>.`,
         permitNote:
           `Green Valley is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
+        removalLocal:
+          "Green Valley's seasonal pattern makes removal the main event here. Homes that sit empty through the summer give a flock months of undisturbed occupation, so by the time a resident returns, the space under the array can hold established nests and a deep layer of droppings. In Canoa Ranch, Las Campanas, and the rest of the Green Valley communities, we clear out the nests and accumulated droppings first, sanitize the area underneath, and only then seal the gap with mesh, all in the same visit, so the birds come back to a space that is clean and closed.",
         faqs: [
           {
             q: "Since Green Valley isn't an incorporated town, who handles permits?",
@@ -266,13 +268,13 @@ export const CITY_CONTEXT = {
     content: {
       "pigeon-proofing-solar-panels": {
         intro:
-          "Vail homeowners tend to notice the problem in late spring, right as nesting season ramps up and droppings start showing up on driveways and patios below the array.",
+          "Vail's acreage lots sit right up against preserved desert in Rocking K Ranch and the Del Webb communities, so there are simply more birds around each roof than in a built-out suburb, and a raised array is the best shelter on the lot.",
         whyItMatters:
           `Vail residents have voted down incorporation twice, most recently in 2023, so it stays unincorporated Pima County land even as it's grown fast. Rocking K Ranch, preserving 30% of its native desert in the master plan, and two separate Del Webb 55+ communities (Rancho del Lago and the newer Rocking K location) are driving most of that growth — and the preserved desert acreage right up against the built areas means more birds in the immediate area than a fully built-out suburb. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why pigeons choose the space under a panel in the first place</a>.`,
         permitNote:
           `Vail is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
-          "Rocking K Ranch and the Del Webb communities sit right up against preserved desert, where more birds are nearby, so clearing nests and sealing the gap matters.",
+          "Del Webb at Rancho del Lago's lake and the golf-course water at Rocking K keep a resident flock fed and watered year-round, so nests under Vail arrays tend to be established colonies rather than a pair of birds that showed up last week. That makes cleanup the bigger half of the job here: nests and droppings cleared out, the space sanitized, and then the gap sealed, in one visit.",
         faqs: [
           {
             q: "Do I need HOA approval for bird mesh in Vail?",
@@ -315,7 +317,7 @@ export const CITY_CONTEXT = {
     content: {
       "pigeon-proofing-solar-panels": {
         intro:
-          "Catalina Foothills homeowners tend to notice the problem in late spring, right as nesting season ramps up and droppings start showing up on driveways and patios below the array.",
+          "Custom Foothills homes have larger, more varied roof geometry than a tract subdivision, and that cuts both ways: more sections of array, more sheltered corners, and more places for a nest to establish where it is never visible from the ground.",
         whyItMatters:
           `The Foothills is unincorporated Pima County, but its three best-known guard-gated communities each run their own tight architectural review: La Paloma (856 homes across ten sub-associations, centered on its country club), Ventana Canyon (custom and semi-custom homes against dramatic canyon scenery), and Skyline Country Club. Custom homes here often mean larger, more varied roof geometry — and more places for a nest to tuck in unnoticed. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">Signs pigeons are already using the space under your panels</a>.`,
         permitNote:
@@ -371,10 +373,12 @@ export const CITY_CONTEXT = {
           `South Tucson is its own city — incorporated in 1936 specifically to avoid annexation by Tucson, and still just 1.2 square miles, entirely surrounded by Tucson on all sides. It runs its own mayor, council, police, and fire department despite the small footprint, though it shares Tucson's utilities and schools. Housing here skews older and denser than the master-planned suburbs further out, with less roof variety but tighter eaves — exactly the kind of gap pigeons look for. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why pigeons choose the space under a panel in the first place</a>.`,
         permitNote:
           `South Tucson is incorporated, so permits and inspections go through the City of South Tucson rather than the county.`,
+        removalLocal:
+          "Arrays in South Tucson often sit lower and tighter to the roofline than in the master-planned suburbs, on older, denser homes with snug eaves. That smaller void packs nests and droppings in densely, so removal here is deliberate work: we clear the nesting material and droppings out of the tight space, sanitize the area under the panels, and then fit the mesh to the lower mounting height. Skipping the cleanup and sealing over the mess just traps it against the roof, so the clear-out always comes first.",
         faqs: [
           {
             q: "Does South Tucson's small size mean it doesn't have its own permit process?",
-            a: `It still does — South Tucson has run its own city government since 1940 despite being only 1.2 square miles, so permitting is separate from the City of Tucson even though the two are seamlessly adjacent.`,
+            a: `It still does — South Tucson has run its own city government since 1936 despite being only 1.2 square miles, so permitting is separate from the City of Tucson even though the two are seamlessly adjacent.`,
           },
           {
             q: "Does South Tucson's older housing stock change how mesh gets installed?",
@@ -388,7 +392,7 @@ export const CITY_CONTEXT = {
         whyItMatters:
           `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. South Tucson is its own incorporated city, just 1.2 square miles and entirely surrounded by Tucson, with an older, denser housing stock than the outer suburbs — which means panels here often sit closer to street-level dust and vehicle exhaust residue than in a more spread-out neighborhood. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
         permitNote:
-          `South Tucson has run its own city government since 1940 despite its size, so permitting is separate from the City of Tucson — though a routine cleaning visit doesn't typically require one either way.`,
+          `South Tucson has run its own city government since 1936 despite its size, so permitting is separate from the City of Tucson — though a routine cleaning visit doesn't typically require one either way.`,
         faqs: [
           {
             q: "How often should panels be cleaned in South Tucson?",
@@ -411,7 +415,7 @@ export const CITY_CONTEXT = {
         intro:
           "Bigger lots in Casas Adobes usually mean bigger roofs — and bigger arrays give pigeons more sheltered edge to work with.",
         whyItMatters:
-          `Casas Adobes has stayed unincorporated since developer Sam Nanini began building its original subdivisions in the mid-1950s. Lots here often run over an acre — larger than almost anywhere else in the Tucson area — which usually means bigger roofs and larger panel arrays than a standard suburban lot, and more perimeter for nesting material to collect along. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why array size changes the nesting picture</a>.`,
+          `Casas Adobes has stayed unincorporated since developer Sam Nanini began building its original subdivisions in the mid-1950s. Lots here often run over an acre — larger than almost anywhere else in the Tucson area — which usually means bigger roofs and larger panel arrays than a standard suburban lot, and more perimeter for nesting material to collect along. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why array size changes the nesting picture</a>. Roof variety is the other Casas Adobes factor: Nanini-era 1950s burnt adobe and ranch roofs sit streets away from modern tile, and the mounting hardware spans the same seventy-year range, which is why mesh fit here is measured roof by roof instead of assumed from the neighborhood.`,
         permitNote:
           `Casas Adobes is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
@@ -471,8 +475,8 @@ export const CITY_CONTEXT = {
             a: `It can — older mounting hardware and manufactured-home roof structures sometimes need a slightly different mesh fit than a newer standard subdivision roof, which is exactly why we inspect before quoting rather than pricing blind.`,
           },
           {
-            q: "Is a manufactured home in Flowing Wells more prone to pigeon problems than a standard house?",
-            a: `Not inherently — it comes down to mounting height and gap size rather than construction type, which is why every quote starts with a look at your specific setup. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">What actually draws pigeons to the space under a panel</a>.`,
+            q: "Do you remove pigeons or just install mesh in Flowing Wells?",
+            a: "We do both, in that order. Existing nests and droppings come out first, the area under the panels is sanitized, and then we seal the gap with mesh. Removal without sealing fails because the birds come straight back to a space they already know, and sealing without cleanup leaves the mess trapped against your roof.",
           },
         ],
       },
@@ -509,7 +513,7 @@ export const CITY_CONTEXT = {
         permitNote:
           `Tanque Verde is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
-          "Barns and stables on larger Tanque Verde properties give pigeons more nearby roosting options, so a bigger flock may already be established under the array, which is why nest removal comes first.",
+          "Water is what holds a flock in Tanque Verde. Stock troughs, horse waterers, and Tanque Verde Creek give pigeons everything they need within a short flight of most arrays, so the birds under a panel here are usually established residents, not passersby. Cleanup is the long part of the visit: nests and accumulated droppings come out first, the area is sanitized, and then we seal the gap so the flock has to move on.",
         faqs: [
           {
             q: "Do larger Tanque Verde properties need more mesh than a standard house?",
@@ -554,7 +558,7 @@ export const CITY_CONTEXT = {
 
   "rita-ranch": {
     jurisdiction: { type: "unincorporated", authority: "Pima County" },
-    communities: ["Rita Ranch"],
+    communities: [],
     content: {
       "pigeon-proofing-solar-panels": {
         intro:
@@ -563,6 +567,8 @@ export const CITY_CONTEXT = {
           `Rita Ranch is a roughly 3,000-lot master-planned community developed in the early 1990s on the southeast edge of Tucson, bordering Vail and Corona de Tucson. It's home to a lot of Davis-Monthan Air Force Base families and sits within the Vail School District. The community's relatively uniform housing stock and roof style, built in a single era, means most nesting issues here follow the same pattern from house to house. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">What that typical pattern looks like</a>.`,
         permitNote:
           `Rita Ranch is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
+        removalLocal:
+          "Rita Ranch is home to a lot of Davis-Monthan families, and homes here can sit empty through deployments and long TDYs. An unwatched array gives pigeons months to establish nests unnoticed, so the first job on a return is often a full clear-out: nests and droppings removed, the area under the panels sanitized, and then the gap sealed with mesh in the same visit. Once it is sealed, the array can sit through the next absence without the problem rebuilding.",
         faqs: [
           {
             q: "Does Rita Ranch's HOA have its own architectural review?",
@@ -603,9 +609,11 @@ export const CITY_CONTEXT = {
         intro:
           "Corona de Tucson's rapid growth means a lot of newer solar installs going up every year — and newer racking is exactly the kind of gap pigeons look for first.",
         whyItMatters:
-          `Corona de Tucson has grown explosively — from 813 residents in 2000 to over 9,000 by 2020 — while staying a quiet, rural-feeling community in the Santa Rita Mountain foothills, represented by the Corona de Tucson Community Alliance rather than a town government. That pace of new construction means a steady supply of freshly-installed arrays, which are actually more likely to attract early nesting than an older, weathered roof pigeons have already learned to avoid. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why newer installs are more attractive to nesting pigeons</a>.`,
+          `Corona de Tucson has grown explosively — from 813 residents in 2000 to over 9,000 by 2020 — while staying a quiet, rural-feeling community in the Santa Rita Mountain foothills, represented by the Corona de Tucson Community Alliance rather than a town government. That pace of new construction means a steady supply of freshly-installed arrays, and a new array offers the same clean, undisturbed gap under the panels from day one, which is all a nesting pair is looking for. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why the gap under a new array draws nesting pigeons</a>.`,
         permitNote:
           `Corona de Tucson is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
+        removalLocal:
+          "Most Corona de Tucson arrays are new, on homes in their first years in the Santa Rita foothills, and if birds find the gap before the first nesting season ends, the cleanup is worth doing properly. We remove whatever nesting material and droppings have collected, sanitize the area under the panels, and seal the gap with mesh in the same visit. On a new build the goal is to close the space before a flock treats it as an established site, because clearing out a small start is simpler than clearing out a colony later.",
         faqs: [
           {
             q: "Is Corona de Tucson's rapid growth changing what solar setups look like there?",
@@ -613,7 +621,7 @@ export const CITY_CONTEXT = {
           },
           {
             q: "Should a brand-new Corona de Tucson install get mesh proactively, before pigeons show up?",
-            a: `It's worth considering — mesh installed at move-in is cheaper and less disruptive than removing an established nest later. <a href="/guides/pigeons-and-solar-panels/pigeon-damage-cost/">The real cost difference between prevention and after-the-fact removal</a>.`,
+            a: `It's worth considering. Mesh installed at move-in is a single, straightforward job on a clean array, while waiting means removing an established nest and cleaning up after it before the gap can be sealed. <a href="/guides/pigeons-and-solar-panels/pigeon-damage-cost/">What goes into pigeon damage and cleanup work</a>.`,
           },
         ],
       },
@@ -650,7 +658,7 @@ export const CITY_CONTEXT = {
         permitNote:
           `SaddleBrooke is unincorporated, so permits and inspections go through Pinal County (with architectural review handled separately by the SaddleBrooke Community Association) rather than a local town government.`,
         removalLocal:
-          "The single-level roof style in SaddleBrooke and SaddleBrooke Ranch makes for a shorter, more uniform gap under the array, so most jobs there follow a predictable pattern.",
+          "SaddleBrooke's golf courses and community lakes, in both SaddleBrooke and SaddleBrooke Ranch, keep a resident flock fed and watered on site all year. Nests under arrays here are usually established colonies by the time anyone notices them, which is why removal and sanitizing come first: we clear the nests and droppings out, clean the space under the panels, and then seal the gap in the same visit.",
         faqs: [
           {
             q: "Is SaddleBrooke's HOA architectural review stricter than other 55+ communities?",
@@ -700,6 +708,8 @@ export const CITY_CONTEXT = {
           `Picture Rocks sits about 20 miles northwest of downtown Tucson against Saguaro National Park's Tucson Mountain District — an "Old West ranchette" area of generous lot sizes, quiet desert scenery, and Hohokam petroglyphs in the surrounding hills. The wide spacing between homes doesn't reduce pigeon activity the way it might with some pests; these birds range widely and treat an isolated solar array as reliably as a densely packed subdivision one. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why pigeons choose the space under a panel regardless of how remote it is</a>.`,
         permitNote:
           `Picture Rocks is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
+        removalLocal:
+          "Picture Rocks properties are spread out, with bigger arrays on ranchette lots and desert birds ranging in from open land in every direction. Removal out here means clearing nests and droppings from the full array, sanitizing the space underneath, and sealing the gap in the same visit, even when the nearest neighbor is a quarter mile away. The distance changes the logistics, not the job: a flock that has settled under an isolated array has no reason to leave on its own, so the clear-out has to be complete.",
         faqs: [
           {
             q: "Does being this close to Saguaro National Park affect service in Picture Rocks?",
