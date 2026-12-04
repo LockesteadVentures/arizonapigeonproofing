@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { REGIONS, SERVICES } from "../data/locations.js";
 import { CITY_CONTEXT } from "../data/cityContext.js";
 import PigeonPhoto from "./PigeonPhoto.astro";
+import CleaningPhoto from "./CleaningPhoto.astro";
 import { SERVICE_SEO } from "../lib/seo.js";
 import PriceBlock from "./PriceBlock.astro";
 import { LIVE_CITIES } from "../data/locations.js";
@@ -101,6 +102,7 @@ const breadcrumbSchema = {
         </>
       )}
       {service.slug === "pigeon-proofing-solar-panels" && <PigeonPhoto />}
+      {service.slug === "solar-panel-cleaning" && <CleaningPhoto />}
       {cityContext.communities.length > 0 && (
         <p class="communities-note">
           <strong>Communities we serve in {city.name}:</strong> {cityContext.communities.join(", ")}

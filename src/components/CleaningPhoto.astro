@@ -1,0 +1,36 @@
+---
+// Supporting photo for the solar-panel-cleaning pages (hub + every city page).
+// Describes the scene only -- it is not presented as a completed customer job.
+import { Picture } from "astro:assets";
+import halfPhoto from "../assets/panel-cleaning-half.jpg";
+import techPhoto from "../assets/panel-cleaning-tech.jpg";
+
+const { variant = "half" } = Astro.props;
+const isTech = variant === "tech";
+const photo = isTech ? techPhoto : halfPhoto;
+const alt = isTech
+  ? "A technician in a safety harness washing a rooftop solar array with a water-fed pole brush in Tucson, Arizona"
+  : "One half of a rooftop solar array coated in tan desert dust and monsoon spots, the other half freshly washed and gleaming";
+const caption = isTech
+  ? "A water-fed pole and a soft brush, run from the roof."
+  : "A season of desert dust on the left. Washed clean on the right.";
+---
+
+<figure class="cleaning-photo">
+  <Picture
+    src={photo}
+    alt={alt}
+    widths={[480, 760, 1140]}
+    sizes="(max-width: 800px) 100vw, 760px"
+    formats={["avif", "webp"]}
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>{caption}</figcaption>
+</figure>
+
+<style>
+  .cleaning-photo { margin: 1.6rem 0; }
+  .cleaning-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2.2 / 1; object-fit: cover; object-position: 50% 50%; border-radius: 12px; border: 1px solid var(--border); }
+  .cleaning-photo figcaption { margin-top: 0.55rem; font-size: 0.82rem; color: var(--text-dim); }
+</style>

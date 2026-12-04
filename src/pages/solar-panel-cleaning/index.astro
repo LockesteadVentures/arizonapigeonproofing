@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import LocalStatsBlock from "../../components/LocalStatsBlock.astro";
 import Testimonials from "../../components/Testimonials.astro";
 import FaqSection from "../../components/FaqSection.astro";
+import CleaningPhoto from "../../components/CleaningPhoto.astro";
 import { liveCitiesByRegion, REGIONS } from "../../data/locations.js";
 import { SERVICE_CONTENT } from "../../data/serviceContent.js";
 
@@ -114,6 +115,7 @@ const stats = [
         <h2>Signs your panels need cleaning</h2>
         <p>Dust and monsoon mineral spotting build up gradually, which is exactly why the output loss so often goes unnoticed until it shows up on a bill. A few signs it's time:</p>
       </div>
+      <CleaningPhoto />
       <ul class="signs-list">
         {signs.map((s) => <li>{s}</li>)}
       </ul>
@@ -129,6 +131,7 @@ const stats = [
         <span class="eyebrow">The process</span>
         <h2>How it's done</h2>
       </div>
+      <CleaningPhoto variant="tech" />
       <div class="process-list">
         {methodology.map((step, i) => (
           <div class="process-step">
