@@ -94,6 +94,12 @@ const breadcrumbSchema = {
     <div class="wrap narrow">
       <h2>Why this matters in {city.name}</h2>
       <p set:html={pageContent.whyItMatters} />
+      {service.slug === "solar-panel-cleaning" && (pageContent.roofTypes ?? cityContext.roofTypes) && (
+        <>
+          <h2>Cleaning by {city.name} roof type</h2>
+          <p>{pageContent.roofTypes ?? cityContext.roofTypes}</p>
+        </>
+      )}
       {service.slug === "pigeon-proofing-solar-panels" && <PigeonPhoto />}
       {cityContext.communities.length > 0 && (
         <p class="communities-note">

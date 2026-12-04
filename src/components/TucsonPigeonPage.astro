@@ -34,6 +34,10 @@ const faqs = [
     a: "Most jobs, including removing an existing nest, finish in one visit, usually the same day.",
   },
   {
+    q: "How much does pigeon proofing cost in Tucson?",
+    a: "Most professional proofing jobs in Tucson run $750 to $2,500 depending on roof pitch, setup, and the number of solar panels. The exact quote is based on your specific home, so there is no flat number sight-unseen.",
+  },
+  {
     q: "Will bird mesh void my solar panel warranty?",
     a: `No. The mesh mounts to the panel rails, not the roof or the panels themselves. <a href="/guides/pigeons-and-solar-panels/does-bird-mesh-void-solar-warranty/">See how this holds up across major panel manufacturers' warranty language</a>.`,
   },
@@ -123,20 +127,31 @@ const nearby = [
       </p>
       <div class="process-list">
         {methodology.map((step: any, i: number) => (
-          <div class="process-step">
-            <div class="n">{String(i + 1).padStart(2, "0")}</div>
-            <div>
-              <h3>{step.title}</h3>
-              <p>
-                {step.body}
-                {i === 1 && (
-                  <>
-                    {" "}<a href="/guides/pigeons-and-solar-panels/pigeon-dropping-health-risks/">See what dried droppings can carry</a>.
-                  </>
-                )}
-              </p>
+          <>
+            <div class="process-step">
+              <div class="n">{String(i + 1).padStart(2, "0")}</div>
+              <div>
+                <h3>{step.title}</h3>
+                <p>
+                  {step.body}
+                  {i === 1 && (
+                    <>
+                      {" "}<a href="/guides/pigeons-and-solar-panels/pigeon-dropping-health-risks/">See what dried droppings can carry</a>.
+                    </>
+                  )}
+                </p>
+              </div>
             </div>
-          </div>
+            {i === 2 && (
+              <p>
+                Flat and foam roofs and raised racking change the fit. Many older southwest style homes in Tucson carry
+                their arrays on elevated racks above a flat or foam roof, which leaves a bigger, more open void under the
+                panels than a standard pitched install. On those roofs the crew measures the full perimeter of the raised
+                array, clips the mesh to the raised rails, and seals the larger gap all the way around, so the extra space
+                underneath stays closed off.
+              </p>
+            )}
+          </>
         ))}
       </div>
       <p class="jurisdiction-note">{ctx.permitNote}</p>
