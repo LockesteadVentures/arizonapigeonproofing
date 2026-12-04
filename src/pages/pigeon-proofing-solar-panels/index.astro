@@ -4,6 +4,7 @@ import LocalStatsBlock from "../../components/LocalStatsBlock.astro";
 import Testimonials from "../../components/Testimonials.astro";
 import FaqSection from "../../components/FaqSection.astro";
 import PigeonPhoto from "../../components/PigeonPhoto.astro";
+import ProblemPhoto from "../../components/ProblemPhoto.astro";
 import PriceBlock from "../../components/PriceBlock.astro";
 import { liveCitiesByRegion, REGIONS } from "../../data/locations.js";
 import { SERVICE_CONTENT } from "../../data/serviceContent.js";
@@ -110,7 +111,7 @@ const stats = [
         <h2>Signs you have pigeons nesting under your panels</h2>
         <p>The gap between a raised solar array and the roof is exactly the sheltered, warm spot pigeons look for in Arizona's heat. A few signs it's already happened:</p>
       </div>
-      <PigeonPhoto />
+      <ProblemPhoto />
       <ul class="signs-list">
         {signs.map((s) => <li>{s}</li>)}
       </ul>
@@ -127,6 +128,7 @@ const stats = [
         <h2>How it's done</h2>
         <p>You may see this called solar panel bird mesh, bird netting, or a critter guard. It is the same fix: a barrier along the panel edge that keeps birds out.</p>
       </div>
+      <PigeonPhoto />
       <div class="process-list">
         {methodology.map((step, i) => (
           <div class="process-step">

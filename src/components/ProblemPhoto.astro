@@ -1,0 +1,25 @@
+---
+// The problem photo for the pigeon hub: pigeons nesting under the panel edge.
+// Describes the scene only -- it is not presented as a completed customer job.
+import { Picture } from "astro:assets";
+import problemPhoto from "../assets/pigeons-nesting.jpg";
+---
+
+<figure class="problem-photo">
+  <Picture
+    src={problemPhoto}
+    alt="Three pigeons nesting in the gap under a solar panel edge, with twigs, nesting material and droppings on the terracotta tile"
+    widths={[480, 760, 1140]}
+    sizes="(max-width: 800px) 100vw, 760px"
+    formats={["avif", "webp"]}
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>Nesting in the gap under the panel edge, right against the roof.</figcaption>
+</figure>
+
+<style>
+  .problem-photo { margin: 1.6rem 0; }
+  .problem-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2.2 / 1; object-fit: cover; object-position: 50% 60%; border-radius: 12px; border: 1px solid var(--border); }
+  .problem-photo figcaption { margin-top: 0.55rem; font-size: 0.82rem; color: var(--text-dim); }
+</style>
