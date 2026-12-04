@@ -41,6 +41,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
           <label>
             Address
             <input type="text" name="address" placeholder="e.g. 123 W Calle Real, Oro Valley, AZ 85737" required />
+            <span class="field-note">Your address is only used to route your request and quote the job.</span>
           </label>
           <label>
             What do you need?
@@ -59,6 +60,11 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
           <button type="submit" class="btn amber">Request a Quote</button>
           <p class="form-status" data-state="idle"></p>
         </form>
+        <ul class="trust-strip">
+          <li>Licensed and insured local crew</li>
+          <li>Response within 24 to 48 hours</li>
+          <li>Quote based on your roof: no flat rate, no obligation</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -86,6 +92,9 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   .quote-form button[disabled] { opacity: 0.6; cursor: not-allowed; }
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
   .form-status { font-size: 0.85rem; min-height: 1.2em; }
+  .field-note { font-size: 0.78rem; font-weight: 400; color: var(--text-dim); }
+  .trust-strip { list-style: none; padding: 1.1rem 0 0; margin: 1.1rem 0 0; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 0.45rem; font-size: 0.88rem; color: var(--text-dim); }
+  .trust-strip li::before { content: "\2713  "; color: var(--teal); font-weight: 700; }
   .form-status[data-state="success"] { color: var(--teal); font-weight: 600; }
   .form-status[data-state="error"] { color: var(--amber-dark); font-weight: 600; }
 </style>

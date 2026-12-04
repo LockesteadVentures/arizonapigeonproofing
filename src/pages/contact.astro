@@ -1,5 +1,12 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { REGIONS } from "../data/locations.js";
+
+// Public by design -- the reCAPTCHA site key is meant to ship to the
+// client. Verification (and the real secret) happens in api/quote.ts.
+// Same form as quote.astro, embedded here so contact intent does not
+// have to bounce through a second page to reach it.
+const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
 ---
 
 <BaseLayout
@@ -12,9 +19,59 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <span class="eyebrow">Contact</span>
       <h1>Talk to us</h1>
       <p class="lede">Use the quote form and a local crew will follow up within 24–48 hours.</p>
-      <a href="/quote/" class="btn amber" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"contact_hero"}'>Get a Free Quote</a>
     </div>
   </section>
+  <section>
+    <div class="wrap contact-layout">
+      <div class="next-steps">
+        <h2>What happens next</h2>
+        <p>Send the form below and a local crew follows up within 24 to 48 hours with a quote based on your roof and your array. No obligation, and no pressure to book.</p>
+      </div>
+      <div class="quote-form-box">
+<form class="quote-form" id="quote-form">
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" required />
+          </label>
+          <label>
+            Metro area
+            <select name="metro" required>
+              <option value="" disabled>Select your area…</option>
+              <option value="tucson" selected>{REGIONS.tucson.name}</option>
+            </select>
+          </label>
+          <label>
+            Address
+            <input type="text" name="address" placeholder="e.g. 123 W Calle Real, Oro Valley, AZ 85737" required />
+            <span class="field-note">Your address is only used to route your request and quote the job.</span>
+          </label>
+          <label>
+            What do you need?
+            <select name="service" required>
+              <option value="" disabled selected>Select a service…</option>
+              <option>Pigeon proofing</option>
+              <option>Solar panel cleaning</option>
+              <option>Both</option>
+              <option>Not sure</option>
+            </select>
+          </label>
+          <label class="hp" aria-hidden="true">
+            Company
+            <input type="text" name="company" tabindex="-1" autocomplete="off" />
+          </label>
+          <button type="submit" class="btn amber">Request a Quote</button>
+          <p class="form-status" data-state="idle"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+  {recaptchaSiteKey && (
+    <script is:inline src={`https://www.google.com/recaptcha/api.js?render=${recaptchaSiteKey}`}></script>
+  )}
 </BaseLayout>
 
 <style>
@@ -22,5 +79,171 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   .page-hero .wrap { padding: 3.5rem 1.5rem 4rem; }
   .page-hero .eyebrow { color: #7fd1d6; }
   .page-hero h1 { font-size: 2.3rem; margin: 0.6rem 0 0.9rem; color: #fbfbf7; }
-  .page-hero .lede { font-size: 1.05rem; color: #c9d4d0; max-width: 52ch; margin: 0 0 1.6rem; }
+  .page-hero .lede { font-size: 1.05rem; color: #c9d4d0; max-width: 52ch; margin: 0; }
+  .contact-layout { max-width: 560px; padding: 2.5rem 1.5rem 4rem; }
+  .next-steps { margin-bottom: 1.6rem; }
+  .next-steps h2 { font-size: 1.3rem; margin-bottom: 0.6rem; }
+  .next-steps p { color: var(--text-dim); margin: 0; }
+
+  .quote-form-box { border: 1px solid var(--border); background: var(--surface); border-radius: 12px; padding: 1.5rem 1.6rem; }
+  .quote-form { display: flex; flex-direction: column; gap: 1.1rem; }
+  .quote-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem; font-weight: 600; }
+  .quote-form input, .quote-form select {
+    font: inherit; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--bg); color: var(--text);
+  }
+  .quote-form button { margin-top: 0.4rem; }
+  .quote-form button[disabled] { opacity: 0.6; cursor: not-allowed; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .field-note { font-size: 0.78rem; font-weight: 400; color: var(--text-dim); }
+  .form-status { font-size: 0.85rem; min-height: 1.2em; }
+  .form-status[data-state="success"] { color: var(--teal); font-weight: 600; }
+  .form-status[data-state="error"] { color: var(--amber-dark); font-weight: 600; }
 </style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("#quote-form");
+  const status = form?.querySelector<HTMLParagraphElement>(".form-status");
+  const button = form?.querySelector<HTMLButtonElement>("button[type=submit]");
+
+  // Prefill from whichever city/service page sent someone here (see
+  // CityServicePage.astro's quoteUrl) -- one less thing for them to retype.
+  (function prefillFromQueryParams() {
+    if (!form) return;
+    const params = new URLSearchParams(window.location.search);
+    const metro = params.get("metro");
+    const address = params.get("address");
+    const service = params.get("service");
+
+    if (metro) {
+      const metroField = form.querySelector<HTMLSelectElement>('[name="metro"]');
+      if (metroField && [...metroField.options].some((o) => o.value === metro)) {
+        metroField.value = metro;
+      }
+    }
+    if (address) {
+      const addressField = form.querySelector<HTMLInputElement>('[name="address"]');
+      if (addressField) addressField.value = address;
+    }
+    if (service) {
+      const serviceField = form.querySelector<HTMLSelectElement>('[name="service"]');
+      if (serviceField && [...serviceField.options].some((o) => o.value === service)) {
+        serviceField.value = service;
+      }
+    }
+  })();
+
+  function pushEvent(event: string, params: Record<string, unknown> = {}) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event, page_path: window.location.pathname, ...params });
+  }
+
+  const RECAPTCHA_SITE_KEY = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
+
+  // Resolves to "" (not a rejected promise) whenever reCAPTCHA isn't
+  // configured/loaded, so a missing site key never blocks a real submission --
+  // api/quote.ts treats a missing token the same way when its own secret
+  // key isn't configured yet.
+  function getRecaptchaToken(action: string): Promise<string> {
+    return new Promise((resolve) => {
+      const grecaptcha = (window as any).grecaptcha;
+      if (!RECAPTCHA_SITE_KEY || !grecaptcha) {
+        resolve("");
+        return;
+      }
+      grecaptcha.ready(() => {
+        grecaptcha
+          .execute(RECAPTCHA_SITE_KEY, { action })
+          .then(resolve)
+          .catch(() => resolve(""));
+      });
+    });
+  }
+
+  // GA client id from the _ga cookie ("GA1.1.<id>.<timestamp>" -> "<id>.<timestamp>"),
+  // empty when GA never ran (blocked). Used by api/quote.ts for its server-side
+  // generate_lead fallback.
+  function getGaClientId(): string {
+    const m = document.cookie.match(/(?:^|;\s*)_ga=GA\d\.\d\.(\d+\.\d+)/);
+    return m ? m[1] : "";
+  }
+
+  // True when GTM and the GA4 tag loaded in this browser, i.e. the browser-side
+  // generate_lead event will fire and the server shouldn't report it again.
+  function browserTrackingActive(): boolean {
+    const gtm = (window as any).google_tag_manager;
+    return !!(gtm && gtm["G-VV0HWBDHZZ"]) && !!getGaClientId();
+  }
+
+  let startedForm = false;
+  form?.addEventListener(
+    "focusin",
+    () => {
+      if (startedForm) return;
+      startedForm = true;
+      pushEvent("form_start", { form_name: "quote_request" });
+    },
+    { once: true }
+  );
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!status || !button) return;
+
+    const formData = new FormData(form);
+    const name = String(formData.get("name") ?? "");
+    const phone = String(formData.get("phone") ?? "");
+    const metro = String(formData.get("metro") ?? "");
+    const address = String(formData.get("address") ?? "");
+    const service = String(formData.get("service") ?? "");
+
+    button.disabled = true;
+    status.dataset.state = "idle";
+    status.textContent = "Sending…";
+
+    const recaptchaToken = await getRecaptchaToken("quote_submit");
+    const payload = {
+      name,
+      phone,
+      metro,
+      address,
+      service,
+      company: String(formData.get("company") ?? ""),
+      page: window.location.pathname,
+      recaptchaToken,
+      gaClientId: getGaClientId(),
+      browserTracked: browserTrackingActive(),
+    };
+
+    try {
+      const res = await fetch("/api/quote/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const result = await res.json();
+
+      if (res.ok && result.ok) {
+        status.dataset.state = "success";
+        status.textContent = "Thanks — a local crew will follow up within 24–48 hours.";
+        // Raw lead info is intentional here -- GA4 is the source of truth for
+        // lead data per business decision, not a default. Anyone adding a new
+        // GTM tag later can now read name/phone off the dataLayer too, so
+        // treat that as a live consideration when connecting new tags.
+        pushEvent("generate_lead", { form_name: "quote_request", name, phone, metro, address, service });
+        form.reset();
+        startedForm = false;
+      } else {
+        status.dataset.state = "error";
+        status.textContent = result.error ?? "Something went wrong. Please try again in a moment.";
+        pushEvent("form_error", { form_name: "quote_request", reason: result.error ?? "unknown" });
+      }
+    } catch {
+      status.dataset.state = "error";
+      status.textContent = "Something went wrong. Please try again in a moment.";
+      pushEvent("form_error", { form_name: "quote_request", reason: "network_error" });
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>
