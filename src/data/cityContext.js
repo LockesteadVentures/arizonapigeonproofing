@@ -199,6 +199,8 @@ export const CITY_CONTEXT = {
           `The region's official monsoon season — June 15 through September 30, per the National Weather Service — brings heavy dust ahead of storms and mineral spotting from the rain itself. Sahuarita incorporated in 1994; Rancho Sahuarita (around 18,000 residents) and Quail Creek, a Robson-built 55+ community, are its two largest HOA-governed areas, and both see enough seasonal dust to justify a cleaning on each side of monsoon. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that dust actually costs you in output</a>.`,
         permitNote:
           `Sahuarita is incorporated, so permits and inspections go through the Town of Sahuarita rather than the county — a routine cleaning visit doesn't typically trigger either.`,
+        whyDirty:
+          "Sahuarita sits in the Santa Cruz River valley, and panels here collect more than desert dust. The pecan groves along the river south of town, among the largest in the country, put a fine pollen film on rooftops in spring, and open desert plus farm ground around Rancho Sahuarita and Quail Creek adds windblown dust the rest of the year. Monsoon rain then bakes that mix into mineral spotting as it dries. It builds gradually, so most homeowners notice the output loss on a utility bill before they ever see it on the glass.",
         faqs: [
           {
             q: "How often should panels be cleaned in Sahuarita?",
