@@ -1,5 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { Picture } from "astro:assets";
+import aboutPhoto from "../assets/about-street.jpg";
 ---
 
 <BaseLayout
@@ -16,6 +18,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   </section>
   <section>
     <div class="wrap narrow">
+      <figure class="page-photo">
+          <Picture src={aboutPhoto} alt="A Tucson residential street with rooftop solar arrays, saguaros, and the Santa Catalina mountains at the end of the street" widths={[480, 760, 1140]} sizes="(max-width: 800px) 100vw, 760px" formats={["avif", "webp"]} loading="eager" decoding="async" />
+        </figure>
       <h2>What we do</h2>
       <p>We handle two things, and only two things: pigeon proofing (bird mesh installed around solar arrays) and solar panel cleaning. You tell us your city and what you're seeing, and we match you with a local, licensed, insured crew that handles both — often in the same visit — instead of you having to find, vet, and schedule a contractor yourself.</p>
     </div>
@@ -42,6 +47,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 </BaseLayout>
 
 <style>
+  .page-photo { margin: 0 0 1.6rem; }
+  .page-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
+  
   .page-hero { background: linear-gradient(160deg, #0d1620 0%, #132430 55%, #173247 100%); color: #f2f5f1; }
   .page-hero .wrap { padding: 3.5rem 1.5rem 4rem; }
   .page-hero .eyebrow { color: #7fd1d6; }

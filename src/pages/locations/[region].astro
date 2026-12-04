@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { REGIONS, LIVE_REGIONS, liveCitiesByRegion } from "../../data/locations.js";
+import { Picture } from "astro:assets";
+import tucsonMetroPhoto from "../../assets/tucson-metro.jpg";
 
 const regionKeyBySlug = Object.fromEntries(Object.entries(REGIONS).map(([key, r]) => [r.slug, key]));
 
@@ -29,6 +31,11 @@ const cities = liveCitiesByRegion(regionKey);
   </section>
   <section>
     <div class="wrap narrow">
+      {regionKey === "tucson" && (
+        <figure class="page-photo">
+          <Picture src={tucsonMetroPhoto} alt="A Tucson neighborhood street of homes with rooftop solar arrays and the mountains behind" widths={[480, 760, 1140]} sizes="(max-width: 800px) 100vw, 760px" formats={["avif", "webp"]} loading="eager" decoding="async" />
+        </figure>
+      )}
       <div class="city-grid">
         {cities.map((c) => (
           <div class="city-block">
@@ -52,6 +59,8 @@ const cities = liveCitiesByRegion(regionKey);
   .hub-hero .lede { font-size: 1.05rem; color: #c9d4d0; max-width: 52ch; margin: 0 0 1.6rem; }
 
   .wrap.narrow { max-width: 760px; }
+  .page-photo { margin: 0 0 1.6rem; }
+  .page-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
   .city-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
   .city-block { padding: 1.2rem; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); }
   .city-block h2 { font-size: 1.05rem; margin-bottom: 0.7rem; }

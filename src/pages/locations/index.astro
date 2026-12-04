@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { REGIONS, liveCitiesByRegion } from "../../data/locations.js";
+import { Picture } from "astro:assets";
+import locationsPhoto from "../../assets/locations-vista.jpg";
 ---
 
 <BaseLayout
@@ -17,6 +19,9 @@ import { REGIONS, liveCitiesByRegion } from "../../data/locations.js";
   </section>
   <section>
     <div class="wrap narrow">
+      <figure class="page-photo">
+          <Picture src={locationsPhoto} alt="Rooftop solar arrays across Tucson neighborhoods with the Santa Catalina mountains behind" widths={[480, 760, 1140]} sizes="(max-width: 800px) 100vw, 760px" formats={["avif", "webp"]} loading="eager" decoding="async" />
+        </figure>
       <div class="region-block">
         <h2>{REGIONS.tucson.name}</h2>
         <div class="city-grid">
@@ -45,6 +50,8 @@ import { REGIONS, liveCitiesByRegion } from "../../data/locations.js";
   .hub-hero .lede { font-size: 1.05rem; color: #c9d4d0; max-width: 52ch; margin: 0 0 1.6rem; }
 
   .wrap.narrow { max-width: 760px; }
+  .page-photo { margin: 0 0 1.6rem; }
+  .page-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
   .region-block { margin-bottom: 2.5rem; }
   .region-block h2 { font-size: 1.3rem; margin-bottom: 1rem; }
   .city-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; }

@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { REGIONS } from "../data/locations.js";
+import { Picture } from "astro:assets";
+import contactPhoto from "../assets/contact-home.jpg";
 
 // Public by design -- the reCAPTCHA site key is meant to ship to the
 // client. Verification (and the real secret) happens in api/quote.ts.
@@ -67,6 +69,9 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
           <p class="form-status" data-state="idle"></p>
         </form>
       </div>
+      <figure class="page-photo">
+        <Picture src={contactPhoto} alt="A Tucson stucco home with a rooftop solar array, saguaro and desert landscaping" widths={[480, 560]} sizes="(max-width: 800px) 100vw, 560px" formats={["avif", "webp"]} loading="lazy" decoding="async" />
+      </figure>
     </div>
   </section>
   {recaptchaSiteKey && (
@@ -81,6 +86,8 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   .page-hero h1 { font-size: 2.3rem; margin: 0.6rem 0 0.9rem; color: #fbfbf7; }
   .page-hero .lede { font-size: 1.05rem; color: #c9d4d0; max-width: 52ch; margin: 0; }
   .contact-layout { max-width: 560px; padding: 2.5rem 1.5rem 4rem; }
+  .page-photo { margin: 1.6rem 0 0; }
+  .page-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
   .next-steps { margin-bottom: 1.6rem; }
   .next-steps h2 { font-size: 1.3rem; margin-bottom: 0.6rem; }
   .next-steps p { color: var(--text-dim); margin: 0; }
