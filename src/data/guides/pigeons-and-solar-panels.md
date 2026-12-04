@@ -11,7 +11,7 @@ If you've heard scratching, cooing, or found droppings streaked down your roofli
 
 ## Why pigeons target solar panels in Arizona
 
-Solar panels create the exact microclimate pigeons look for when they're choosing a nest site. The panel sits a few inches above the roof, tilted at an angle, which forms a covered pocket that's shaded from direct sun and roughly ten to twenty degrees cooler than the surrounding roof surface on a 105-degree June afternoon. It's dry, it's out of the wind, and it's high enough off the ground to keep most predators away. From a pigeon's perspective, that's about as close to ideal as it gets in a desert climate.
+Solar panels create the exact microclimate pigeons look for when they're choosing a nest site. The panel sits a few inches above the roof, tilted at an angle, which forms a covered pocket that's shaded from direct sun and noticeably cooler than the roof surface in direct sun on a hot June afternoon. It's dry, it's out of the wind, and it's high enough off the ground to keep most predators away. From a pigeon's perspective, that's about as close to ideal as it gets in a desert climate.
 
 Tucson's rooftop density makes it worse. Pigeons are colony nesters — once one pair sets up under a panel, others tend to follow, especially on arrays that back up to open desert, washes, or other roosting sites nearby. A single panel gap can turn into a multi-nest problem within a season if it's not addressed. Roof-mounted arrays and ground-mounted systems carry different levels of risk here too — see [ground-mounted vs. roof-mounted pigeon risk](/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/) if you're weighing which setup you have or are installing.
 
@@ -72,9 +72,14 @@ Pigeons are one piece of a bigger maintenance picture for Arizona solar owners. 
 
 ## What to do next
 
-If you've already spotted signs of nesting, don't wait on it — the longer a nest sits, the more material and droppings accumulate, and the more it costs to put right. Arizona Pigeon Proofing installs custom-fit stainless mesh on solar arrays across Tucson Metro, removes existing nests before sealing, and can work around HOA requirements on request. Most jobs finish same-day, with before-and-after photos either way.
+Where you go from here depends on what you are actually seeing on your roof:
 
-See the [Pigeon Proofing service page](/pigeon-proofing-solar-panels/) for how the process works, or head straight to [get a quote](/quote/) — a local crew will look at your specific array and give you a flat per-panel rate, usually within 24-48 hours.
+- **Birds are already nesting under your panels.** Start with [how to safely remove a pigeon nest](/guides/pigeons-and-solar-panels/how-to-safely-remove-a-pigeon-nest/). The nest has to come out and the area has to be cleaned before any mesh goes on.
+- **You are not sure which bird you have.** Check [pigeons vs. doves vs. sparrows under solar panels](/guides/pigeons-and-solar-panels/pigeons-vs-doves-vs-sparrows-under-solar-panels/) first. The species changes what you can legally do about an active nest.
+- **You already proofed once and the pigeons came back.** Read [why pigeons keep coming back after proofing](/guides/pigeons-and-solar-panels/pigeons-keep-coming-back-after-proofing/). A failed first attempt usually traces back to a specific gap or shortcut, not bad luck.
+- **No signs of birds yet.** See the [best time of year to bird-proof in Arizona](/guides/pigeons-and-solar-panels/best-time-of-year-to-bird-proof-arizona/) and get mesh on before nesting season turns an empty gap into an occupied one.
+
+Ready to skip ahead? Arizona Pigeon Proofing installs custom-fit stainless mesh on solar arrays across Tucson Metro, removes existing nests before sealing, and can work around HOA requirements on request. Most jobs finish same-day, with before-and-after photos either way. See the [Pigeon Proofing service page](/pigeon-proofing-solar-panels/) for how the process works, or head straight to [get a quote](/quote/) and a local crew will look at your specific array, usually within 24-48 hours.
 
 ## FAQ
 

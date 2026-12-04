@@ -7,6 +7,14 @@ draft: false
 
 The best window to bird-proof solar panels in Arizona is late winter through early spring — roughly February through April — before pigeons start nesting in earnest and before summer heat and monsoon storms make roof work harder. Getting mesh installed before nesting season means you're sealing empty space instead of removing an established nest first, which is faster, cleaner, and cheaper. If you missed that window, fall (after monsoon season winds down) is the next-best option.
 
+| Month | Nesting activity | Roof-work conditions | Verdict |
+|---|---|---|---|
+| Jan-Apr | Low, ramping up toward spring | Mild and dry, full workdays possible | Prime window: proof before nesting starts |
+| May-Jun | Nesting underway | Hot and getting hotter | Workable, but active nests may need removal first |
+| Jul-Sep | Nesting continues | Monsoon storms and extreme heat | Avoid where possible: delays and safety risk |
+| Oct-Nov | Slowing down | Mild again once monsoon ends | Second window: a solid time to proof |
+| Dec | Low | Mild, shorter days | Fine: a good head start on spring |
+
 ## Pigeons don't wait for a convenient season
 
 Pigeons in the Tucson area breed nearly year-round, but activity climbs sharply once the weather warms up in spring. A pair can raise several broods a year, and once they've picked the shaded gap under your panels as a nest site, they tend to come back to it. That's the core problem with waiting: an empty spot under a solar array looks the same in January whether or not pigeons plan to move in come March. Once eggs or chicks are present, removal gets more involved — nests have to be cleared out, the area gets a proper cleaning, and only then can the mesh go on. Doing that same job before any nesting activity starts is simpler on every front: less debris, no birds to relocate, and no need to time the work around a nesting cycle already in progress.
@@ -19,7 +27,7 @@ Timing bird-proofing isn't just about pigeon behavior — the desert climate its
 
 **Monsoon season (roughly July through September) is a bad time for exterior roof work.** Afternoon storms roll in fast, wind gusts pick up loose debris, and a crew working on a roof during a lightning-prone monsoon cell is a safety problem, not just a scheduling inconvenience. Installs scheduled during peak monsoon weeks get rescheduled more often, which slows everyone down.
 
-**Peak summer heat is hard on both people and materials.** A Tucson roof in July can sit well above 150°F on dark shingles or membrane by early afternoon. That's a real safety issue for anyone working up there for hours, and it affects the install itself — adhesives and sealants used to anchor mesh brackets cure differently in extreme heat, and installers have to work around the worst of the afternoon sun rather than through it. None of this makes summer installs impossible, but it does make them slower and less pleasant for everyone involved.
+**Peak summer heat is hard on both people and materials.** A Tucson roof in July can sit well above 150°F on dark shingles or membrane by early afternoon. That's a real safety issue for anyone working up there for hours, and it slows the install itself down: crews start earlier, pace the work around the worst of the afternoon sun, and build in breaks rather than work straight through. None of this makes summer installs impossible, but it does make them slower and less pleasant for everyone involved.
 
 **Late winter into early spring is the sweet spot.** Mild daytime temperatures mean a crew can work a full day without racing the heat. It's dry, with none of the storm-delay risk of monsoon season. And critically, it lands before pigeon nesting activity ramps up for the year — so the mesh is in place before there's anything to remove.
 

@@ -19,6 +19,7 @@ Most bird deterrent advice online is written for open roofs, ledges, or signage,
 | **Plastic spikes** | Low — birds walk around or nest behind them | Poor — plastic gets brittle and UV-yellowed within a couple seasons | Low risk, but rarely placed where nesting actually happens | Low |
 | **Sonic/ultrasonic deterrents** | Low to moderate, short-lived — pigeons habituate quickly | Moderate — housings can hold up, but effectiveness fades regardless | None directly, though some units need power routed near the array | Moderate (plus power/upkeep) |
 | **Visual decoys (fake owls, hawks)** | Low — pigeons habituate within days to a static object | Moderate — most are UV-treated plastic and fade over a season or two | None | Low |
+| **Draped netting** | Low, sags out of position and leaves gaps birds push through | Poor, UV degrades it and monsoon wind works it loose | Can trap birds and debris against the array; blocks cleaning and maintenance access | Low |
 
 ## Stainless mesh fitted to rails
 
@@ -43,6 +44,10 @@ They don't hurt the panel or its warranty, but most units need a power source, m
 ## Visual decoys
 
 Fake owls and hawks rely on birds treating them as an ongoing predator threat. Pigeons figure out fast that a decoy which never moves, never makes a sound, and stays in the same spot isn't a predator. Effectiveness falls off within days to a couple of weeks, and a decoy does nothing to physically block a bird from getting under a panel. It's a deterrent by suggestion, not by barrier — cheap and a common first attempt, but it buys a false sense that the problem is handled while the birds get used to the fake bird.
+
+## Draped netting
+
+Netting is the method most often sold in inexpensive DIY kits: a loose mesh draped over or around the array and held down with clips or pads. It is cheap and easy to buy, which is why so many arrays end up wearing it. In practice it sags, works loose in monsoon wind, and traps leaves and nesting debris against the panels instead of keeping them out. Worse, birds can get tangled in loose netting and end up trapped under the array, which turns a deterrent into a bigger problem than the one it was meant to solve. A large share of the redo jobs we see start with a failed netting install. Netting is a temporary cover, not a fitted barrier, and pigeons treat it that way.
 
 ## The honest bottom line
 
