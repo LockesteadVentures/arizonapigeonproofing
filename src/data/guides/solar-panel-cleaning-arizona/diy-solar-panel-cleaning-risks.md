@@ -13,11 +13,11 @@ Most panel-related injuries have nothing to do with the panels. They're falls. T
 
 ## Scratching the glass you're trying to clean
 
-Solar panels have a thin anti-reflective coating on the glass that helps them absorb more light. It's durable against weather, not against abrasion. Stiff-bristle brushes, kitchen scrub pads, or anything with grit will dull that coating over years of use, and once it's scratched, it doesn't heal. Hard water makes this worse in a sneaky way: mineral deposits that dry on the glass etch into the surface if they're scrubbed at instead of soaked and rinsed clean. A soft, non-abrasive squeegee or a plain hose spray avoids this. A car wash brush from the garage does not.
+Solar panels have a thin anti-reflective coating on the glass that helps them absorb more light. It's durable against weather, not against abrasion. Stiff-bristle brushes, kitchen scrub pads, or anything with grit will dull that coating over years of use, and once it's scratched, it doesn't heal. Hard water makes this worse in a sneaky way: mineral deposits that dry on the glass can bake on and grow harder to remove, especially if they're scrubbed at instead of soaked and rinsed clean. A soft, non-abrasive squeegee or a plain hose spray avoids this. A car wash brush from the garage does not.
 
 ## Thermal shock: cold water, hot Arizona glass
 
-This is the risk most DIY guides skip. Panel surface temperatures in direct Tucson sun regularly climb well above 140°F. Hit that glass with cold hose water and you create a rapid temperature swing across the panel's surface. Tempered glass is built to handle heat, not a sudden shock front between hot glass and cold water. Enough of that stress, especially repeated over seasons, and you get micro-cracking that shows up later as reduced output or a dead cell string, long after the cleaning day itself. The fix is simple: never clean panels in the middle of a Tucson afternoon. Early morning, before the glass has had hours to bake, is the only time of day this is safe to do at all.
+This is the risk most DIY guides skip. Panel surfaces in direct Tucson sun get hot enough to risk thermal shock when cold water hits them. Cold hose water on that glass creates a rapid temperature swing across the panel's surface. Tempered glass is built to handle heat, not a sudden shock front between hot glass and cold water. Enough of that stress, especially repeated over seasons, and you get micro-cracking that shows up later as reduced output or a dead cell string, long after the cleaning day itself. The fix is simple: never clean panels in the middle of a Tucson afternoon. Early morning, before the glass has had hours to bake, is the only time of day this is safe to do at all.
 
 ## Why tap water leaves streaks, and deionized water doesn't
 
@@ -34,12 +34,12 @@ To be fair to the DIY approach: a gentle hose rinse at dawn or dusk, no brush, n
 ## FAQ
 
 **Can I use a pressure washer on solar panels?**
-Most manufacturers advise against it or restrict the pressure and nozzle type. High pressure can force water under panel seals or crack glass, and it often voids the warranty outright.
+Most manufacturers advise against it or restrict the pressure and nozzle type. High pressure can force water under panel seals or crack glass, and damage from it can fall under the warranty's improper-maintenance exclusion.
 
 **Is it safe to clean solar panels myself if I have a single-story roof?**
 It's lower-risk than a steep two-story roof, but the scratching, thermal shock, and streaking risks are the same regardless of roof height.
 
 **How often do solar panels actually need cleaning in Tucson?**
-It depends on dust, pollen season, and proximity to agriculture or unpaved roads, but most Tucson homes benefit from a professional deionized-water clean once or twice a year, with light hose rinses in between if convenient.
+It depends on dust, pollen season, and proximity to agriculture or unpaved roads, but most Tucson homes benefit from a professional deionized-water clean twice a year, timed before and after monsoon, with light hose rinses in between if convenient.
 
 If your panels need more than a light rinse, or you're not sure which category your situation falls into, [Arizona Pigeon Proofing's cleaning service](/solar-panel-cleaning/) uses deionized water and is quick to schedule. You can also [get a quote](/quote/) and we'll tell you honestly whether a DIY rinse would've been enough. The same DIY-versus-pro tradeoff applies to bird proofing — see our [honest look at DIY vs. professional pigeon proofing](/guides/pigeons-and-solar-panels/diy-vs-professional-pigeon-proofing/) if you're weighing that one too, or head back to our [Arizona solar panel cleaning hub](/guides/solar-panel-cleaning-arizona/) for the full picture.

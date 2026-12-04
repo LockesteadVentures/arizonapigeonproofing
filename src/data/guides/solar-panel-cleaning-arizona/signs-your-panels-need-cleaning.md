@@ -34,7 +34,7 @@ When you're ready, our [deionized-water solar panel cleaning](/solar-panel-clean
 ## FAQ
 
 **How often should solar panels be cleaned in Arizona?**
-Most Tucson-area systems benefit from cleaning roughly once a season, with extra attention after a monsoon dust storm. Your actual interval depends on your roof angle, nearby trees, and how much monsoon dust you get in a given year.
+Most Tucson-area systems need cleaning twice a year, timed before monsoon in late spring and after monsoon in early fall, with extra attention after a big dust storm. Arrays near dirt roads, under heavy tree pollen, or tilted at a low angle sometimes need a third visit.
 
 **Can I just check my panels visually to know if they need cleaning?**
 Not reliably. Visual inspection catches obvious grime and streaking, but fine dust and pollen film can cut output noticeably before it's visible from the ground. Comparing your monitoring app's production to the same period last year is a better signal.

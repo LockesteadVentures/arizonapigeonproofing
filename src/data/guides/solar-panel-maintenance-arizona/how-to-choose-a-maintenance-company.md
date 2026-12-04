@@ -5,7 +5,7 @@ publishDate: 2026-08-20
 draft: false
 ---
 
-Look for a company with real Arizona experience, one that uses deionized-water cleaning instead of pressure washing, quotes a flat per-panel rate for your actual array, and can verify its reviews. Bonus points if it handles both cleaning and bird-proofing, since pigeons and dust are usually the same underlying maintenance problem. Get the quote in writing and expect a 24-48 hour turnaround — anything vaguer than that is a signal to keep looking.
+Look for a company with real Arizona experience, one that uses deionized-water cleaning instead of pressure washing, quotes your actual array after looking at it, not a one-size rate over the phone, and can verify its reviews. Bonus points if it handles both cleaning and bird-proofing, since pigeons and dust are usually the same underlying maintenance problem. Get the quote in writing and expect a 24-48 hour turnaround — anything vaguer than that is a signal to keep looking.
 
 That's the short version. Here's what each of those points actually means once you're on the phone with someone.
 
@@ -31,7 +31,7 @@ That doesn't make a single-service company a bad choice. A specialist who only d
 
 ## Get a specific quote, not a range
 
-"$5 to $15 per panel" isn't a quote — it's a guess dressed up as one. A company serious about the work will look at your specific array (panel count, roof pitch, access, how bad the bird situation actually is) and come back with a flat per-panel rate for your job, not a range pulled from a rate card. Hold every estimate to that standard.
+"$5 to $15 per panel" isn't a quote — it's a guess dressed up as one. A company serious about the work will look at your specific array (panel count, roof pitch, access, how bad the bird situation actually is) and come back with a firm quote for your job, not a range pulled from a rate card. Hold every estimate to that standard.
 
 Turnaround matters too. A 24-48 hour window between your first call and a real quote is reasonable and achievable — roughly what a well-run local crew can manage without rushing the assessment. If a company can't say when to expect a number, or keeps pushing the timeline back, that's a scheduling problem now and probably a bigger one later.
 
@@ -41,9 +41,18 @@ Read the reviews for detail, not just star count. A review that mentions a speci
 
 For reference, here's the kind of detail worth looking for: "These guys did an amazing job on our solar panels! Not only did they clean the panels, install the bird proofing off the roof! ... They provided excellent service!! I highly recommend their services!!" That names the actual two-part job, which tells you more than a generic five-star rating with no context.
 
+## Red flags that should end the call
+
+Some answers should close the conversation, not just raise an eyebrow:
+
+- **Pressure washing offered as the standard method.** High-pressure spray can crack glass, loosen seals, and force water into junction boxes. A company that leads with it is not set up for solar work.
+- **No insurance.** Roof work on an expensive electrical system without liability coverage puts the risk on you.
+- **A firm price quoted sight-unseen.** Anyone willing to name a number without knowing your panel count, roof pitch, and access is guessing, and the guess tends to grow on install day.
+- **Netting offered instead of fitted mesh.** Draped netting sags, traps debris, and fails fast. If the bird-proofing plan is netting, keep looking.
+
 ## What to do with this checklist
 
-Whichever company you choose, hold them to these five things: Arizona-specific experience, a deionized-water process, clarity on whether they cover both cleaning and bird-proofing, a flat per-panel quote for your array, and a 24-48 hour response time. If you'd rather skip the vetting process and start with a company built around exactly this standard, [request a quote](/quote/) and a local crew will look at your specific setup, whether the answer turns out to be [bird-proofing](/pigeon-proofing-solar-panels/), [cleaning](/solar-panel-cleaning/), or both. For the full picture on maintaining a system in Arizona's climate, see our [hub guide](/guides/solar-panel-maintenance-arizona/).
+Whichever company you choose, hold them to these five things: Arizona-specific experience, a deionized-water process, clarity on whether they cover both cleaning and bird-proofing, a firm written quote for your array, and a 24-48 hour response time. If you'd rather skip the vetting process and start with a company built around exactly this standard, [request a quote](/quote/) and a local crew will look at your specific setup, whether the answer turns out to be [bird-proofing](/pigeon-proofing-solar-panels/), [cleaning](/solar-panel-cleaning/), or both. For the full picture on maintaining a system in Arizona's climate, see our [hub guide](/guides/solar-panel-maintenance-arizona/).
 
 ## FAQ
 

@@ -9,7 +9,9 @@ Arizona has a state solar-access law that generally stops HOAs from banning sola
 
 ## The basic idea behind the law
 
-Arizona is one of several states with what's often called a "solar rights" or "solar access" statute (commonly referenced as part of A.R.S. Title 33, in the neighborhood of § 33-1816, alongside related solar-easement provisions). The underlying policy goal is simple: homeowners associations shouldn't be able to use architectural control as a backdoor way to keep solar off the neighborhood's rooftops.
+Arizona's solar-access statute is A.R.S. § 33-1816. It provides that a homeowners association may not prohibit the installation or use of a solar energy device, and that any rule the association adopts about the placement of a device must not prevent its installation, impair its functioning, or adversely affect its cost or efficiency. The underlying policy goal is simple: homeowners associations shouldn't be able to use architectural control as a backdoor way to keep solar off the neighborhood's rooftops.
+
+One boundary is worth understanding before you rely on that protection. Section 33-1816 covers the solar energy device itself. Bird mesh is an accessory fitted around the device rather than part of the device, which is why mesh usually lands in architectural-review gray area even though the panels underneath it are protected. The statute gives you strong footing for the array; the mesh still goes through your HOA's normal review process.
 
 In practice, that generally means an HOA cannot:
 

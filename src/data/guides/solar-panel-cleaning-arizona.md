@@ -5,7 +5,7 @@ publishDate: 2026-08-21
 draft: false
 ---
 
-Arizona's combination of dust, wind-blown pollen, and monsoon runoff builds a film on solar panels that cuts their output well before it's visible to the naked eye. Most Tucson-area homeowners need a professional cleaning one to three times a year, more often if the array sits near dirt roads, agricultural fields, or under trees. Rinsing with a garden hose or waiting for rain doesn't solve it — rain alone doesn't reliably clear pollen and fine dust off panel glass, according to research from the National Renewable Energy Laboratory (NREL).
+Arizona's combination of dust, wind-blown pollen, and monsoon runoff builds a film on solar panels that cuts their output well before it's visible to the naked eye. Most Tucson-area homeowners need a professional cleaning twice a year, timed before monsoon in late spring and after monsoon in early fall. Arrays near dirt roads, agricultural fields, or under heavy tree pollen sometimes need a third visit. Rinsing with a garden hose or waiting for rain doesn't solve it — rain alone doesn't reliably clear pollen and fine dust off panel glass, according to research from the National Renewable Energy Laboratory (NREL).
 
 This guide is the overview. If you want the deep dive on a specific piece — how much dust actually costs you in output, whether cleaning voids your warranty, what a job costs in Tucson — we've linked to the detailed page for each below.
 
@@ -35,9 +35,21 @@ There's also the DIY option — a hose and a squeegee on a Saturday morning. It'
 
 ## How often do panels really need cleaning in Arizona?
 
-There's no single number that applies to every roof. A ground-mounted array near a dirt road in Marana accumulates grime faster than a rooftop system in a quiet Catalina Foothills neighborhood, and panel tilt angle changes the math too — see [does tilt angle affect cleaning frequency](/guides/solar-panel-cleaning-arizona/does-panel-tilt-angle-affect-cleaning-frequency/). As a general baseline, most Tucson Metro homeowners land on cleaning once or twice a year — often once before monsoon season builds up dust for the summer storms to redistribute, and once more in fall or winter after pollen season and any late-summer buildup.
+There's no single number that applies to every roof. A ground-mounted array near a dirt road in Marana accumulates grime faster than a rooftop system in a quiet Catalina Foothills neighborhood, and panel tilt angle changes the math too — see [does tilt angle affect cleaning frequency](/guides/solar-panel-cleaning-arizona/does-panel-tilt-angle-affect-cleaning-frequency/). The general rule for Tucson Metro is twice a year: once in late spring, before monsoon season builds up dust for the summer storms to redistribute, and once in early fall, after monsoon ends and the summer's grime is sitting on the glass. Some arrays need a third visit. Panels near dirt roads or active construction, low-tilt arrays that shed dust poorly, and homes under heavy tree pollen are the usual cases.
 
 Seasonal homeowners add another wrinkle. If you're gone for months at a time, dust and pollen keep accumulating with nobody around to notice the slow output drop. We built a schedule specifically for part-time residents and snowbirds — see [seasonal homeowner cleaning schedule](/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/) for a plan you can set and mostly forget.
+
+### The Arizona cleaning calendar at a glance
+
+| When | Why then | Go deeper |
+|---|---|---|
+| Pre-monsoon (May-Jun) | Clear spring dust and pollen before summer storms bake it on | [Monsoon season and your panels](/guides/solar-panel-cleaning-arizona/monsoon-season-solar-panels/) |
+| Post-monsoon (Sep-Oct) | Wash off the mud film and mineral spotting monsoon leaves behind | [Monsoon season and your panels](/guides/solar-panel-cleaning-arizona/monsoon-season-solar-panels/) |
+| Spring pollen (Mar-Apr) | Mesquite and palo verde pollen peaks; heavy-pollen homes can fold this into the pre-monsoon visit | [Dust and pollen output loss](/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/) |
+| Dirt road or unpaved lot | A constant dust load usually means adding a third visit | [Signs your panels need cleaning](/guides/solar-panel-cleaning-arizona/signs-your-panels-need-cleaning/) |
+| Low-tilt array | Shallow angles shed dust and rinse water poorly | [Does tilt angle affect cleaning frequency](/guides/solar-panel-cleaning-arizona/does-panel-tilt-angle-affect-cleaning-frequency/) |
+| Construction nearby | Construction dust is heavier than desert dust and builds up fast | [Construction dust and new-build panels](/guides/solar-panel-cleaning-arizona/construction-dust-new-build-solar-panels/) |
+| Snowbird absence | Panels sit dirty and unmonitored for months at a time | [Seasonal homeowner cleaning schedule](/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/) |
 
 ## Does cleaning affect your warranty?
 
@@ -65,6 +77,6 @@ Not reliably. NREL's research found rain alone does not adequately clear pollen 
 It can be done, but Arizona's hard water, roof heat, and panel fragility all raise the risk compared to cleaning a car or a window. Our [DIY cleaning risks](/guides/solar-panel-cleaning-arizona/diy-solar-panel-cleaning-risks/) page covers where it's reasonable and where it isn't.
 
 **How often should I get my panels professionally cleaned?**
-Most Tucson Metro homeowners do well with once or twice a year, timed around monsoon season and pollen season. See our [seasonal homeowner cleaning schedule](/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/) for specifics.
+Most Tucson Metro homeowners do well with twice a year, timed before monsoon in late spring and after monsoon in early fall, with a third visit if the array sits near dirt roads, active construction, or heavy pollen. See our [seasonal homeowner cleaning schedule](/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/) for specifics.
 
 Ready to get your panels back to full output? [Get a quote](/quote/) and we'll schedule a same-day cleaning around your roof and your schedule.

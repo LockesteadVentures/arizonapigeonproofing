@@ -31,7 +31,7 @@ Both major monitoring ecosystems break production down below the whole-system le
 
 **An even drop across every panel** is what a dust or pollen film looks like — the haze settles roughly evenly, so every panel loses a similar sliver.
 
-**A drop concentrated in one panel, or one string dragging down the panels behind it**, points to something localized — a pile of droppings, a leaf, debris, or new shade blocking one section. Because of how panels in a series string respond to partial shading, a small concentrated patch can pull down an entire string's output, not just the one shaded cell. If the layout view shows one panel or string consistently underperforming while the rest look normal, walk outside and check that specific section. Nine times out of ten you'll find droppings or debris sitting right there.
+**A drop concentrated in one panel, or one string dragging down the panels behind it**, points to something localized — a pile of droppings, a leaf, debris, or new shade blocking one section. Because of how panels in a series string respond to partial shading, a small concentrated patch can pull down an entire string's output, not just the one shaded cell. If the layout view shows one panel or string consistently underperforming while the rest look normal, walk outside and check that specific section. Most of the time, the check turns up droppings or debris rather than a hardware fault.
 
 If instead you see a total dropout on one panel — reading zero, not just low — or the decline showed up overnight rather than over weeks, stop troubleshooting it as a dirt problem. Contact your installer or a licensed electrician. Cleaning a panel with a failed optimizer or a wiring fault won't restore output.
 

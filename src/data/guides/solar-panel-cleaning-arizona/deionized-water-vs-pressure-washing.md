@@ -11,11 +11,11 @@ Here's how the three stack up, and why the method matters more than most homeown
 
 ## The comparison
 
-| Method | Streak/Spot-Free Result | Risk of Physical Damage | Typical Suitability |
-|---|---|---|---|
-| **Deionized (DI) water washing** | Air-dries completely spot-free — no minerals left to deposit as the water evaporates | Low. Applied with soft brushes at low pressure; nothing forces water past seals | Routine professional cleaning for any soil level: dust, pollen, monsoon grime, bird debris |
-| **Pressure washing** | Can look clean immediately after, but tap-water minerals still dry into spots once the surface dries | Higher. Can crack or lift edge seals, drive water into junction boxes, chip glass, or degrade anti-reflective coating | Not recommended for panel surfaces; most manufacturer warranties explicitly exclude it |
-| **Hose-and-squeegee** | Leaves hard-water spots once the water dries, because Tucson tap water is mineral-heavy | Low pressure, but dragging a squeegee over grit can leave fine scratches over time | Fine for a quick rinse of very light dust between real cleanings, not for actual buildup |
+| Method | Streak/Spot-Free Result | Risk of Physical Damage | Typical Suitability | Warranty Exposure |
+|---|---|---|---|---|
+| **Deionized (DI) water washing** | Air-dries completely spot-free — no minerals left to deposit as the water evaporates | Low. Applied with soft brushes at low pressure; nothing forces water past seals | Routine professional cleaning for any soil level: dust, pollen, monsoon grime, bird debris | None when done to manufacturer guidance |
+| **Pressure washing** | Can look clean immediately after, but tap-water minerals still dry into spots once the surface dries | Higher. Can crack or lift edge seals, drive water into junction boxes, chip glass, or degrade anti-reflective coating | Not recommended for panel surfaces; damage from improper cleaning can fall under a manufacturer maintenance exclusion | The method most likely to fall under a manufacturer maintenance exclusion |
+| **Hose-and-squeegee** | Leaves hard-water spots once the water dries, because Tucson tap water is mineral-heavy | Low pressure, but dragging a squeegee over grit can leave fine scratches over time | Fine for a quick rinse of very light dust between real cleanings, not for actual buildup | None |
 
 ## Why deionized water is the one that actually solves the spot problem
 
@@ -25,7 +25,7 @@ Deionized water has been run through an ion-exchange process that strips those m
 
 ## Why pressure washing is the one to be careful with
 
-A pressure washer can blast dust off a panel fast, and that's exactly the problem. Panels aren't a driveway. The edges are sealed with a thin bead of silicone or rubber gasket material that keeps moisture out of the laminate. Concentrated high-pressure spray, especially held close or angled at a seam, can work water past that seal or straight into the junction box on the back of the panel — the exact spot where the electrical connections live. Get moisture in there and you're looking at corrosion or a ground fault down the road, not something you'll notice the same day. Pressure can also chip glass at close range or wear down the anti-reflective coating manufacturers apply to the front surface, which quietly reduces how much light reaches the cells. It's worth reading our breakdown of [DIY solar panel cleaning risks](/guides/solar-panel-cleaning-arizona/diy-solar-panel-cleaning-risks/) before anyone points a pressure washer at a roof-mounted array, and checking whether it affects your coverage on our [does cleaning void your solar warranty](/guides/solar-panel-cleaning-arizona/does-cleaning-void-solar-warranty/) page — most manufacturers spell out pressure washing as an explicit exclusion.
+A pressure washer can blast dust off a panel fast, and that's exactly the problem. Panels aren't a driveway. The edges are sealed with a thin bead of silicone or rubber gasket material that keeps moisture out of the laminate. Concentrated high-pressure spray, especially held close or angled at a seam, can work water past that seal or straight into the junction box on the back of the panel — the exact spot where the electrical connections live. Get moisture in there and you're looking at corrosion or a ground fault down the road, not something you'll notice the same day. Pressure can also chip glass at close range or wear down the anti-reflective coating manufacturers apply to the front surface, which quietly reduces how much light reaches the cells. It's worth reading our breakdown of [DIY solar panel cleaning risks](/guides/solar-panel-cleaning-arizona/diy-solar-panel-cleaning-risks/) before anyone points a pressure washer at a roof-mounted array, and checking whether it affects your coverage on our [does cleaning void your solar warranty](/guides/solar-panel-cleaning-arizona/does-cleaning-void-solar-warranty/) page — manufacturers generally treat damage from improper cleaning as an improper-maintenance exclusion, which is exactly the category pressure washing falls into.
 
 ## Where hose-and-squeegee actually earns its keep
 
