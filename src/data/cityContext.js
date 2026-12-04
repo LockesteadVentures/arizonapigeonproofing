@@ -46,6 +46,8 @@ export const CITY_CONTEXT = {
           `Neither cleaning nor bird mesh typically requires a city permit on its own — cleaning doesn't alter anything structural. HOAs within city limits may still require a quick architectural review, but that applies to mesh installs, not cleaning visits.`,
         whyDirty:
           "Tucson panels pick up grime from several directions at once. Dry, windy spells lift dust off the Santa Cruz and Rillito washes and the open desert lots scattered through older neighborhoods, and mature trees in the central parts of town add a pollen film in spring. When monsoon rain finally arrives, it lands on that layer and dries into hard mineral spotting, because Tucson water runs hard and the rain picks up the dust sitting on the glass. Homes near unpaved roads or active construction see the build-up fastest, but no part of the city is exempt for long.",
+        roofTypes:
+          "Tucson roofs come in three broad types, and each one changes the job. Flat foam and adobe roofs in the central neighborhoods mean careful footing on a surface that cannot take a careless step, and a wash approach that keeps water moving off a flat plane. Tile on the 1970s ranch homes calls for walking the tile correctly so nothing cracks underfoot, and working around the curves where dust collects. Shingle on the newer edge-of-city builds is the most straightforward footing, but the steeper pitches on those homes change how the crew positions and rinses. Same water, same standard, three different visits.",
         faqs: [
           {
             q: "How can I tell if my panels actually need cleaning right now?",
@@ -96,11 +98,11 @@ export const CITY_CONTEXT = {
         intro:
           "Dust and pollen build up fast on Oro Valley rooftops — enough to measurably cut panel output within a few months of the last cleaning.",
         whyItMatters:
-          `Tucson's surrounding terrain doesn't set up Phoenix's dramatic haboobs, but the region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Rancho Vistoso's 7,600+ acres and Sun City Oro Valley's roughly 2,500 single-level homes (built 1987–1995) both sit in the same wash of desert dust, which is why we recommend cleaning on each side of the season regardless of which community you're in. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What dust and pollen actually cost you in output</a>.`,
+          `Oro Valley sits in the foothills directly under the Santa Catalinas, and that position shapes what lands on its rooftops: dust and pollen shed off the mountain front, settling on the master-planned communities below. Rancho Vistoso's 7,600+ acres and Sun City Oro Valley's roughly 2,500 single-level homes (built 1987–1995) both sit in the same wash of desert dust, which is why we recommend cleaning on each side of the season regardless of which community you're in. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What dust and pollen actually cost you in output</a>.`,
         permitNote:
           `Oro Valley is incorporated, so permits and inspections go through the Town of Oro Valley rather than the county — though a routine cleaning visit doesn't typically trigger either.`,
         whyDirty:
-          "Dust in Oro Valley comes in two waves. Heavy dust settles on the glass ahead of monsoon storms, and when the rain arrives it leaves mineral spotting behind as it dries. Rancho Vistoso and Sun City Oro Valley both sit in the same dust, so the schedule is the same whichever community you live in: clean on each side of the season. Pollen adds a film on top of that. Left alone, the build-up trims output quietly, and most homeowners only notice it on a utility bill.",
+          "Oro Valley's signature film is pollen, not dust. Palo verde and mesquite trees across Rancho Vistoso and the desert-edge lots on the community's north and east edges bloom hard in spring, and the fine yellow pollen settles on the glass and holds there. Dust channeled down off the Catalinas adds a second layer, and the two mix into a film that plain rain does not rinse clean. Homes near the desert edge collect the most, because nothing between the open desert and the roofline slows the wind down. By early summer, a panel that looked fine in February can be carrying a full season of bloom.",
         faqs: [
           {
             q: "How often should I clean my solar panels in Oro Valley?",
@@ -147,11 +149,11 @@ export const CITY_CONTEXT = {
         intro:
           "Marana's newer subdivisions often sit closer to open desert and active construction than older Tucson-area neighborhoods, which means more airborne dust settling on panels between cleanings.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — brings heavy dust ahead of storms and mineral spotting from the rain itself. Marana incorporated in 1977 and has grown fast since; Dove Mountain and Gladden Farms, its two largest master-planned communities, both sit near ongoing new-home construction, which kicks up extra dust beyond the seasonal norm. <a href="/guides/solar-panel-cleaning-arizona/construction-dust-new-build-solar-panels/">How construction dust specifically affects new-build panels</a>.`,
+          `Marana is farm country that is also one of the fastest-growing towns in the region, and panels here collect from both directions at once. Marana incorporated in 1977 and has grown fast since; Dove Mountain and Gladden Farms, its two largest master-planned communities, both sit near ongoing new-home construction, which kicks up extra dust beyond the seasonal norm. <a href="/guides/solar-panel-cleaning-arizona/construction-dust-new-build-solar-panels/">How construction dust specifically affects new-build panels</a>.`,
         permitNote:
           `Marana is incorporated, so permits and inspections go through the Town of Marana rather than the county — a routine cleaning visit doesn't typically trigger either.`,
         whyDirty:
-          "Marana has grown fast since incorporating in 1977. Its two largest master-planned communities, Dove Mountain and Gladden Farms, both sit near ongoing new-home construction, which kicks up extra dust beyond the seasonal norm. Monsoon season, June 15 through September 30, adds heavy dust ahead of the storms and mineral spotting as the rain dries. Fresh grading and nearby framing work throw off more particulate than an established neighborhood does, so panels collect more between cleanings. The loss builds slowly and rarely stands out day to day.",
+          "Marana's dust is agricultural as much as it is desert dust. The farm fields along the Santa Cruz plant, work, and harvest on a rotation, and each pass puts fine field dust into the air; the irrigation-district roads that serve those fields are mostly dirt, and traffic on them keeps the dust moving. Ag dust is finer than construction dust and carries organic material with it, so it settles into a film that clings rather than a loose layer that blows off. Neighborhoods downwind of active fields, including parts of Gladden Farms, can collect a visible coating in a single windy week.",
         faqs: [
           {
             q: "How often should I clean my solar panels in Marana?",
@@ -198,7 +200,7 @@ export const CITY_CONTEXT = {
         intro:
           "Sahuarita sits south of Tucson in one of the dustier stretches of the valley, which means panels here often need cleaning slightly more often than closer-in neighborhoods.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — brings heavy dust ahead of storms and mineral spotting from the rain itself. Sahuarita incorporated in 1994; Rancho Sahuarita (around 18,000 residents) and Quail Creek, a Robson-built 55+ community, are its two largest HOA-governed areas, and both see enough seasonal dust to justify a cleaning on each side of monsoon. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that dust actually costs you in output</a>.`,
+          `Sahuarita's master-planned communities spread along the Santa Cruz valley south of Tucson, where open farmland and desert sit close on every side. Sahuarita incorporated in 1994; Rancho Sahuarita (around 18,000 residents) and Quail Creek, a Robson-built 55+ community, are its two largest HOA-governed areas, and both see enough seasonal dust to justify a cleaning on each side of monsoon. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that dust actually costs you in output</a>.`,
         permitNote:
           `Sahuarita is incorporated, so permits and inspections go through the Town of Sahuarita rather than the county — a routine cleaning visit doesn't typically trigger either.`,
         whyDirty:
@@ -209,8 +211,8 @@ export const CITY_CONTEXT = {
             a: `Twice a year for most homes — Quail Creek's single-level rooflines are usually quicker to access than Rancho Sahuarita's larger two-story builds. <a href="/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/">The full seasonal schedule</a>.`,
           },
           {
-            q: "Is Quail Creek's cleaning process any different from Rancho Sahuarita's?",
-            a: `Not in method — the difference is mostly access. Quail Creek's single-level homes are typically faster jobs than Rancho Sahuarita's larger, taller builds.`,
+            q: "Does pecan pollen mean Sahuarita panels need a spring cleaning?",
+            a: "For many homes, yes. The pecan groves along the Santa Cruz put a fine pollen film on rooftops in spring, and shifting one of the two annual visits to late spring clears that film before the summer production peak. The rest of the year, the standard twice-a-year rhythm holds: the shifted spring visit plus one after monsoon season.",
           },
         ],
       },
@@ -245,9 +247,11 @@ export const CITY_CONTEXT = {
         intro:
           "Green Valley's older, retirement-community housing stock tends to have lower, more walkable rooflines than Tucson's newer subdivisions — good news for access, less good news for how fast dust settles at that height.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Green Valley has never incorporated; it's managed largely through Green Valley Recreation's 13 shared facilities, and its two largest communities, Canoa Ranch (built around its own 480-acre golf club) and Las Campanas, both see enough dust turnover each season to justify cleaning on both sides of monsoon. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs you in output</a>.`,
+          `Green Valley is a 55+ community built around golf, and its cleaning calendar turns on the summer storms: monsoon season here runs June 15 to September 30, with dust ahead of the storms and mineral spotting after them. Green Valley has never incorporated; it's managed largely through Green Valley Recreation's 13 shared facilities, and its two largest communities, Canoa Ranch (built around its own 480-acre golf club) and Las Campanas, both see enough dust turnover each season to justify cleaning on both sides of monsoon. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs you in output</a>.`,
         permitNote:
           `Green Valley is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically trigger either.`,
+        whyDirty:
+          "Green Valley panels collect two things most communities never deal with. Homes backing onto the Canoa Ranch and Las Campanas golf courses catch irrigation overspray and turf residue on the wind, a fine, sticky film that plain dust does not leave behind. And a large share of Green Valley homes sit empty for months at a time, panels unwashed and output unmonitored while seasonal residents are away, so whatever settles during monsoon season stays on the glass until someone comes home. By the time the winter residents return, the build-up is a season deep, not a month deep.",
         faqs: [
           {
             q: "How often should panels be cleaned in Green Valley?",
@@ -294,9 +298,11 @@ export const CITY_CONTEXT = {
         intro:
           "Vail's newer subdivisions sit right up against preserved native desert, which means more windblown dust reaching panels than in a fully built-out, paved neighborhood.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Vail has voted down incorporation twice, most recently in 2023; Rocking K Ranch preserves 30% of its native desert in the master plan, and that open desert edge right against the built neighborhoods means more dust exposure than a community with denser, more established landscaping. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that dust actually costs you in output</a>.`,
+          `Vail spreads across the Rincon Valley floor, where the neighborhoods end and open desert begins, sometimes at the same street. Vail has voted down incorporation twice, most recently in 2023; Rocking K Ranch preserves 30% of its native desert in the master plan, and that open desert edge right against the built neighborhoods means more dust exposure than a community with denser, more established landscaping. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that dust actually costs you in output</a>.`,
         permitNote:
           `Vail is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically trigger either.`,
+        whyDirty:
+          "Vail's dirt problem starts at the neighborhood's edge. Lots backing onto Rocking K's preserved desert have open ground right behind the fence line, and undeveloped phase land inside the newer communities means bare dirt sits close to finished homes. Wind moving across the Rincon Valley floor picks that dust up and drops it on the first rooftops it crosses, so edge lots collect noticeably more than interior ones. There is little mature landscaping yet to break the wind, and until the community fills in and greens up, the desert does most of the talking.",
         faqs: [
           {
             q: "How often should panels be cleaned in Vail?",
@@ -343,11 +349,11 @@ export const CITY_CONTEXT = {
         intro:
           "Custom Foothills homes often sit on larger, more exposed lots against the mountains — which means more direct dust and pollen exposure than a denser, tree-lined subdivision closer to the valley floor.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. The Foothills is unincorporated Pima County; La Paloma, Ventana Canyon, and Skyline Country Club are its three best-known guard-gated communities, and their mountain-facing lots tend to catch more windblown dust than homes further down the valley. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
+          `The Foothills sit at elevation against the front of the Santa Catalinas, above the valley floor, and the exposure that comes with that position is the story for panels here. The Foothills is unincorporated Pima County; La Paloma, Ventana Canyon, and Skyline Country Club are its three best-known guard-gated communities, and their mountain-facing lots tend to catch more windblown dust than homes further down the valley. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
         permitNote:
           `Catalina Foothills is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically trigger either.`,
         whyDirty:
-          "The Foothills is unincorporated Pima County, and mountain-facing lots in La Paloma, Ventana Canyon and Skyline Country Club tend to catch more windblown dust than homes further down the valley. Monsoon season, June 15 through September 30, adds heavy dust ahead of the storms and mineral spotting from the rain itself. On exposed lots, that can add up faster than a twice-a-year rhythm assumes. The build-up cuts output gradually, which is why it often goes unnoticed until you check your monitoring app or your utility bill.",
+          "The Foothills get their grime from the mountains themselves. Storm runoff and wind wash dust and pollen down out of the Catalina canyons and across the lots below, and the decomposed granite that covers Foothills driveways, paths, and landscaping grinds into a fine grit that the wind lifts onto rooftops. Pollen loads also run heavier at this elevation near the mountain front, where the desert vegetation is denser than on the valley floor. The result is a gritty, cemented film rather than loose dust, and it builds fastest on the exposed, mountain-facing lots in La Paloma, Ventana Canyon, and Skyline.",
         faqs: [
           {
             q: "How often should I clean my solar panels in Catalina Foothills?",
@@ -390,9 +396,11 @@ export const CITY_CONTEXT = {
         intro:
           "South Tucson's compact, established neighborhoods tend to have lower rooflines than newer subdivisions — easier access for a cleaning crew, but also panels sitting closer to street-level dust and traffic residue.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. South Tucson is its own incorporated city, just 1.2 square miles and entirely surrounded by Tucson, with an older, denser housing stock than the outer suburbs — which means panels here often sit closer to street-level dust and vehicle exhaust residue than in a more spread-out neighborhood. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
+          `South Tucson is the densest patch of the metro: a tight street grid, older homes, and low rooflines inside just 1.2 square miles entirely surrounded by Tucson. South Tucson is its own incorporated city, just 1.2 square miles and entirely surrounded by Tucson, with an older, denser housing stock than the outer suburbs — which means panels here often sit closer to street-level dust and vehicle exhaust residue than in a more spread-out neighborhood. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
         permitNote:
           `South Tucson has run its own city government since 1936 despite its size, so permitting is separate from the City of Tucson — though a routine cleaning visit doesn't typically require one either way.`,
+        whyDirty:
+          "South Tucson's panels sit closer to the street than almost anywhere else we clean. The street grid is dense, the homes are older, and rooflines run low, so traffic residue and road dust settle on glass that is only a story or so above the pavement. Many of these roofs are flat or low-pitch, and a shallow angle holds grime instead of shedding it: dust that would blow or wash off a steep roof just sits and bakes. Add the general dust of a built-up urban neighborhood and panels here film over steadily, in every season.",
         faqs: [
           {
             q: "How often should panels be cleaned in South Tucson?",
@@ -439,7 +447,7 @@ export const CITY_CONTEXT = {
         intro:
           "Larger Casas Adobes lots mean larger arrays — which means more square footage of glass collecting dust between visits.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Casas Adobes has stayed unincorporated since developer Sam Nanini began building its original subdivisions in the mid-1950s, and its acre-plus lots — some of the largest in the Tucson area — typically carry bigger arrays that take longer to clean but also show a more noticeable output recovery afterward. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
+          `Casas Adobes is acre-plus lots and mature landscaping, some of the largest residential parcels in the Tucson area, and its panels sit under big, established desert trees. Casas Adobes has stayed unincorporated since developer Sam Nanini began building its original subdivisions in the mid-1950s, and its acre-plus lots — some of the largest in the Tucson area — typically carry bigger arrays that take longer to clean but also show a more noticeable output recovery afterward. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
         permitNote:
           `Casas Adobes is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically require one either way.`,
         whyDirty:
@@ -447,11 +455,11 @@ export const CITY_CONTEXT = {
         faqs: [
           {
             q: "How often should I clean my solar panels in Casas Adobes?",
-            a: `Twice a year for most homes: once before monsoon season and once after. Heavy dust arrives ahead of the storms, and the rain leaves mineral spotting behind. Larger arrays on bigger Casas Adobes lots are quoted by square footage rather than a flat per-visit rate. <a href="/guides/solar-panel-cleaning-arizona/">See the full cleaning guide</a>.`,
+            a: `Twice a year for most homes: once before monsoon season and once after. Heavy dust arrives ahead of the storms, and the rain leaves mineral spotting behind. On the bigger arrays common on Casas Adobes lots, the crew works the array in sections with deionized water and checks output as they go, so a large system gets the same finish as a small one. <a href="/guides/solar-panel-cleaning-arizona/">See the full cleaning guide</a>.`,
           },
           {
-            q: "Do larger Casas Adobes lots take longer to clean?",
-            a: `Yes, proportionally — a bigger array simply means more glass, so we quote and schedule by array size rather than a flat per-visit price.`,
+            q: "How do I know a cleaning actually recovered output on a large array?",
+            a: "Compare your monitoring app before and after the visit, on similar clear days. A soiled array shows a slow, even dip across all panels, and a good cleaning brings that line back up within a day or two of comparable sun. The crew checks output as part of the visit, so you are not left guessing whether the wash did anything.",
           },
         ],
       },
@@ -484,9 +492,11 @@ export const CITY_CONTEXT = {
         intro:
           "Flowing Wells' mix of decades-old and newer homes means cleaning access varies more block to block here than in a single-era subdivision.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Flowing Wells grew out of a former ranch turned suburb during the mid-century housing boom, and homes here date from every decade since the 1950s — a mix of standard single-family houses and manufactured homes with different roof pitches and mounting setups, which affects how quickly dust collects and how the crew accesses the array. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up costs in output regardless of roof type</a>.`,
+          `Flowing Wells is mixed-era housing all the way down: mid-century houses, later subdivisions, and manufactured homes sharing the same streets. Flowing Wells grew out of a former ranch turned suburb during the mid-century housing boom, and homes here date from every decade since the 1950s — a mix of standard single-family houses and manufactured homes with different roof pitches and mounting setups, which affects how quickly dust collects and how the crew accesses the array. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up costs in output regardless of roof type</a>.`,
         permitNote:
           `Flowing Wells is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically require one either way.`,
+        whyDirty:
+          "Roof pitch is the quiet variable in Flowing Wells. A lot of the housing here, mid-century homes and manufactured homes alike, sits under lower-pitch roofs, and dust behaves differently on a shallow roof: it settles and stays, instead of blowing off or washing down the way it does on a steep pitch. The neighborhood is also mixed-era from street to street, so one block of 1960s ranch homes and the next block of manufactured homes collect dirt at different rates. There is no single cleaning rhythm that fits the whole area, which is why we judge it roof by roof.",
         faqs: [
           {
             q: "How often should panels be cleaned in Flowing Wells?",
@@ -533,11 +543,11 @@ export const CITY_CONTEXT = {
         intro:
           "Unpaved roads and larger acreage are the norm in Tanque Verde — and both mean more dust reaching your panels between cleanings than a paved subdivision sees.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Tanque Verde is horse country, with a working ranching history going back to Tanque Verde Ranch's founding in 1868, and many of its large-acreage properties sit on unpaved or lightly paved roads near Saguaro National Park's Rincon Mountain District — both factors that add dust beyond the seasonal norm. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
+          `On the east side of town, Tanque Verde's large lots run along Tanque Verde Wash, in open country under the Rincon Mountains. Tanque Verde is horse country, with a working ranching history going back to Tanque Verde Ranch's founding in 1868, and many of its large-acreage properties sit on unpaved or lightly paved roads near Saguaro National Park's Rincon Mountain District — both factors that add dust beyond the seasonal norm. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
         permitNote:
           `Tanque Verde is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically require one either way.`,
         whyDirty:
-          "Tanque Verde is horse country, and many large-acreage properties sit on unpaved or lightly paved roads near Saguaro National Park's Rincon Mountain District. That adds dust beyond the seasonal norm. During monsoon season, June 15 through September 30, heavy dust arrives ahead of the storms and the rain leaves mineral spotting behind. Horse-property dust can also add a gritty component, such as hay or arena footing. Together, panels here can collect more between cleanings than panels on a paved street, and the lost output shows up slowly.",
+          "When Tanque Verde Wash runs during monsoon storms, it leaves more than water behind. Storm flow churns up fine silt, and as the wash settles and dries, that silt goes airborne and lands on nearby rooftops as a pale film that coats panels evenly. Horse-property dust adds a grittier component on top of it, hay and arena footing ground fine and carried by the same winds. Together, panels here can collect more between cleanings than panels on a paved street, and the lost output shows up slowly, a little at a time.",
         faqs: [
           {
             q: "How often should I clean my solar panels in Tanque Verde?",
@@ -545,7 +555,7 @@ export const CITY_CONTEXT = {
           },
           {
             q: "Do larger, unpaved-road properties in Tanque Verde need more frequent cleaning?",
-            a: `Generally yes — homes on unpaved roads or larger acreage tend to accumulate dust faster between monsoon and haboob seasons than panels closer to paved, developed streets. <a href="/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/">The full seasonal schedule as a baseline</a>.`,
+            a: `Generally yes — homes on unpaved roads or larger acreage tend to accumulate dust faster over the course of a year than panels closer to paved, developed streets. <a href="/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/">The full seasonal schedule as a baseline</a>.`,
           },
           {
             q: "Does horse-property dust (hay, arena footing) affect panels differently than street dust?",
@@ -584,9 +594,11 @@ export const CITY_CONTEXT = {
         intro:
           "Rita Ranch sits on Tucson's southeast edge, close enough to open desert that dust builds up a bit faster here than in more established, tree-lined parts of the city.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Rita Ranch is a roughly 3,000-lot master-planned community developed in the early 1990s on the southeast edge of Tucson, bordering Vail and Corona de Tucson — an area still close enough to open desert on its outer edges that dust exposure runs a bit higher than in more established, landscaped neighborhoods. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that exposure actually costs in output</a>.`,
+          `Rita Ranch's uniform rooflines make it one of the most predictable cleaning stops in the metro, but its position matters more than its floor plans. Rita Ranch is a roughly 3,000-lot master-planned community developed in the early 1990s on the southeast edge of Tucson, bordering Vail and Corona de Tucson — an area still close enough to open desert on its outer edges that dust exposure runs a bit higher than in more established, landscaped neighborhoods. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that exposure actually costs in output</a>.`,
         permitNote:
           `Rita Ranch is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically require one either way.`,
+        whyDirty:
+          "Rita Ranch is a finished master plan surrounded by unfinished ground. Undeveloped lots inside the community and open desert along its outer edge mean blowing dust reaches most rooftops with no landscaped buffer in between: no mature trees, no greenbelt, just bare dirt upwind. The community's uniform early-1990s rooflines all sit at about the same height and pitch, so the dust lands evenly, street after street. Homes on the desert-facing edge collect the most, but even interior streets see a steady film build between cleanings.",
         faqs: [
           {
             q: "How often should panels be cleaned in Rita Ranch?",
@@ -629,9 +641,11 @@ export const CITY_CONTEXT = {
         intro:
           "Corona de Tucson's rapid, ongoing construction means more dust from grading and new-home building than an established, fully built-out neighborhood.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Corona de Tucson has grown explosively — from 813 residents in 2000 to over 9,000 by 2020 — and that pace of new construction in the Santa Rita Mountain foothills adds fresh grading dust on top of the seasonal norm, especially for homes near an active building phase. <a href="/guides/solar-panel-cleaning-arizona/construction-dust-new-build-solar-panels/">How construction dust specifically affects new-build panels</a>.`,
+          `Corona de Tucson is one of the fastest-growing corners of Pima County, a quiet community in the Santa Rita foothills that has added thousands of homes in two decades. Corona de Tucson has grown explosively — from 813 residents in 2000 to over 9,000 by 2020 — and that pace of new construction in the Santa Rita Mountain foothills adds fresh grading dust on top of the seasonal norm, especially for homes near an active building phase. <a href="/guides/solar-panel-cleaning-arizona/construction-dust-new-build-solar-panels/">How construction dust specifically affects new-build panels</a>.`,
         permitNote:
           `Corona de Tucson is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically require one either way.`,
+        whyDirty:
+          "In Corona de Tucson, what is on your panels depends on which phase of construction you live near. Freshly graded lots throw coarse dust before streets are even paved. Once framing and stucco work starts, the dust gets finer and travels further. A home two streets from the active phase collects a different load than one inside it, and the load changes as the building moves. Until a phase is fully built out and landscaped, its panels are effectively downwind of a job site, which is why cleaning frequency here is set by distance from the work, not just by the calendar.",
         faqs: [
           {
             q: "Is Corona de Tucson's rapid growth changing how often panels need cleaning?",
@@ -678,11 +692,11 @@ export const CITY_CONTEXT = {
         intro:
           "SaddleBrooke's foothill setting near Oracle catches more windblown dust off the Santa Catalinas than a valley-floor subdivision does — and its single-level roofs make quick work of cleaning once we're there.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. SaddleBrooke is a 55+ age-restricted community in the Santa Catalina Mountain foothills near Oracle, developed by Robson Communities, with SaddleBrooke Ranch as a newer, separate age-restricted Robson community nearby — both sit high enough against the mountains to catch extra windblown dust beyond the valley-floor norm. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
+          `SaddleBrooke sits at roughly 3,300 feet against the Santa Catalinas in Pinal County, higher and more exposed than the valley floor, and its summer storm season runs June 15 through September 30, with dust ahead of the storms and mineral spotting after. SaddleBrooke is a 55+ age-restricted community in the Santa Catalina Mountain foothills near Oracle, developed by Robson Communities, with SaddleBrooke Ranch as a newer, separate age-restricted Robson community nearby — both sit high enough against the mountains to catch extra windblown dust beyond the valley-floor norm. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
         permitNote:
           `SaddleBrooke is unincorporated, so permits and inspections go through Pinal County rather than a local town government — a routine cleaning visit doesn't typically require one either way.`,
         whyDirty:
-          "SaddleBrooke and SaddleBrooke Ranch both sit in the Santa Catalina Mountain foothills near Oracle, high enough against the mountains to catch extra windblown dust beyond the valley-floor norm. Add the monsoon season, June 15 through September 30, with heavy dust ahead of the storms and mineral spotting from the rain, and panels pick up a lot between cleanings. Single-level roofs make access simple, but the dust still cuts output gradually and quietly. Most owners only notice the dip after the fact.",
+          "Elevation changes the dirt in SaddleBrooke. At roughly 3,300 feet, overnight dew is more common here than on the valley floor, and dew is what turns dust into a coating: fine dust settles on the glass during the day, dew wets it overnight, and by morning it has cemented into a film that dry brushing and wind do not clear. The cycle repeats nightly through the dusty parts of the year, so the build-up is less a layer of loose dirt than a bonded haze. That is exactly the kind of film a deionized water wash is made for, since it has to be floated off, not swept.",
         faqs: [
           {
             q: "How often should I clean my solar panels in SaddleBrooke?",
@@ -725,13 +739,15 @@ export const CITY_CONTEXT = {
         intro:
           "Picture Rocks' unpaved roads and open desert surroundings mean more dust reaching your panels between visits than a paved subdivision closer to the city.",
         whyItMatters:
-          `The region's official monsoon season — June 15 through September 30, per the National Weather Service — still means heavy dust ahead of storms and mineral spotting from the rain itself. Picture Rocks sits about 20 miles northwest of downtown Tucson against Saguaro National Park's Tucson Mountain District, an "Old West ranchette" area of generous lot sizes and quiet desert scenery — and many of its access roads are unpaved, which adds dust beyond the seasonal norm. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
+          `Picture Rocks is ranchette country, wide lots and unpaved roads against the Tucson Mountains, and the summer pattern here runs from mid-June through September: dust builds ahead of the monsoon storms and the rain leaves mineral spotting behind. Picture Rocks sits about 20 miles northwest of downtown Tucson against Saguaro National Park's Tucson Mountain District, an "Old West ranchette" area of generous lot sizes and quiet desert scenery — and many of its access roads are unpaved, which adds dust beyond the seasonal norm. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What that build-up actually costs in output</a>.`,
         permitNote:
           `Picture Rocks is unincorporated, so permits and inspections go through Pima County rather than a local town government — a routine cleaning visit doesn't typically require one either way.`,
+        whyDirty:
+          "Out in Picture Rocks, the road in front of your house is a dust source all by itself. Many access roads here are unpaved, and every passing vehicle lifts a plume of fine dirt that drifts and settles on the nearest rooftops. Homes fronting a dirt road collect measurably more than homes a street back on pavement, and ranchette lots have no landscaped buffer, no hedges or lawns to catch any of it first. Open desert on the other sides adds windblown dust on top of the road dust, so panels here film over from several directions at once.",
         faqs: [
           {
             q: "How often should panels be cleaned in Picture Rocks?",
-            a: `Twice a year for most homes; unpaved-road properties may benefit from a third visit between monsoon and haboob seasons. <a href="/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/">The full seasonal schedule</a>.`,
+            a: `Twice a year for most homes; unpaved-road properties may benefit from a third visit between monsoon storms. <a href="/guides/solar-panel-cleaning-arizona/seasonal-homeowner-cleaning-schedule/">The full seasonal schedule</a>.`,
           },
           {
             q: "Does being this close to Saguaro National Park affect a cleaning visit?",
