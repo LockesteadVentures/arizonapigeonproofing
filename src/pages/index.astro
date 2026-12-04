@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Testimonials from "../components/Testimonials.astro";
+import LocalStatsBlock from "../components/LocalStatsBlock.astro";
 import FaqSection from "../components/FaqSection.astro";
 import { liveCitiesByRegion } from "../data/locations.js";
 import { Image } from "astro:assets";
@@ -26,6 +27,21 @@ const faqs = [
   {
     q: "Can I get pigeon proofing and cleaning done in the same visit?",
     a: "In most cases, yes — bundling both saves a second trip out to your home, and we'll confirm that when you request a quote.",
+  },
+];
+
+const stats = [
+  {
+    value: "40,000",
+    label: "TEP residential customers with rooftop solar as of 2022, up from about 21,000 in 2018, roughly 9.8% of TEP's 400,000+ home accounts.",
+    source: "Arizona Daily Star / TEP reporting",
+    sourceUrl: "https://tucson.com/news/local/business/tucson-electric-solar-renewable-arizona/article_99783c90-42ee-11ee-a54c-5f3b28d08304.html",
+  },
+  {
+    value: "Jun 15 to Sep 30",
+    label: "Arizona's official monsoon season, fixed by the National Weather Service. Worth clearing nests before it starts, not after.",
+    source: "National Weather Service",
+    sourceUrl: "https://www.weather.gov/",
   },
 ];
 
@@ -132,7 +148,7 @@ const restCities = [
         <h2>Quote to clean roof, three steps.</h2>
       </div>
       <div class="steps">
-        <div class="step"><div class="n">01</div><h3>Tell us what's going on</h3><p>Phone or form — panel type, roof access, and whether you're hearing birds or just losing output.</p></div>
+        <div class="step"><div class="n">01</div><h3>Tell us what's going on</h3><p>Tell us through the quote form: panel type, roof access, and whether you're hearing birds or just losing output.</p></div>
         <div class="step"><div class="n">02</div><h3>We quote and schedule</h3><p>A local crew quotes your specific array, not a flat per-panel rate that ignores your roof.</p></div>
         <div class="step"><div class="n">03</div><h3>Proofed, cleaned, done</h3><p>Most jobs finish same-day. You get before/after photos either way.</p></div>
       </div>
@@ -185,6 +201,12 @@ const restCities = [
   <section>
     <div class="wrap">
       <Testimonials ctaLocation="home_testimonials" />
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <LocalStatsBlock heading="Solar in Tucson, by the numbers" stats={stats} />
     </div>
   </section>
 
