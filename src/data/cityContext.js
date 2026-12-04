@@ -44,6 +44,8 @@ export const CITY_CONTEXT = {
           `Tucson's housing stock is the most varied in the region — century-old adobe, 1970s ranch homes, and new edge-of-city subdivisions — which means roof access, panel tilt, and mounting hardware differ block to block. <a href="/guides/solar-panel-cleaning-arizona/dust-pollen-solar-output-loss-arizona/">What actually causes output loss from dust and pollen build-up</a>.`,
         permitNote:
           `Neither cleaning nor bird mesh typically requires a city permit on its own — cleaning doesn't alter anything structural. HOAs within city limits may still require a quick architectural review, but that applies to mesh installs, not cleaning visits.`,
+        whyDirty:
+          "Tucson panels pick up grime from several directions at once. Dry, windy spells lift dust off the Santa Cruz and Rillito washes and the open desert lots scattered through older neighborhoods, and mature trees in the central parts of town add a pollen film in spring. When monsoon rain finally arrives, it lands on that layer and dries into hard mineral spotting, because Tucson water runs hard and the rain picks up the dust sitting on the glass. Homes near unpaved roads or active construction see the build-up fastest, but no part of the city is exempt for long.",
         faqs: [
           {
             q: "How can I tell if my panels actually need cleaning right now?",
