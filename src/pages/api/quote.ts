@@ -68,6 +68,101 @@ async function sendServerLead(data: QuotePayload): Promise<void> {
   }
 }
 
+// LettrLabs conversion reporting. Every validated lead is also a billable
+// $20 lead for the pay-per-lead program, so report it to LettrLabs as a Lead
+// conversion: LettrLabs matchbacks by name + address + phone to the person a
+// postcard was mailed to and attributes the lead to that campaign. This is
+// the attribution loop for the direct-mail program (calls to the tracking
+// number never reach LettrLabs on their own). Best-effort, exactly like the
+// GA4 fallback above: a LettrLabs failure must never fail the submission,
+// and it stays a no-op until LETTRLABS_API_KEY is set in the Vercel env.
+// The key must be referenced by its literal name (see the REGION_EMAILS
+// note below on Astro env inlining).
+interface LettrLabsAddress {
+  address1: string;
+  city: string;
+  state: string;
+  zipCode: string;
+}
+
+// The form collects one free-text address ("1234 E Main St, Tucson, AZ
+// 85719" when filled in fully). LettrLabs requires Address1, City, State and
+// ZipCode as separate fields, so parse tolerantly; when the parts are not
+// all there, return null and skip the conversion rather than post a record
+// LettrLabs would reject (the lead itself is unaffected either way).
+function parseAddress(raw: string): LettrLabsAddress | null {
+  let rest = raw.replace(/\s+/g, " ").trim();
+
+  const zipMatch = rest.match(/\b(\d{5})(?:-\d{4})?\b/);
+  if (!zipMatch) return null;
+  const zipCode = zipMatch[1];
+  rest = rest.replace(zipMatch[0], " ").replace(/\s+/g, " ").trim();
+
+  let state: string | null = null;
+  const stateMatch = rest.match(/\b(Arizona|AZ)\b/i) ?? rest.match(/,\s*([A-Z]{2})\s*$/);
+  if (stateMatch) {
+    state = stateMatch[1].toLowerCase() === "arizona" ? "AZ" : stateMatch[1].toUpperCase();
+    rest = rest.replace(stateMatch[0], " ").replace(/\s+/g, " ").trim();
+  }
+  if (!state) return null;
+
+  const parts = rest.split(",").map((p) => p.trim()).filter(Boolean);
+  if (parts.length < 2) return null;
+  const city = parts[parts.length - 1];
+  const address1 = parts.slice(0, -1).join(", ");
+  if (!address1 || !city) return null;
+  return { address1, city, state, zipCode };
+}
+
+async function sendLettrLabsConversion(data: QuotePayload, uniqueId: string | undefined): Promise<void> {
+  const apiKey = import.meta.env.LETTRLABS_API_KEY;
+  if (!apiKey || !data.name || !data.address || !data.phone) return;
+
+  const address = parseAddress(data.address);
+  if (!address) {
+    console.error("LettrLabs conversion skipped: could not parse address", data.address);
+    return;
+  }
+
+  const nameParts = data.name.trim().split(/\s+/);
+  const firstName = nameParts[0];
+  const lastName = nameParts.length > 1 ? nameParts.slice(1).join(" ") : null;
+
+  const record = {
+    firstName,
+    lastName,
+    fullName: data.name.trim(),
+    businessName: null,
+    primaryAddress: { ...address, address2: null, country: null },
+    secondaryAddress: null,
+    couponCode: null,
+    primaryPhoneNumber: data.phone,
+    secondaryPhoneNumber: null,
+    primaryEmail: null,
+    secondaryEmail: null,
+    revenue: "$20",
+    type: "Lead",
+    orderId: null,
+    storeId: null,
+    uniqueId: uniqueId ?? null,
+    crmId: null,
+    customerId: null,
+    eventDate: new Date().toISOString(),
+  };
+
+  try {
+    const res = await fetch("https://app.lettrlabs.com/api/v1/conversions", {
+      method: "POST",
+      headers: { "X-API-KEY": apiKey, "Content-Type": "application/json" },
+      body: JSON.stringify([record]),
+      signal: AbortSignal.timeout(2500),
+    });
+    if (!res.ok) console.error("LettrLabs conversion failed", res.status, await res.text());
+  } catch (err) {
+    console.error("LettrLabs conversion error", err);
+  }
+}
+
 const RECAPTCHA_SCORE_THRESHOLD = 0.5;
 
 // Skips verification (rather than hard-failing every submission) until
@@ -213,7 +308,17 @@ export const POST: APIRoute = async ({ request }) => {
     });
   }
 
-  await sendServerLead(data);
+  // The Resend message id doubles as the LettrLabs conversion's uniqueId, so
+  // one delivered lead email maps to exactly one conversion record.
+  let resendId: string | undefined;
+  try {
+    resendId = (await resendResponse.json())?.id;
+  } catch {
+    // Non-JSON success body: the lead still counts, the conversion just
+    // falls back to no uniqueId.
+  }
+
+  await Promise.all([sendServerLead(data), sendLettrLabsConversion(data, resendId)]);
 
   return new Response(JSON.stringify({ ok: true }), { status: 200 });
 };
