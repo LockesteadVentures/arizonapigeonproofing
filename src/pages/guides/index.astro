@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection } from "astro:content";
+import { Picture } from "astro:assets";
+import guidesHero from "../../assets/guides/index.jpg";
 
 const allGuides = await getCollection("guides", ({ data }) => !data.draft);
 // Spokes live at "<hub-id>/<spoke-id>" (nested files under the hub's directory);
@@ -28,6 +30,9 @@ const spokesFor = (hubId: string) =>
   </section>
   <section>
     <div class="wrap narrow">
+      <figure class="guide-photo">
+        <Picture src={guidesHero} alt="Golden-hour light over Tucson rooftops with solar arrays, saguaros and the Catalina mountains" widths={[480, 760, 1140]} sizes="(max-width: 800px) 100vw, 760px" formats={["avif", "webp"]} loading="eager" decoding="async" />
+      </figure>
       {topLevel.length === 0 && <p class="empty-note">No guides published yet — check back soon.</p>}
       <ul class="guide-list">
         {topLevel.map((g) => {
@@ -55,6 +60,8 @@ const spokesFor = (hubId: string) =>
 </BaseLayout>
 
 <style>
+  .guide-photo { margin: 0 0 1.6rem; }
+  .guide-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
   .page-hero { background: linear-gradient(160deg, #0d1620 0%, #132430 55%, #173247 100%); color: #f2f5f1; }
   .page-hero .wrap { padding: 3.5rem 1.5rem 4rem; }
   .page-hero .eyebrow { color: #7fd1d6; }
