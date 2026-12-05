@@ -74,11 +74,13 @@ export const CITY_CONTEXT = {
         intro:
           "In Oro Valley, the calls start in late spring, when nesting season hits the single-level rooflines of Sun City Oro Valley and droppings start appearing on Rancho Vistoso driveways and patios below the array.",
         whyItMatters:
-          `Oro Valley incorporated in 1974 specifically so residents could set their own rules rather than be annexed by Tucson. Rancho Vistoso, its largest master-planned area, covers over 7,600 acres, and Sun City Oro Valley (formerly Sun City Vistoso) is a Del Webb 55+ community of roughly 2,500 single-level homes built 1987–1995 — the kind of low-slung roofline where a raised array creates an especially easy nesting gap. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">Signs pigeons are already using the space under your panels</a>.`,
+          `Oro Valley incorporated in 1974 specifically so residents could set their own rules rather than be annexed by Tucson. Rancho Vistoso, its largest master-planned area, covers over 7,600 acres, and Sun City Oro Valley (formerly Sun City Vistoso) is a Del Webb 55+ community of roughly 2,500 single-level homes built 1987–1995 — the kind of low-slung roofline where a raised array creates an especially easy nesting gap. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">Signs pigeons are already using the space under your panels</a>. The town also sits between two wash corridors, the Canada del Oro Wash and Big Wash, and pigeons travel those corridors between water, roost sites, and feeding areas in the desert edge neighborhoods. Homes that back to open desert or a wash in Rancho Vistoso, and the neighborhoods along Tangerine Road, tend to see birds arrive earlier in the season than interior streets, because a raised array is one of the first sheltered roosts on the route. If your roof backs to open space, treat the first droppings on the patio as an early warning, not a one off event.`,
         permitNote:
           `Oro Valley is incorporated, so permits and inspections go through the Town of Oro Valley rather than the county.`,
         removalLocal:
-          "In Sun City Oro Valley, where single-level rooflines make a raised array an easy nesting gap, we clear the space first and then seal it.",
+          "In Sun City Oro Valley, where single-level rooflines make a raised array an easy nesting gap, we clear the space first and then seal it. Droppings that wash off the roof during monsoon rain often land on the driveways and patios below the array, so the cleanup covers the staining under the eave line as well, and we photograph the cleared underside before the mesh goes on.",
+        proofingLocal:
+          "Most Oro Valley arrays sit on tile or foam roofs over single story homes, and the two roof types change the job. On tile, the mesh has to follow the tile profile at the eave edge so birds cannot slip in through the curved gaps the tile leaves open. On foam and flat sections, common on patio covers and garage roofs in Sun City Oro Valley, the gap under a raised array is wider and easier to enter, so the full perimeter gets checked, including the short sides homeowners rarely see from the ground. Desert edge lots add one more factor: nesting material packed against wiring is the main reason we clear and inspect the full underside before any mesh goes on, rather than sealing over what is already there.",
         faqs: [
           {
             q: "Does Rancho Vistoso or Sun City Oro Valley require HOA approval for bird mesh?",
@@ -91,6 +93,14 @@ export const CITY_CONTEXT = {
           {
             q: "Do you remove pigeons or just install mesh in Oro Valley?",
             a: "We remove existing nests and droppings, then seal the gap with mesh so pigeons cannot return.",
+          },
+          {
+            q: "When do pigeons nest under panels in Oro Valley?",
+            a: "Pigeons can breed through most of the year in southern Arizona, with the heaviest nesting from spring into early summer. Proofing in late winter, before the spring peak, usually means no active nests to clear and a simpler install. If birds are already under the array, we remove the nests first and then seal the gap in the same visit.",
+          },
+          {
+            q: "Will bird mesh be visible from the street in Rancho Vistoso?",
+            a: "The mesh mounts to the panel frame and sits in the shadow line under the array, so from street level it is hard to spot. That low profile is why most Oro Valley HOA reviews treat it as a minor submittal rather than a design change. We can supply the spec sheet your association asks for.",
           },
         ],
       },
