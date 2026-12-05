@@ -130,6 +130,12 @@ const breadcrumbSchema = {
           </p>
         </>
       )}
+      {pageContent.proofingLocal && service.slug === "pigeon-proofing-solar-panels" && (
+        <>
+          <h2>Roof and neighborhood patterns in {city.name}</h2>
+          <p>{pageContent.proofingLocal}</p>
+        </>
+      )}
     </div>
   </section>
 
