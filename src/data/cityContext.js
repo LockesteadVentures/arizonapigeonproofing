@@ -135,11 +135,13 @@ export const CITY_CONTEXT = {
         intro:
           "Marana's fast growth means a lot of newer solar installs — and newer installs often sit up on taller racking, which pigeons treat as prime real estate.",
         whyItMatters:
-          `Marana incorporated in 1977 and has grown fast since. Dove Mountain, in the Tortolita Mountain foothills, and Gladden Farms, with over 850 acres of parks and trails, are its two largest master-planned communities, both with active HOAs. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">How ground-mounted arrays compare to roof-mounted ones for nesting risk</a> — relevant here given how many newer Marana installs use taller racking. Active construction and the open farm fields around Gladden Farms and the newer northwest subdivisions mean more grit in the air year-round, and more birds moving between the fields and the rooftops around them.`,
+          `Marana incorporated in 1977 and has grown fast since. Dove Mountain, in the Tortolita Mountain foothills, and Gladden Farms, with over 850 acres of parks and trails, are its two largest master-planned communities, both with active HOAs. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">How ground-mounted arrays compare to roof-mounted ones for nesting risk</a> — relevant here given how many newer Marana installs use taller racking. Active construction and the open farm fields around Gladden Farms and the newer northwest subdivisions mean more grit in the air year-round, and more birds moving between the fields and the rooftops around them. Marana also sits on the Santa Cruz River floodplain, and the river corridor, the farm fields, and the newer rooftops form a single circuit for local pigeons: feed in the fields, water along the river, roost and nest on the nearest sheltered roof. Homes in Gladden Farms sit closest to that circuit, while Dove Mountain homes trade the fields for desert edge roosting along the Tortolita foothills. Either way, a raised array is usually the most sheltered nesting spot on the street, which is why one unproofed home often draws birds that later spread to neighboring roofs.`,
         permitNote:
           `Marana is incorporated, so permits and inspections go through the Town of Marana rather than the county.`,
         removalLocal:
-          "Many newer Dove Mountain and Gladden Farms installs use taller racking, so we check the full gap under the array before sealing it.",
+          "Many newer Dove Mountain and Gladden Farms installs use taller racking, so we check the full gap under the array before sealing it. Nesting material in a deep cavity can sit against the wiring runs, so clearing comes before any mesh is fitted, and the underside is photographed once it is clean.",
+        proofingLocal:
+          "Newer Marana construction changes the install in two ways. First, taller racking on recent installs leaves a deeper cavity under the array, deep enough for multiple nests side by side, so the underside gets a full inspection and clearing before mesh, not a spot check. Second, many Dove Mountain and Gladden Farms roofs are concrete tile, and the mesh has to be fitted to the tile profile at every edge so no curved tile gap is left open. Homes still surrounded by active construction phases see one extra pressure: grading and framing work keeps birds moving, and a finished roof next to an active phase is often the first quiet roost they find. If your street is still building out, earlier proofing is cheaper than proofing after the first nesting season.",
         faqs: [
           {
             q: "Do Dove Mountain and Gladden Farms have different HOA rules for solar equipment?",
@@ -152,6 +154,14 @@ export const CITY_CONTEXT = {
           {
             q: "Do you remove pigeons or just install mesh in Marana?",
             a: "We remove existing nests and droppings, then seal the gap with mesh so pigeons cannot return.",
+          },
+          {
+            q: "Should I proof a new Marana home before pigeons show up?",
+            a: "Yes, if the home is in an active building phase or backs to farm fields or open desert. Proofing a clean array is a simpler job than removing nests and droppings first, and new phases in Gladden Farms and Dove Mountain draw displaced birds as construction moves through. The mesh goes on the panel frame, so it can be fitted at any point after the array is installed.",
+          },
+          {
+            q: "Do the farm fields around Marana really bring more pigeons to rooftops?",
+            a: "They do. Fields give pigeons a steady food source, and the Santa Cruz River corridor gives them water, so local flocks are larger than in a built out neighborhood. Rooftops near the fields, including parts of Gladden Farms, are the nearest raised shelter, which is why nesting calls cluster there.",
           },
         ],
       },
