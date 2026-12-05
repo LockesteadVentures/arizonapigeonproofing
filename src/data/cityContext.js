@@ -196,11 +196,13 @@ export const CITY_CONTEXT = {
         intro:
           "Sahuarita's mix of family subdivisions and age-restricted communities means we see two very different nesting patterns here — and both point to the same fix.",
         whyItMatters:
-          `Sahuarita incorporated in 1994 and is one of the youngest towns in southern Arizona. Rancho Sahuarita, its original master-planned community, now has around 18,000 residents, and Quail Creek, a Robson-built 55+ community within town limits, adds a second HOA-governed pocket with its own architectural rules. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why the gap under a raised array is exactly what pigeons look for</a>.`,
+          `Sahuarita incorporated in 1994 and is one of the youngest towns in southern Arizona. Rancho Sahuarita, its original master-planned community, now has around 18,000 residents, and Quail Creek, a Robson-built 55+ community within town limits, adds a second HOA-governed pocket with its own architectural rules. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why the gap under a raised array is exactly what pigeons look for</a>. Sahuarita also hands pigeons the full triangle of food, water, and shelter within a short flight. Sahuarita Lake, the man-made lake at the center of Rancho Sahuarita, draws birds year-round; the pecan groves along the Santa Cruz River south of town are a standing food source; and the town's newer subdivisions offer street after street of identical tile roofs with raised arrays. Where those three overlap, which is most of Rancho Sahuarita and the streets around the lake, pigeon pressure is not a matter of if a flock finds an array but how early in the season it happens.`,
         permitNote:
           `Sahuarita is incorporated, so permits and inspections go through the Town of Sahuarita rather than the county.`,
         removalLocal:
           "When pigeons have been nesting under an array in Rancho Sahuarita or Quail Creek, we start with the cleanup, not the mesh. Droppings and nesting debris come off the tile roofs first, the area under the panels is sanitized, and only then do we seal the gap, all in the same visit. Sealing over an active nest just traps the mess against the roof, so the removal is what makes the proofing hold.",
+        proofingLocal:
+          "Most Sahuarita arrays sit on the same construction: single-story or two-story tract homes with concrete tile roofs and a standard raised racking gap, repeated across whole subdivisions in Rancho Sahuarita, Madera Highlands, and Quail Creek. That uniformity cuts both ways. The install itself is predictable, with the mesh following the tile profile around the full perimeter, but a flock working a street treats every identical roof as an option, so one unproofed array on a block tends to collect the birds the proofed roofs turned away. In Quail Creek, where rooflines sit low and arrays are easy to see from the street, the mesh still sits in the shadow line under the panels and stays hard to spot from the ground.",
         faqs: [
           {
             q: "Is Quail Creek's HOA process different from Rancho Sahuarita's?",
@@ -213,6 +215,14 @@ export const CITY_CONTEXT = {
           {
             q: "Do you remove pigeons or just install mesh in Sahuarita?",
             a: "We remove existing nests and droppings, then seal the gap with mesh so pigeons cannot return.",
+          },
+          {
+            q: "Does living near Sahuarita Lake make pigeons worse?",
+            a: "Streets near the lake see steadier pressure, because the lake gives a flock water and open ground within a short flight of hundreds of similar roofs. Mesh does not change the lake; it removes your roof from the list of places that flock can nest, which is the half of the equation a homeowner controls.",
+          },
+          {
+            q: "Our Rancho Sahuarita home is a newer build. Is proofing worth it this early?",
+            a: "New arrays get found quickly in Sahuarita, often within the first nesting season or two, because the surrounding subdivisions already hold established flocks. Proofing a clean array is the simplest version of the job: no nest removal, no droppings baked onto new tile, and the gap is sealed before anything moves in.",
           },
         ],
       },
@@ -345,11 +355,13 @@ export const CITY_CONTEXT = {
         intro:
           "Custom Foothills homes have larger, more varied roof geometry than a tract subdivision, and that cuts both ways: more sections of array, more sheltered corners, and more places for a nest to establish where it is never visible from the ground.",
         whyItMatters:
-          `The Foothills is unincorporated Pima County, but its three best-known guard-gated communities each run their own tight architectural review: La Paloma (856 homes across ten sub-associations, centered on its country club), Ventana Canyon (custom and semi-custom homes against dramatic canyon scenery), and Skyline Country Club. Custom homes here often mean larger, more varied roof geometry — and more places for a nest to tuck in unnoticed. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">Signs pigeons are already using the space under your panels</a>.`,
+          `The Foothills is unincorporated Pima County, but its three best-known guard-gated communities each run their own tight architectural review: La Paloma (856 homes across ten sub-associations, centered on its country club), Ventana Canyon (custom and semi-custom homes against dramatic canyon scenery), and Skyline Country Club. Custom homes here often mean larger, more varied roof geometry — and more places for a nest to tuck in unnoticed. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">Signs pigeons are already using the space under your panels</a>. The canyon mouths add a second pressure that interior streets do not get. Sabino Creek and Bear Creek run out of the Santa Catalina canyons through the Foothills, and the riparian trees along those washes hold water, insects, and roosting cover even in the dry months. Pigeons work those corridors daily, and a custom home between a wash and open desert offers the one thing the corridor itself lacks: a raised, shaded, predator-proof shelf. Arrays on canyon-edge lots, and on streets that dead-end at a wash, tend to host nests earlier in the season and heavier than interior lots.`,
         permitNote:
           `Catalina Foothills is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
-          "Larger, more varied roofs in communities like La Paloma and Ventana Canyon leave more places for a nest to tuck in unnoticed, so we check the whole array.",
+          "Larger, more varied roofs in communities like La Paloma and Ventana Canyon leave more places for a nest to tuck in unnoticed, so the removal pass covers every array section, including second-story planes and garage or casita roofs that never show from the street. Canyon-side homes get an extra check along the wash-facing edge, where nesting usually starts. Droppings and debris come out, the underside is photographed clear, and only then does the mesh go on.",
+        proofingLocal:
+          "Foothills roofs mix construction types in a way tract homes rarely do: a custom home may carry tile on the main planes, flat foam sections over a garage or patio, and parapet edges on a modern addition, sometimes with array sections on two or three of them. Each type changes the install. On tile, the mesh follows the tile profile at the panel edge. On flat foam sections, arrays usually sit on raised racking, which leaves a taller, more open gap underneath, so the full perimeter gets sealed and the short sides get the same attention as the long ones. Multi-plane roofs also mean more corners and junctions, and corners are where a rushed install leaves the gap a pigeon needs. We measure and fit each section rather than treating the array as one rectangle.",
         faqs: [
           {
             q: "Do guard-gated Foothills communities need advance notice for a crew visit?",
@@ -362,6 +374,14 @@ export const CITY_CONTEXT = {
           {
             q: "Do you remove pigeons or just install mesh in Catalina Foothills?",
             a: "We remove existing nests and droppings, then seal the gap with mesh so pigeons cannot return.",
+          },
+          {
+            q: "My Foothills home mixes flat foam sections with tile. Does the mesh work the same on both?",
+            a: "Yes, but the fitting differs. Flat sections usually carry raised racking, so the gap under the array is taller and the mesh run is longer; on tile, the mesh follows the curved tile profile at the edge. Both mount to the panel frame, never to the roof surface, and both get the full perimeter sealed.",
+          },
+          {
+            q: "We back onto a wash near Sabino Canyon. Does that change the nesting picture?",
+            a: "It usually makes it stronger. Wash corridors give pigeons water, cover, and a daily travel route, and a raised array near the corridor is prime nesting habitat. Homes on wash or canyon-edge lots benefit most from proofing before the spring nesting peak, while there is nothing under the panels to remove yet.",
           },
         ],
       },
