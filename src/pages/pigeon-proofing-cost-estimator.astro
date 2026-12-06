@@ -1,0 +1,195 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import FaqSection from "../components/FaqSection.astro";
+
+const faqs = [
+  {
+    q: "How accurate is this estimate?",
+    a: "It is a planning range built from your panel count and the pigeon activity you selected, and most Tucson homes land between $750 and $2,500. Your exact quote can sit anywhere in the range, because roof pitch, setup, and the measured perimeter of your array set the final price.",
+  },
+  {
+    q: "What changes the price of pigeon proofing?",
+    a: "Panel count and the number of separate arrays set the perimeter the mesh has to cover. Roof pitch and two story access add difficulty, and active nesting adds cleanup. Tile profile and array layout can also change how the mesh is fitted.",
+  },
+  {
+    q: "Is the exact quote really free?",
+    a: "Yes. The quote form takes about a minute, a local crew reviews your roof, and you get an exact price with no obligation to book.",
+  },
+  {
+    q: "Does cleaning change the price?",
+    a: "Cleaning is quoted separately from proofing, and no cleaning price is published here. Many homeowners have cleaning and proofing done in the same visit; your quote can cover both, with cleaning priced on its own line.",
+  },
+];
+---
+
+<BaseLayout
+  title="Pigeon Proofing Cost Estimator | Arizona Pigeon Proofing"
+  description="Estimate the cost of pigeon proofing your Tucson solar panels. Enter your panel count and pigeon activity for an instant range, then get a free exact quote."
+  pageData={{ content_group: "estimator" }}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Cost Estimator</span>
+      <h1>Pigeon proofing cost estimator</h1>
+      <p class="lede">Most Tucson homes run $750 to $2,500 for professional pigeon proofing, depending on roof pitch, setup, and number of panels. Pick a few details about your array below and get an instant range. Your exact quote is free and comes from the quote form, based on your actual roof.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap narrow">
+      <div class="estimator-box">
+        <div class="est-form">
+          <label>
+            Number of panels
+            <select id="est-panels">
+              <option value="12">12</option>
+              <option value="18">18</option>
+              <option value="24" selected>24</option>
+              <option value="30">30</option>
+              <option value="36">36</option>
+              <option value="42">42 or more</option>
+            </select>
+          </label>
+          <label>
+            Separate arrays
+            <select id="est-arrays">
+              <option value="1" selected>1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+          </label>
+          <label>
+            Stories
+            <select id="est-stories">
+              <option value="1" selected>1</option>
+              <option value="2">2</option>
+            </select>
+          </label>
+          <label>
+            Current pigeon activity
+            <select id="est-activity">
+              <option value="none">None yet</option>
+              <option value="signs" selected>Droppings or signs</option>
+              <option value="nesting">Active nesting</option>
+            </select>
+          </label>
+        </div>
+        <div class="est-result">
+          <p class="est-perimeter">Estimated mesh perimeter: <strong id="est-perimeter">91 ft</strong></p>
+          <p class="est-range" id="est-range">$875 to $1,400</p>
+          <p class="est-note">Your exact quote is based on your actual roof: pitch, setup, and the measured perimeter. The quote is free and comes with no obligation.</p>
+          <a class="btn amber" href="/quote/">Get my free exact quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap narrow">
+      <h2>How this estimate works</h2>
+      <p>The estimator works from your panel count. Panels sit side by side along the array edge, so panel count and the number of separate arrays set the perimeter the mesh has to cover. It prices that perimeter at $8 to $12 per foot, adds an access factor for two story homes, and adds cleanup based on the pigeon activity you selected. Treat the result as a planning range, not a quote. The final price is set by roof pitch, setup, and the measured perimeter of your array, which is what the free quote is based on.</p>
+      <h2>Cleanup tiers</h2>
+      <table class="tiers">
+        <thead>
+          <tr>
+            <th>Cleanup tier</th>
+            <th>What the crew finds</th>
+            <th>Added to the estimate</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Light</td>
+            <td>Droppings only, no nests yet</td>
+            <td>$150 to $300</td>
+          </tr>
+          <tr>
+            <td>Moderate</td>
+            <td>A few nests under the array</td>
+            <td>$300 to $600</td>
+          </tr>
+          <tr>
+            <td>Heavy</td>
+            <td>Established nesting and heavy debris</td>
+            <td>Top of the $300 to $600 range</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>No pigeon activity yet adds $0: the estimate covers the mesh install only.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap narrow">
+      <FaqSection heading="Cost estimator questions" items={faqs} />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero { background: linear-gradient(160deg, #0d1620 0%, #132430 55%, #173247 100%); color: #f2f5f1; }
+  .page-hero .wrap { padding: 3.5rem 1.5rem 4rem; }
+  .page-hero .eyebrow { color: #7fd1d6; }
+  .page-hero h1 { font-size: 2.3rem; margin: 0.6rem 0 0.9rem; color: #fbfbf7; }
+  .page-hero .lede { font-size: 1.05rem; color: #c9d4d0; max-width: 52ch; margin: 0; }
+  .wrap.narrow { max-width: 760px; }
+  section.alt { background: var(--surface-2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  h2 { font-size: 1.3rem; margin-bottom: 0.7rem; }
+
+  .estimator-box { border: 1px solid var(--border); background: var(--surface); border-radius: 12px; padding: 1.5rem 1.6rem; }
+  .est-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+  .est-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem; font-weight: 600; }
+  .est-form select {
+    font: inherit; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--bg); color: var(--text);
+  }
+  @media (max-width: 560px) { .est-form { grid-template-columns: 1fr; } }
+  .est-result { border-top: 1px solid var(--border); margin-top: 1.4rem; padding-top: 1.3rem; }
+  .est-perimeter { font-size: 0.95rem; margin: 0 0 0.3rem; color: var(--text-dim); }
+  .est-perimeter strong { color: var(--text); }
+  .est-range { font-size: 2rem; font-weight: 800; margin: 0.2rem 0 0.6rem; }
+  .est-note { font-size: 0.92rem; color: var(--text-dim); margin: 0 0 1.1rem; max-width: 52ch; }
+
+  .tiers { width: 100%; border-collapse: collapse; margin: 0.4rem 0 1rem; font-size: 0.92rem; }
+  .tiers th, .tiers td { text-align: left; padding: 0.55rem 0.7rem; border: 1px solid var(--border); }
+  .tiers th { background: var(--surface); font-weight: 700; }
+</style>
+
+<script>
+  const panelsEl = document.getElementById("est-panels") as HTMLSelectElement | null;
+  const arraysEl = document.getElementById("est-arrays") as HTMLSelectElement | null;
+  const storiesEl = document.getElementById("est-stories") as HTMLSelectElement | null;
+  const activityEl = document.getElementById("est-activity") as HTMLSelectElement | null;
+  const perimeterEl = document.getElementById("est-perimeter");
+  const rangeEl = document.getElementById("est-range");
+
+  const ADDERS: Record<string, [number, number]> = {
+    none: [0, 0],
+    signs: [150, 300],
+    nesting: [300, 600],
+  };
+  const round25 = (v: number) => Math.round(v / 25) * 25;
+  const money = (v: number) => "$" + v.toLocaleString("en-US");
+
+  function update() {
+    if (!panelsEl || !arraysEl || !storiesEl || !activityEl || !perimeterEl || !rangeEl) return;
+    const panels = parseInt(panelsEl.value, 10);
+    const arrays = parseInt(arraysEl.value, 10);
+    const stories = parseInt(storiesEl.value, 10);
+    const adder = ADDERS[activityEl.value] || [0, 0];
+    const perimeter = panels * (2.5 + 1.3 * arrays);
+    let low = perimeter * 8;
+    let high = perimeter * 12;
+    if (stories === 2) {
+      low *= 1.1;
+      high *= 1.1;
+    }
+    low += adder[0];
+    high += adder[1];
+    low = Math.max(750, round25(low));
+    high = round25(high);
+    if (high < low) high = low;
+    perimeterEl.textContent = Math.round(perimeter) + " ft";
+    rangeEl.textContent = high === low ? money(low) : money(low) + " to " + money(high);
+  }
+
+  [panelsEl, arraysEl, storiesEl, activityEl].forEach((el) => el?.addEventListener("change", update));
+  update();
+</script>
