@@ -23,7 +23,7 @@ export const CITY_CONTEXT = {
         intro:
           "If you've got solar panels in Tucson, there's a good chance pigeons have already found the gap underneath them — it's the single most common service call we get, year-round, not just in spring.",
         whyItMatters:
-          `Tucson's housing stock runs the full range — century-old adobe in the central neighborhoods, 1970s ranch homes, and brand-new subdivisions on the edges of the city — so roof pitch, mounting hardware, and panel age vary more here than almost anywhere else we work. That's exactly why we inspect the actual mounting height and roofline before quoting mesh instead of pricing off a flat per-panel rate. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">See what actually draws pigeons to a solar array in the first place</a>.`,
+          `Tucson's housing stock runs the full range — century-old adobe in the central neighborhoods, 1970s ranch homes, and brand-new subdivisions on the edges of the city — so roof pitch, mounting hardware, and panel age vary more here than almost anywhere else we work. That's exactly why we inspect the actual mounting height and roofline before quoting mesh instead of pricing off a flat per-panel rate. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">See what actually draws pigeons to a solar array in the first place</a>. Tucson's washes work the same way here as they do in the suburbs around it. The Rillito River across the north side, the Santa Cruz River down the west side, and Pantano Wash on the east side give flocks water, gravel bars, and tree cover, and neighborhoods within a short flight of those corridors, from the foothills fringe to the east side subdivisions along the Pantano, tend to see arrays found earlier in the season than interior blocks. Mature pines and palm trees in the older central neighborhoods add roost sites of their own, which is why two Tucson homes a mile apart can face very different pigeon pressure.`,
         permitNote:
           `Tucson is incorporated, so permits and inspections route through the City of Tucson rather than Pima County — though bird mesh itself typically doesn't need a permit, since it attaches to the mounting rails rather than the roof structure.`,
         faqs: [
@@ -34,6 +34,10 @@ export const CITY_CONTEXT = {
           {
             q: "Does an older Tucson home need a different mesh install than new construction?",
             a: `Often, yes — older adobe and 1970s ranch roofs tend to use different mounting hardware than newer subdivisions, which is part of why every job starts with an in-person inspection instead of a blind quote. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">Ground-mounted arrays carry a different risk profile than roof-mounted ones, too</a>.`,
+          },
+          {
+            q: "Which Tucson homes get pigeons under their panels first?",
+            a: `Homes within a short flight of the washes usually see it first, because flocks move between water and roost sites along the Rillito, the Santa Cruz, and Pantano Wash. After that, it comes down to the array itself: a taller racking gap and a quiet, little-disturbed roof plane matter more than the age of the neighborhood. <a href="/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/">How nesting season builds through the year in Tucson</a>.`,
           },
         ],
       },
@@ -223,6 +227,14 @@ export const CITY_CONTEXT = {
           {
             q: "Our Rancho Sahuarita home is a newer build. Is proofing worth it this early?",
             a: "New arrays get found quickly in Sahuarita, often within the first nesting season or two, because the surrounding subdivisions already hold established flocks. Proofing a clean array is the simplest version of the job: no nest removal, no droppings baked onto new tile, and the gap is sealed before anything moves in.",
+          },
+          {
+            q: "When is pigeon nesting season in Sahuarita?",
+            a: `Pigeons breed through most of the year in southern Arizona, with the heaviest nesting from spring into early summer, and Sahuarita follows that pattern. The practical move is to proof before the spring build-up, while an array is still clean, rather than after a flock has settled in for the season. If birds are already under the panels, removal and proofing in the same visit still stops the cycle; it just starts with cleanup. <a href="/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/">How nesting season builds through the year in the Tucson area</a>.`,
+          },
+          {
+            q: "If my neighbors proof their panels, will their pigeons move onto my roof?",
+            a: "Often, yes, at least for a while. A flock turned off a proofed roof in Rancho Sahuarita or Madera Highlands usually tests the nearest similar roofs first, and on streets where every home shares the same tile profile and racking gap, an unproofed array stands out as the open option. That displacement is one reason whole streets here tend to get proofed within a season or two of the first install on the block. Proofing your own array does not create the problem; it takes your roof off the list the flock is working through.",
           },
         ],
       },
