@@ -1,6 +1,6 @@
 ---
 title: "Pigeon Nesting Season in Tucson: When to Proof"
-description: "Pigeons nest most of the year in southern Arizona, with the heaviest pressure in spring. A month by month guide to nesting pressure in Tucson and when to proof your panels."
+description: "Pigeons nest most of the year in southern Arizona, with the heaviest pressure in spring. A month by month guide to Tucson nesting pressure and when to proof."
 publishDate: 2026-12-05
 draft: false
 ---
