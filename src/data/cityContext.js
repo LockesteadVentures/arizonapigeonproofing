@@ -106,6 +106,14 @@ export const CITY_CONTEXT = {
             q: "Will bird mesh be visible from the street in Rancho Vistoso?",
             a: "The mesh mounts to the panel frame and sits in the shadow line under the array, so from street level it is hard to spot. That low profile is why most Oro Valley HOA reviews treat it as a minor submittal rather than a design change. We can supply the spec sheet your association asks for.",
           },
+          {
+            q: "We leave Oro Valley for the summer. Will pigeons move in while the house sits empty?",
+            a: "That is one of the most common patterns in Sun City Oro Valley. A quiet roof with no foot traffic and no patio activity is exactly what nesting birds want, and a summer away gives a pair time to build, lay, and raise young under the array without ever being disturbed. Seasonal residents have two good options: proof the array before leaving in the spring, while it is still clean, or schedule an inspection for the week you return, before droppings and nesting material build up through a full monsoon season.",
+          },
+          {
+            q: "How long does proofing take on a single story Oro Valley home?",
+            a: "Most single story installs finish in one visit of a few hours. If birds are already nesting, removal and cleanup come first and can add time, especially where droppings have built up on the driveway or patio side of the roof. The mesh fitting itself is the faster half of the job. We photograph the cleared underside and the finished perimeter before we leave, so you can see both stages without climbing up there yourself.",
+          },
         ],
       },
       "solar-panel-cleaning": {
@@ -166,6 +174,14 @@ export const CITY_CONTEXT = {
           {
             q: "Do the farm fields around Marana really bring more pigeons to rooftops?",
             a: "They do. Fields give pigeons a steady food source, and the Santa Cruz River corridor gives them water, so local flocks are larger than in a built out neighborhood. Rooftops near the fields, including parts of Gladden Farms, are the nearest raised shelter, which is why nesting calls cluster there.",
+          },
+          {
+            q: "Our Marana home is new and still under the builder warranty. Does bird mesh affect it?",
+            a: "The mesh clips to the panel frame and the racking rails. Nothing is drilled into the roof surface and nothing is screwed into the panels, so the roofing and panel warranties stay intact. That matters in Dove Mountain and Gladden Farms, where many arrays are only a year or two old. If your builder or HOA wants the method in writing before work starts, we can provide the spec sheet for the submittal.",
+          },
+          {
+            q: "If my array gets proofed, do the pigeons just move to my neighbor's roof?",
+            a: "Displaced birds do test nearby roofs for a few days, and an unproofed array on the same street is the usual landing spot. What they do not do is stay long if they cannot get under a panel anywhere on the street. Flock pressure drops as more homes on a street are sealed, which is why neighbors in the newer Marana phases often book together once the first home on the street is done.",
           },
         ],
       },
@@ -394,6 +410,14 @@ export const CITY_CONTEXT = {
           {
             q: "We back onto a wash near Sabino Canyon. Does that change the nesting picture?",
             a: "It usually makes it stronger. Wash corridors give pigeons water, cover, and a daily travel route, and a raised array near the corridor is prime nesting habitat. Homes on wash or canyon-edge lots benefit most from proofing before the spring nesting peak, while there is nothing under the panels to remove yet.",
+          },
+          {
+            q: "Our Foothills home has a casita and a separate garage array. Do all the sections need proofing?",
+            a: "Yes. Proofing only the main roof array leaves the garage or casita array open, and birds displaced from the main roof usually move to the nearest unsealed section on the same property rather than leaving. Multi structure lots are common in La Paloma and Ventana Canyon, so the quote covers every array section on the property, and the removal pass checks each one, including sections that face the wash and never show from the street.",
+          },
+          {
+            q: "When is the best time of year to proof a Foothills home?",
+            a: "Late winter, before the spring nesting peak, is the simplest window: the array is usually clean, there are no active nests to clear, and the mesh goes on in a single visit. Homes on canyon edge and wash lots benefit most from that timing, because corridor birds start scouting nesting sites early. Proofing still works at any point in the year, but a mid season job starts with nest removal and cleanup before any mesh is fitted.",
           },
         ],
       },
