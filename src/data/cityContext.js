@@ -562,6 +562,14 @@ export const CITY_CONTEXT = {
             q: "Do you remove pigeons or just install mesh in Flowing Wells?",
             a: "We do both, in that order. Existing nests and droppings come out first, the area under the panels is sanitized, and then we seal the gap with mesh. Removal without sealing fails because the birds come straight back to a space they already know, and sealing without cleanup leaves the mess trapped against your roof.",
           },
+          {
+            q: "Do I need a Pima County permit to have bird mesh installed in Flowing Wells?",
+            a: "Usually not. The mesh clips to the panel frame and mounting rails rather than the roof structure itself, so it is not a structural change. Flowing Wells is unincorporated, so anything that did need a permit would route through Pima County, but a standard mesh install on an existing array normally does not.",
+          },
+          {
+            q: "When do Flowing Wells homeowners usually spot nesting starting?",
+            a: `Spring is the peak, when pairs look for a sheltered spot to raise young, but Tucson area pigeons breed through much of the year, so a new array can be found in any season. The early signs are droppings on the driveway below the array edge, feathers and nesting material washing off the roof, and birds coming and going from the same spot under the panels. <a href="/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/">How nesting season runs in Tucson, month by month</a>.`,
+          },
         ],
       },
       "solar-panel-cleaning": {
@@ -663,6 +671,14 @@ export const CITY_CONTEXT = {
           {
             q: "Since Rita Ranch homes are mostly the same era, do they all need the same mesh setup?",
             a: `Close to it — early-1990s tract construction here is fairly consistent, which is part of why jobs in Rita Ranch tend to be quick, predictable installs.`,
+          },
+          {
+            q: "We are a Davis-Monthan family and the house will sit empty for months. Should we proof before we leave or after we get back?",
+            a: "Before, if you can. A sealed array can sit through a deployment or a long TDY without anything rebuilding underneath it. If the birds are already in when you leave, months unwatched gives them time to pack nests and droppings in deep, and the first job back becomes a full clear-out before the mesh can go on. Proofing first turns the return into a non-event.",
+          },
+          {
+            q: "My neighbor just had their panels proofed. Will their pigeons move onto my roof?",
+            a: `They often try. A flock pushed off one array looks for the nearest similar shelter, and Rita Ranch rooflines are uniform enough that the house next door is usually a close match. It does not always happen, but the weeks right after a neighbor proofs are a good time to check under your own panels for early signs. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">The early signs to look for</a>.`,
           },
         ],
       },
