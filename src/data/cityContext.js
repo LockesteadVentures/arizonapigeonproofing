@@ -350,6 +350,14 @@ export const CITY_CONTEXT = {
             q: "Do you remove pigeons or just install mesh in Vail?",
             a: "We remove existing nests and droppings, then seal the gap with mesh so pigeons cannot return.",
           },
+          {
+            q: "Why do Vail arrays end up with established colonies instead of just a pair of pigeons?",
+            a: `The lake at Del Webb at Rancho del Lago and the golf course water at Rocking K keep a resident flock fed and watered all year, so by the time most Vail homeowners call, the birds under the array are an established colony with built up nests, not a pair that arrived last week. That is why the visit starts with a full clear out and sanitizing before any mesh goes on. <a href="/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/">How nesting builds through the year in the Tucson area</a>.`,
+          },
+          {
+            q: "If the preserved desert keeps birds around my Vail home, will mesh actually end the problem?",
+            a: `Yes, because mesh works by exclusion, not by scaring birds off. Rocking K Ranch preserves 30 percent of its native desert, so pigeons will always be in the area, but a properly fitted barrier closes the gap under every panel edge and leaves the flock nowhere sheltered to nest on your roof. The birds stay in the desert. They just stop living under your array. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">What makes the space under a panel worth defending to a flock</a>.`,
+          },
         ],
       },
       "solar-panel-cleaning": {
@@ -824,6 +832,14 @@ export const CITY_CONTEXT = {
           {
             q: "Do Picture Rocks' generous lot sizes mean bigger arrays to proof?",
             a: `Often, yes — larger custom homes on ranchette-sized lots frequently carry bigger arrays than a standard suburban roof, which is part of why we quote after an in-person look. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">How array size affects nesting risk</a>.`,
+          },
+          {
+            q: "Will pigeons really travel across open desert to reach an isolated Picture Rocks roof?",
+            a: `Yes. Pigeons range widely between water, food, and roost sites, and the wide spacing between Picture Rocks homes does not slow them down. An isolated array against Saguaro National Park's Tucson Mountain District gets found and used the same way a subdivision array does, because the shelter under the panels is the draw, not the density of the neighborhood. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why the gap under a panel draws birds in any setting</a>.`,
+          },
+          {
+            q: "Are ground-mounted arrays on Picture Rocks ranchette lots at risk too?",
+            a: `They can be, but the risk profile is different from a roof mount: a ground array sits closer to the desert floor, so the inspection looks at the mounting height, the clearance underneath, and what is roosting nearby before deciding how the gap gets sealed. Ranchette lots in Picture Rocks carry both styles, which is part of why the quote follows an in-person look rather than a panel count alone. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">Ground-mounted versus roof-mounted pigeon risk, side by side</a>.`,
           },
         ],
       },
