@@ -50,6 +50,9 @@ Going solar in Tucson is still a good decision for most homeowners — this isn'
 
 When you're closer to install day, or already have panels and want bird-proofing or cleaning built into the plan, our [pigeon-proofing installation](/pigeon-proofing-solar-panels/) and [deionized-water panel cleaning](/solar-panel-cleaning/) are both quoted against your specific roof. [Get a quote](/quote/) whenever you're ready — no pressure if you're still researching.
 
+
+For a newly installed Tucson array, prevention is its own decision. See [how to stop pigeons early on new solar panels](/guides/pigeons-and-solar-panels/new-solar-panels-pigeon-prevention-tucson/) before droppings or nesting turn it into a removal job.
+
 ## FAQ
 
 **Is solar really not "set it and forget it" in Arizona?**
