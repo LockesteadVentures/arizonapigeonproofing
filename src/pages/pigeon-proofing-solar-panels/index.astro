@@ -96,7 +96,7 @@ const stats = [
       <h1>Solar Panel Pigeon Proofing in the Tucson Metro</h1>
       <p class="lede">Solar panel pigeon proofing means sealing the gap between your panels and roof with stainless bird mesh after removing existing nests and droppings. The mesh clips to the panel rails, not the roof, so it does not affect your roofing or panel warranty.</p>
       <div class="cta-row">
-        <a href="/quote/" class="btn amber" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"service_hub","service":"pigeon-proofing-solar-panels"}'>Get a Free Quote</a>
+        <a href="/quote/?metro=tucson&service=Pigeon%20proofing" class="btn amber" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"service_hub","service":"pigeon-proofing-solar-panels"}'>Get a Free Quote</a>
       </div>
       <ul class="trust-row">
         {trustPoints.map((t) => <li>{t}</li>)}
@@ -109,6 +109,7 @@ const stats = [
       <div class="glance-box">
         <p class="glance-title">At a glance</p>
         <p class="glance-items">{"Cost: $750 to $2,500 per home, set by roof pitch, setup, and panel count · Timing: one visit for most homes · Material: stainless mesh clipped to the panel rails, never drilled into the roof · Quote: free, by form, reply in 24 to 48 hours"}</p>
+        <p class="glance-estimator"><a href="/pigeon-proofing-cost-estimator/" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"service_hub_estimator","service":"pigeon-proofing-solar-panels"}'>Estimate my cost</a> from your panel count and pigeon activity.</p>
       </div>
       <div class="section-head">
         <span class="eyebrow">The problem</span>
@@ -227,9 +228,9 @@ const stats = [
       <div class="cta-band">
         <div>
           <h2>Ready to stop losing output to pigeons?</h2>
-          <p>Tell us your city and what you're seeing — a local crew gets back to you within 24–48 hours.</p>
+          <p>Add your name, phone, address, and the service you need. A local crew gets back to you within 24 to 48 hours.</p>
         </div>
-        <a href="/quote/" class="btn amber" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"service_hub_footer","service":"pigeon-proofing-solar-panels"}'>Get a Free Quote</a>
+        <a href="/quote/?metro=tucson&service=Pigeon%20proofing" class="btn amber" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"service_hub_footer","service":"pigeon-proofing-solar-panels"}'>Get a Free Quote</a>
       </div>
     </div>
   </section>
@@ -258,6 +259,8 @@ const stats = [
   .glance-box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.2rem; margin-bottom: 1.8rem; }
   .glance-title { font-family: ui-monospace, monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--teal); font-weight: 700; margin: 0 0 0.4rem; }
   .glance-items { margin: 0; font-size: 0.92rem; line-height: 1.6; }
+  .glance-estimator { margin: 0.7rem 0 0; font-size: 0.92rem; }
+  .glance-estimator a { font-weight: 700; color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
 
   .signs-list { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-direction: column; gap: 0.8rem; }
   .signs-list li { padding: 0.9rem 1.1rem; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); font-size: 0.92rem; }

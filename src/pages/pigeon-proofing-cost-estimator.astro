@@ -73,11 +73,11 @@ const faqs = [
             </select>
           </label>
         </div>
-        <div class="est-result">
+        <div class="est-result" aria-live="polite">
           <p class="est-perimeter">Estimated mesh perimeter: <strong id="est-perimeter">91 ft</strong></p>
           <p class="est-range" id="est-range">$875 to $1,400</p>
           <p class="est-note">Your exact quote is based on your actual roof: pitch, setup, and the measured perimeter. The quote is free and comes with no obligation.</p>
-          <a class="btn amber" href="/quote/">Get my free exact quote</a>
+          <a class="btn amber" id="est-quote-cta" href="/quote/?metro=tucson&service=Pigeon%20proofing" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"estimator_result"}'>Get my free exact quote</a>
         </div>
       </div>
     </div>
@@ -137,7 +137,7 @@ const faqs = [
   .est-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
   .est-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem; font-weight: 600; }
   .est-form select {
-    font: inherit; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
+    font: inherit; font-size: 1rem; min-height: 48px; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
     background: var(--bg); color: var(--text);
   }
   @media (max-width: 560px) { .est-form { grid-template-columns: 1fr; } }
@@ -150,6 +150,13 @@ const faqs = [
   .tiers { width: 100%; border-collapse: collapse; margin: 0.4rem 0 1rem; font-size: 0.92rem; }
   .tiers th, .tiers td { text-align: left; padding: 0.55rem 0.7rem; border: 1px solid var(--border); }
   .tiers th { background: var(--surface); font-weight: 700; }
+  @media (max-width: 640px) {
+    section { padding: 1.5rem 0 2.5rem; }
+    .page-hero { padding: 0; }
+    .page-hero .wrap { padding: 2rem 1.25rem 2.25rem; }
+    .page-hero h1 { font-size: 2rem; }
+    .estimator-box { padding: 1.2rem; }
+  }
 </style>
 
 <script>
@@ -159,6 +166,7 @@ const faqs = [
   const activityEl = document.getElementById("est-activity") as HTMLSelectElement | null;
   const perimeterEl = document.getElementById("est-perimeter");
   const rangeEl = document.getElementById("est-range");
+  const quoteCta = document.getElementById("est-quote-cta") as HTMLAnchorElement | null;
 
   const ADDERS: Record<string, [number, number]> = {
     none: [0, 0],
@@ -168,7 +176,7 @@ const faqs = [
   const round25 = (v: number) => Math.round(v / 25) * 25;
   const money = (v: number) => "$" + v.toLocaleString("en-US");
 
-  function update() {
+  function update(track = false) {
     if (!panelsEl || !arraysEl || !storiesEl || !activityEl || !perimeterEl || !rangeEl) return;
     const panels = parseInt(panelsEl.value, 10);
     const arrays = parseInt(arraysEl.value, 10);
@@ -186,10 +194,41 @@ const faqs = [
     low = Math.max(750, round25(low));
     high = round25(high);
     if (high < low) high = low;
-    perimeterEl.textContent = Math.round(perimeter) + " ft";
+    const roundedPerimeter = Math.round(perimeter);
+    perimeterEl.textContent = roundedPerimeter + " ft";
     rangeEl.textContent = high === low ? money(low) : money(low) + " to " + money(high);
+    if (quoteCta) {
+      const params = new URLSearchParams({
+        metro: "tucson",
+        service: "Pigeon proofing",
+        panels: String(panels),
+        arrays: String(arrays),
+        stories: String(stories),
+        activity: activityEl.value,
+        estimate_low: String(low),
+        estimate_high: String(high),
+        perimeter: String(roundedPerimeter),
+      });
+      quoteCta.href = "/quote/?" + params.toString();
+    }
+    if (track) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "estimator_update",
+        page_path: window.location.pathname,
+        panels,
+        arrays,
+        stories,
+        activity: activityEl.value,
+        estimate_low: low,
+        estimate_high: high,
+        perimeter: roundedPerimeter,
+      });
+    }
   }
 
-  [panelsEl, arraysEl, storiesEl, activityEl].forEach((el) => el?.addEventListener("change", update));
+  [panelsEl, arraysEl, storiesEl, activityEl].forEach((el) =>
+    el?.addEventListener("change", () => update(true))
+  );
   update();
 </script>

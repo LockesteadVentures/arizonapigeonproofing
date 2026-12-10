@@ -18,26 +18,27 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
     <div class="wrap">
       <span class="eyebrow">Free Quote</span>
       <h1>Get a free quote</h1>
-      <p class="lede">Tell us your address and what you're seeing — a local crew gets back to you within 24–48 hours.</p>
+      <p class="lede">Add your name, phone, address, and the service you need. A local crew gets back to you within 24 to 48 hours.</p>
     </div>
   </section>
   <section>
     <div class="wrap quote-layout">
       <div class="quote-form-box">
+        <p class="estimator-summary" id="estimator-summary" hidden></p>
         <form class="quote-form" id="quote-form">
           <label>
             Name
-            <input type="text" name="name" required />
+            <input type="text" name="name" autocomplete="name" required />
           </label>
           <label>
             Phone
-            <input type="tel" name="phone" required />
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required />
           </label>
           <label>
             Metro area
             <select name="metro" required>
-              <option value="" disabled selected>Select your area…</option>
-              <option value="tucson">{REGIONS.tucson.name}</option>
+              <option value="" disabled>Select your area…</option>
+              <option value="tucson" selected>{REGIONS.tucson.name}</option>
             </select>
           </label>
           <label>
@@ -60,7 +61,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
             <input type="text" name="company" tabindex="-1" autocomplete="off" />
           </label>
           <button type="submit" class="btn amber">Request a Quote</button>
-          <p class="form-status" data-state="idle"></p>
+          <p class="form-status" data-state="idle" role="status" aria-live="polite"></p>
         </form>
         <ul class="trust-strip">
           <li>Licensed and insured local crew</li>
@@ -90,7 +91,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   .quote-form { display: flex; flex-direction: column; gap: 1.1rem; }
   .quote-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem; font-weight: 600; }
   .quote-form input, .quote-form select {
-    font: inherit; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
+    font: inherit; font-size: 1rem; min-height: 48px; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
     background: var(--bg); color: var(--text);
   }
   .quote-form button { margin-top: 0.4rem; }
@@ -104,6 +105,15 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   .trust-strip li::before { content: "\2713  "; color: var(--teal); font-weight: 700; }
   .form-status[data-state="success"] { color: var(--teal); font-weight: 600; }
   .form-status[data-state="error"] { color: var(--amber-dark); font-weight: 600; }
+  .estimator-summary { margin: 0 0 1.2rem; padding: 0.9rem 1rem; border: 1px solid var(--border); border-radius: 10px; background: var(--teal-soft); font-size: 0.92rem; }
+  @media (max-width: 640px) {
+    section { padding: 1.5rem 0 2.5rem; }
+    .page-hero { padding: 0; }
+    .page-hero .wrap { padding: 2rem 1.25rem 2.25rem; }
+    .page-hero h1 { font-size: 2rem; }
+    .quote-layout { padding: 0 1rem; }
+    .quote-form-box { padding: 1.2rem; }
+  }
 </style>
 
 <script>
@@ -126,15 +136,60 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
         metroField.value = metro;
       }
     }
-    if (address) {
+    // City pages can pass a bare city name. That must not satisfy the
+    // required address field, so only prefill a plausible street address.
+    const trimmedAddress = address?.trim() ?? "";
+    if (trimmedAddress.length >= 8 && /\d/.test(trimmedAddress)) {
       const addressField = form.querySelector<HTMLInputElement>('[name="address"]');
-      if (addressField) addressField.value = address;
+      if (addressField) addressField.value = trimmedAddress;
     }
     if (service) {
       const serviceField = form.querySelector<HTMLSelectElement>('[name="service"]');
       if (serviceField && [...serviceField.options].some((o) => o.value === service)) {
         serviceField.value = service;
       }
+    }
+
+    // Estimator handoff is display only. Accept only values the estimator
+    // controls can produce, and render with textContent. Nothing here is
+    // added to the form payload.
+    const wholeNumber = (value: string | null) =>
+      value !== null && /^\d+$/.test(value) ? Number(value) : NaN;
+    const panels = wholeNumber(params.get("panels"));
+    const arrays = wholeNumber(params.get("arrays"));
+    const stories = wholeNumber(params.get("stories"));
+    const activity = params.get("activity") ?? "";
+    const estimateLow = wholeNumber(params.get("estimate_low"));
+    const estimateHigh = wholeNumber(params.get("estimate_high"));
+    const perimeter = wholeNumber(params.get("perimeter"));
+    const activityLabels: Record<string, string> = {
+      none: "no pigeon activity yet",
+      signs: "droppings or signs",
+      nesting: "active nesting",
+    };
+    const validEstimator =
+      [12, 18, 24, 30, 36, 42].includes(panels) &&
+      [1, 2, 3].includes(arrays) &&
+      [1, 2].includes(stories) &&
+      activity in activityLabels &&
+      estimateLow >= 750 &&
+      estimateHigh >= estimateLow &&
+      estimateHigh <= 4150 &&
+      estimateLow % 25 === 0 &&
+      estimateHigh % 25 === 0 &&
+      perimeter >= 46 &&
+      perimeter <= 269;
+    const summary = document.getElementById("estimator-summary");
+    if (summary && validEstimator) {
+      const money = (value: number) => "$" + value.toLocaleString("en-US");
+      const range = estimateHigh === estimateLow ? money(estimateLow) : money(estimateLow) + " to " + money(estimateHigh);
+      summary.textContent =
+        "Your estimator range: " + range + " for " + panels + " panels, " +
+        arrays + (arrays === 1 ? " array, " : " arrays, ") +
+        stories + (stories === 1 ? " story, " : " stories, ") +
+        activityLabels[activity] + ", and about " + perimeter +
+        " ft of mesh. These details are shown here for your reference and are not added to the form. Your exact quote is based on your roof.";
+      summary.hidden = false;
     }
   })();
 

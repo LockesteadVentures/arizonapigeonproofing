@@ -20,7 +20,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
     <div class="wrap">
       <span class="eyebrow">Contact</span>
       <h1>Talk to us</h1>
-      <p class="lede">Use the quote form and a local crew will follow up within 24–48 hours.</p>
+      <p class="lede">Use the quote form and a local crew will follow up within 24 to 48 hours.</p>
     </div>
   </section>
   <section>
@@ -33,11 +33,11 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
 <form class="quote-form" id="quote-form">
           <label>
             Name
-            <input type="text" name="name" required />
+            <input type="text" name="name" autocomplete="name" required />
           </label>
           <label>
             Phone
-            <input type="tel" name="phone" required />
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required />
           </label>
           <label>
             Metro area
@@ -66,7 +66,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
             <input type="text" name="company" tabindex="-1" autocomplete="off" />
           </label>
           <button type="submit" class="btn amber">Request a Quote</button>
-          <p class="form-status" data-state="idle"></p>
+          <p class="form-status" data-state="idle" role="status" aria-live="polite"></p>
         </form>
       </div>
       <figure class="page-photo">
@@ -96,7 +96,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   .quote-form { display: flex; flex-direction: column; gap: 1.1rem; }
   .quote-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem; font-weight: 600; }
   .quote-form input, .quote-form select {
-    font: inherit; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
+    font: inherit; font-size: 1rem; min-height: 48px; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
     background: var(--bg); color: var(--text);
   }
   .quote-form button { margin-top: 0.4rem; }
@@ -106,6 +106,15 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   .form-status { font-size: 0.85rem; min-height: 1.2em; }
   .form-status[data-state="success"] { color: var(--teal); font-weight: 600; }
   .form-status[data-state="error"] { color: var(--amber-dark); font-weight: 600; }
+  @media (max-width: 640px) {
+    section { padding: 1.5rem 0 2.5rem; }
+    .page-hero { padding: 0; }
+    .page-hero .wrap { padding: 2rem 1.25rem 2.25rem; }
+    .page-hero h1 { font-size: 2rem; }
+    .contact-layout { padding: 0 1rem; }
+    .next-steps { margin-bottom: 1.1rem; }
+    .quote-form-box { padding: 1.2rem; }
+  }
 </style>
 
 <script>
@@ -128,9 +137,12 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
         metroField.value = metro;
       }
     }
-    if (address) {
+    // City pages can pass a bare city name. That must not satisfy the
+    // required address field, so only prefill a plausible street address.
+    const trimmedAddress = address?.trim() ?? "";
+    if (trimmedAddress.length >= 8 && /\d/.test(trimmedAddress)) {
       const addressField = form.querySelector<HTMLInputElement>('[name="address"]');
-      if (addressField) addressField.value = address;
+      if (addressField) addressField.value = trimmedAddress;
     }
     if (service) {
       const serviceField = form.querySelector<HTMLSelectElement>('[name="service"]');
