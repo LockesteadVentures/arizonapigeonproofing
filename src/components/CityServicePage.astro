@@ -73,6 +73,28 @@ const faqJsonLd = {
   })),
 };
 
+
+const SERVICE_SCHEMA_TEXT: Record<string, { serviceType: string; description: string }> = {
+  "pigeon-proofing-solar-panels": {
+    serviceType: "Bird mesh installation",
+    description: "Stainless mesh installed around solar arrays to stop pigeons from nesting underneath.",
+  },
+  "solar-panel-cleaning": {
+    serviceType: "Solar panel cleaning",
+    description: "Deionized water solar panel cleaning scheduled around monsoon dust and pollen.",
+  },
+};
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: `${service.name} in ${city.name}`,
+  serviceType: SERVICE_SCHEMA_TEXT[service.slug].serviceType,
+  provider: { "@type": "HomeAndConstructionBusiness", "@id": `${Astro.site}#business` },
+  areaServed: { "@type": "City", name: city.name },
+  description: SERVICE_SCHEMA_TEXT[service.slug].description,
+  url: new URL(`/${service.slug}/${city.slug}/`, Astro.site),
+};
+
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -227,6 +249,7 @@ const breadcrumbSchema = {
 
   <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
 </BaseLayout>
 
 <style>

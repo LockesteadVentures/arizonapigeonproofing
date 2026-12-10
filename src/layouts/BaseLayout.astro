@@ -4,6 +4,7 @@ import Footer from "../components/Footer.astro";
 import Tracking from "../components/Tracking.astro";
 import GtmNoscript from "../components/GtmNoscript.astro";
 import { liveCitiesByRegion } from "../data/locations.js";
+import defaultOgImage from "../assets/hero-solar-roof.jpg";
 import "../styles/global.css";
 
 interface Props {
@@ -20,10 +21,13 @@ interface Props {
   areaServed?: { name: string } | { name: string }[];
   // Keeps a page out of the index (still crawlable/followable). Used for terms and privacy.
   noindex?: boolean;
+  // Page-specific social image path. Defaults to the site hero so every page has one.
+  image?: string;
 }
 
-const { title, description, pageData = {}, areaServed, noindex = false } = Astro.props;
+const { title, description, pageData = {}, areaServed, noindex = false, image } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const ogImageURL = new URL(image ?? defaultOgImage.src, Astro.site);
 
 const defaultAreaServed = liveCitiesByRegion("tucson").map((c) => ({
   "@type": "City",
@@ -69,7 +73,9 @@ const localBusinessSchema = {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImageURL} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImageURL} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
 

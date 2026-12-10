@@ -26,7 +26,7 @@ const serviceSchema = {
   name: "Pigeon Proofing for Solar Panels",
   serviceType: "Bird mesh installation",
   provider: { "@type": "HomeAndConstructionBusiness", "@id": `${Astro.site}#business` },
-  areaServed: { "@type": "City", name: "Tucson" },
+  areaServed: liveCitiesByRegion("tucson").map((c) => ({ "@type": "City", name: c.name })),
   description: "Stainless mesh installed around solar arrays to stop pigeons from nesting underneath.",
 };
 

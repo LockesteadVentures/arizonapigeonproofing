@@ -56,6 +56,18 @@ const faqJsonLd = {
   })),
 };
 
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Pigeon Proofing for Solar Panels in Tucson",
+  serviceType: "Bird mesh installation",
+  provider: { "@type": "HomeAndConstructionBusiness", "@id": `${Astro.site}#business` },
+  areaServed: { "@type": "City", name: "Tucson" },
+  description: "Stainless mesh installed around solar arrays to stop pigeons from nesting underneath.",
+  url: new URL(`/${SERVICE}/tucson/`, Astro.site),
+};
+
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -81,6 +93,7 @@ const nearby = [
   description={TUCSON_PIGEON_META}
   pageData={{ content_group: "city_service_page", metro: city.region, service: SERVICE, city: city.slug }}
   areaServed={{ name: "Tucson" }}
+  image={flagshipPhoto.src}
 >
   <section class="page-hero">
     <div class="wrap">
@@ -238,6 +251,7 @@ const nearby = [
 
   <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
 </BaseLayout>
 
 <style>

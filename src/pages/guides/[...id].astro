@@ -36,6 +36,7 @@ const articleSchema = {
   dateModified: entry.data.publishDate.toISOString(),
   author: { "@type": "Organization", name: "Arizona Pigeon Proofing Crew" },
   publisher: { "@type": "Organization", name: "Arizona Pigeon Proofing" },
+  ...(guideImage ? { image: new URL(guideImage.src, Astro.site).toString() } : {}),
 };
 
 // FAQPage schema is parsed straight out of the "## FAQ" markdown section
@@ -109,6 +110,7 @@ const breadcrumbSchema = hub
   title={pageTitle}
   description={entry.data.description}
   pageData={{ content_group: "guide_article", guide_id: entry.id }}
+  image={guideImage?.src}
 >
   <section class="page-hero">
     <div class="wrap narrow">

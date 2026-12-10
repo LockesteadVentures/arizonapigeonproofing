@@ -63,6 +63,7 @@ Arizona's solar-access protections give homeowners real footing, but they don't 
 - **Start with the state law**: [Arizona solar access law for HOAs](/guides/hoa-solar-panel-rules-arizona/arizona-solar-access-law/)
 - **Figure out if mesh needs its own review**: [does bird mesh need architectural review](/guides/hoa-solar-panel-rules-arizona/bird-mesh-architectural-review/)
 - **See what a submittal package looks like**: [HOA approval spec sheet](/guides/hoa-solar-panel-rules-arizona/hoa-approval-spec-sheet/)
+- **Use a copy ready request**: [HOA approval for bird mesh sample letter](/guides/hoa-solar-panel-rules-arizona/hoa-mesh-approval-sample-letter/)
 - **Understand how rules vary by community**: [solar HOA rules by community](/guides/hoa-solar-panel-rules-arizona/solar-hoa-rules-by-community/)
 - **If you're on the board**: [guide for HOA boards evaluating bird-proofing requests](/guides/hoa-solar-panel-rules-arizona/guide-for-hoa-boards-evaluating-bird-proofing-requests/)
 - **What happens if you skip the process**: [installing bird mesh without HOA approval risk](/guides/hoa-solar-panel-rules-arizona/installing-bird-mesh-without-hoa-approval-risk/)

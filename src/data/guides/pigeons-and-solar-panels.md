@@ -65,6 +65,11 @@ This hub is the starting point. Here's the full set of detailed guides in this s
 12. [Pigeons keep coming back after proofing](/guides/pigeons-and-solar-panels/pigeons-keep-coming-back-after-proofing/) — what to do if a first proofing attempt fails
 13. [Does insurance cover pigeon damage to solar panels?](/guides/pigeons-and-solar-panels/does-insurance-cover-pigeon-damage-solar-panels/) — what's typically covered and what isn't
 14. [Ground-mounted vs. roof-mounted pigeon risk](/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/) — how risk differs by array type
+15. [Pigeon proofing cost examples for Tucson homes](/guides/pigeons-and-solar-panels/pigeon-proofing-cost-examples/): worked estimate scenarios with the perimeter math shown
+16. [Why pigeon proofing quotes vary so much](/guides/pigeons-and-solar-panels/why-pigeon-proofing-quotes-vary/): the scope and roof factors behind a wide quote range
+17. [Pigeon nesting season in Tucson](/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/): month by month nesting pressure and when to proof
+18. [Bird mesh on Tucson roof types](/guides/pigeons-and-solar-panels/tucson-roof-types-bird-mesh/): how tile, foam, flat, and mixed roofs change the fit
+19. [Pigeon droppings and health risks for solar homes](/guides/pigeons-and-solar-panels/pigeon-droppings-health-risks/): why accumulated droppings under an array need careful removal
 
 ## While you're at it: dust, heat, and panel upkeep
 
