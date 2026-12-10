@@ -474,6 +474,14 @@ export const CITY_CONTEXT = {
             q: "Does South Tucson's older housing stock change how mesh gets installed?",
             a: `Sometimes — older, lower-slung roofs and tighter eave gaps need a slightly different mesh fit than a newer subdivision roof, which is why we inspect before quoting rather than pricing blind. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">How roof type affects nesting risk</a>.`,
           },
+          {
+            q: "My neighbor's roof is only a few feet away. Does proofing mine still work?",
+            a: `Yes. South Tucson packs a lot of homes into 1.2 square miles, so a flock that loses one array will often try another roof on the same block. That does not reopen yours. The mesh closes the gap around your panels, and pigeons cannot nest in a space they cannot get into. You do not need the house next door to proof at the same time, although an unproofed array nearby is a good reason not to leave yours open for another season.`,
+          },
+          {
+            q: "How can I tell from the ground whether pigeons are under my panels?",
+            a: `Low rooflines make South Tucson easier to check than most of the metro. Look for droppings streaking down below the eave, and listen for cooing or shuffling above the ceiling in the morning. One pigeon passing through means little. The same birds using the same edge of the array day after day usually means a nest is already started. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">The signs worth acting on</a>.`,
+          },
         ],
       },
       "solar-panel-cleaning": {
@@ -734,6 +742,14 @@ export const CITY_CONTEXT = {
           {
             q: "Should a brand-new Corona de Tucson install get mesh proactively, before pigeons show up?",
             a: `It's worth considering. Mesh installed at move-in is a single, straightforward job on a clean array, while waiting means removing an established nest and cleaning up after it before the gap can be sealed. <a href="/guides/pigeons-and-solar-panels/pigeon-damage-cost/">What goes into pigeon damage and cleanup work</a>.`,
+          },
+          {
+            q: "My home is in a newer phase. How soon can pigeons find a new array?",
+            a: `Sooner than most owners expect. Corona de Tucson went from 813 residents in 2000 to over 9,000 by 2020, and every new phase adds clean arrays with an open gap underneath. Pigeons already working the Santa Rita foothills do not need the neighborhood to mature before they check a roof. If birds are landing on your array in the first months after install, treat that as the early warning it is. <a href="/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/">When nesting pressure peaks in Tucson</a>.`,
+          },
+          {
+            q: "Does living in unincorporated Corona de Tucson change the proofing job?",
+            a: `Not the work on the roof. Corona de Tucson has no town government, so Pima County handles permits and inspections here. Your array still gets an inspection before a quote, starting with mounting height and the size of the gap. We also check whether nesting material has to come out before mesh goes on. Newer racking usually makes for a clean fit, while older ranch-style homes can need a little more adjustment where the roofline is less even.`,
           },
         ],
       },
