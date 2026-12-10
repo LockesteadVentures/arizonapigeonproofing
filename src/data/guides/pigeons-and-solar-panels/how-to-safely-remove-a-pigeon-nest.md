@@ -50,6 +50,9 @@ For the full picture on why pigeons target solar arrays in the first place and h
 
 If there's a nest under your panels right now, the safest move is to skip the DIY removal and mite exposure altogether. Arizona Pigeon Proofing removes existing nests as part of every install, then seals the array with custom-fit stainless mesh so the birds don't come back next season. See the [pigeon proofing service](/pigeon-proofing-solar-panels/) or [get a quote](/quote/) — most Tucson Metro jobs quote in 24-48 hours and finish same-day.
 
+
+Not sure whether you have visiting birds or an established colony? Start with the [severity triage for pigeons under solar panels](/guides/pigeons-and-solar-panels/pigeons-under-solar-panels-what-to-do/).
+
 ## FAQ
 
 **Is it legal to remove a pigeon nest from my solar panels?**
