@@ -51,4 +51,6 @@ export const GUIDE_IMAGE_ALTS = {
   "solar-panel-maintenance-arizona/solar-maintenance-for-rentals-and-airbnb": "A desert rental home with a rooftop solar array, a backyard pool and a small casita beside it in warm afternoon light.",
   "solar-panel-maintenance-arizona/what-a-professional-solar-inspection-includes": "A handheld flashlight beam illuminating the wiring and junction box tucked under the raised edge of a rooftop solar panel.",
   "solar-panel-maintenance-arizona/what-decreases-solar-efficiency-in-the-desert": "Solar panel glass coated with a film of desert dust and crossed by the dappled shadow of a tree in harsh midday sun.",
+  "pigeons-and-solar-panels/new-solar-panels-pigeon-prevention-tucson": "Clean newly installed solar panels on a terracotta tile roof in Tucson with saguaros and mountains behind",
+  "pigeons-and-solar-panels/pigeons-under-solar-panels-what-to-do": "Pigeons gathered at the edge of a solar array on a terracotta tile roof in Tucson, seen from the yard with saguaros nearby",
 };
