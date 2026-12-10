@@ -43,6 +43,9 @@ If you want to understand why panels attract pigeons in the first place, see [wh
 
 For the full picture on solving this rather than just spotting it, start at our [pigeons and solar panels guide hub](/guides/pigeons-and-solar-panels/).
 
+
+If you are seeing these signs now, use the [step by step triage for pigeons under solar panels](/guides/pigeons-and-solar-panels/pigeons-under-solar-panels-what-to-do/) to judge severity from the ground before anyone climbs up or seals a gap.
+
 ## FAQ
 
 **How fast do pigeons build a nest under solar panels?**
