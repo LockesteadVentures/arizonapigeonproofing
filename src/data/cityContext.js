@@ -290,6 +290,8 @@ export const CITY_CONTEXT = {
           `Green Valley is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
           "Green Valley's seasonal pattern makes removal the main event here. Homes that sit empty through the summer give a flock months of undisturbed occupation, so by the time a resident returns, the space under the array can hold established nests and a deep layer of droppings. In Canoa Ranch, Las Campanas, and the rest of the Green Valley communities, we clear out the nests and accumulated droppings first, sanitize the area underneath, and only then seal the gap with mesh, all in the same visit, so the birds come back to a space that is clean and closed.",
+        proofingLocal:
+          "Green Valley arrays usually sit over low, single level rooflines, so the sheltered gap is close to the eaves and easy for a flock to reach from nearby trees and golf course edges. That low profile also makes a careful perimeter check practical. The crew can inspect every panel edge, clear nesting material from the wiring, and fit the mesh in the shadow line without changing how the roof reads from the street. Seasonal occupancy changes the priority. A small opening left before summer is months of private access, so corners and short sides matter as much as the long downhill edge most homeowners notice first.",
         faqs: [
           {
             q: "Since Green Valley isn't an incorporated town, who handles permits?",
@@ -298,6 +300,18 @@ export const CITY_CONTEXT = {
           {
             q: "Do Canoa Ranch and Las Campanas see the same level of pigeon activity?",
             a: `Both do, mainly because single-level rooflines are common in each — the low mounting height matters more than which community you're in. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">Why nesting behavior tracks roof height more than location</a>.`,
+          },
+          {
+            q: "We leave Green Valley for the summer. When should the panels be proofed?",
+            a: "Before you leave, if the schedule allows. Sealing a clean array prevents months of undisturbed nesting. If birds are already underneath, the nests and droppings should come out first and the mesh should go on in the same visit, so the house is not left with either an open gap or a sealed mess.",
+          },
+          {
+            q: "Will bird mesh change how our Green Valley roof looks?",
+            a: "Very little from the ground. The stainless mesh sits in the shadow line under the panel edges and clips to the frame or rails. It does not add a frame above the array or require drilling into the roof. Community architectural rules can still apply, so check yours before the visit.",
+          },
+          {
+            q: "Do you remove pigeons or just install mesh in Green Valley?",
+            a: "Both, in that order. Existing nests and droppings are removed, the area under the panels is sanitized, and then the gap is sealed. Mesh over an established mess would trap it against the roof and waste the main advantage of doing the work before another season away.",
           },
         ],
       },
@@ -337,6 +351,8 @@ export const CITY_CONTEXT = {
           `Vail is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
           "Del Webb at Rancho del Lago's lake and the golf-course water at Rocking K keep a resident flock fed and watered year-round, so nests under Vail arrays tend to be established colonies rather than a pair of birds that showed up last week. That makes cleanup the bigger half of the job here: nests and droppings cleared out, the space sanitized, and then the gap sealed, in one visit.",
+        proofingLocal:
+          "Vail mixes newer master planned streets with acreage and preserved desert, so one array may back onto open land while another sits inside a finished Del Webb neighborhood. The birds have water at Rancho del Lago and Rocking K, and they do not need a dense suburb to stay nearby. Mesh answers that by exclusion. After the underside is cleared, every panel edge is closed so the flock can remain in the desert without using the roof as shelter. Community architectural rules still need checking, but the fitted mesh sits under the panel line rather than adding a visible structure above it.",
         faqs: [
           {
             q: "Do I need HOA approval for bird mesh in Vail?",
@@ -358,6 +374,10 @@ export const CITY_CONTEXT = {
             q: "If the preserved desert keeps birds around my Vail home, will mesh actually end the problem?",
             a: `Yes, because mesh works by exclusion, not by scaring birds off. Rocking K Ranch preserves 30 percent of its native desert, so pigeons will always be in the area, but a properly fitted barrier closes the gap under every panel edge and leaves the flock nowhere sheltered to nest on your roof. The birds stay in the desert. They just stop living under your array. <a href="/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/">What makes the space under a panel worth defending to a flock</a>.`,
           },
+          {
+            q: "Our Vail array is new. Is it too early to proof it?",
+            a: "No. A new array has an open sheltered gap from the first day, and preserved desert plus community water keep birds in the area. Proofing before nesting starts can avoid the cleanup half of the job entirely, leaving only the measured mesh install.",
+          },
         ],
       },
       "solar-panel-cleaning": {
@@ -377,6 +397,10 @@ export const CITY_CONTEXT = {
           {
             q: "Does Vail have its own building department for cleaning visits?",
             a: `No — Pima County handles any permitting question, but routine cleaning doesn't typically require one either way.`,
+          },
+          {
+            q: "Why do edge lots in Vail collect more dust than interior streets?",
+            a: "Lots backing onto Rocking K preserved desert or undeveloped phase land have bare ground close to the fence line and little mature landscaping to break the wind. Dust crossing the Rincon Valley floor lands on those first rooftops, so edge homes may need a tighter schedule than interior ones.",
           },
         ],
       },
@@ -465,6 +489,8 @@ export const CITY_CONTEXT = {
           `South Tucson is incorporated, so permits and inspections go through the City of South Tucson rather than the county.`,
         removalLocal:
           "Arrays in South Tucson often sit lower and tighter to the roofline than in the master-planned suburbs, on older, denser homes with snug eaves. That smaller void packs nests and droppings in densely, so removal here is deliberate work: we clear the nesting material and droppings out of the tight space, sanitize the area under the panels, and then fit the mesh to the lower mounting height. Skipping the cleanup and sealing over the mess just traps it against the roof, so the clear-out always comes first.",
+        proofingLocal:
+          "South Tucson roofs are generally older, lower, and closer together than the outer subdivisions. A tight gap under the panels can pack nesting material densely, and snug eaves leave less room to work than a tall raised array. That changes the cleanup more than the principle. Material has to come out before mesh is fitted to the actual mounting height, and every edge needs checking because the next roof is only a few feet away. In a 1.2 square mile city, one open array can become the local flock's reliable shelter very quickly.",
         faqs: [
           {
             q: "Does South Tucson's small size mean it doesn't have its own permit process?",
@@ -481,6 +507,10 @@ export const CITY_CONTEXT = {
           {
             q: "How can I tell from the ground whether pigeons are under my panels?",
             a: `Low rooflines make South Tucson easier to check than most of the metro. Look for droppings streaking down below the eave, and listen for cooing or shuffling above the ceiling in the morning. One pigeon passing through means little. The same birds using the same edge of the array day after day usually means a nest is already started. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">The signs worth acting on</a>.`,
+          },
+          {
+            q: "Does a low South Tucson array make cleanup harder?",
+            a: "It can make the work more deliberate. A tight void packs nests and droppings densely and leaves less hand room than a taller rack. The material still needs to come out before mesh is fitted, because sealing over it traps the mess against the roof.",
           },
         ],
       },
@@ -502,6 +532,10 @@ export const CITY_CONTEXT = {
             q: "Does South Tucson's older housing stock make panels harder to access for cleaning?",
             a: `Usually the opposite — lower, simpler rooflines are typically quicker and easier to work on than a taller custom home further out.`,
           },
+          {
+            q: "Why do low South Tucson panels film over between monsoons?",
+            a: "They sit close to street dust and traffic residue, and flat or low pitch glass holds grime instead of shedding it. That is why buildup here can continue in dry months rather than waiting for monsoon dust and mineral spotting.",
+          },
         ],
       },
     },
@@ -519,7 +553,9 @@ export const CITY_CONTEXT = {
         permitNote:
           `Casas Adobes is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
-          "On the larger Casas Adobes lots, bigger arrays mean more perimeter where nesting material can collect, so we clear and seal the whole array.",
+          "On the larger Casas Adobes lots, bigger arrays mean more perimeter where nesting material can collect, and split roof planes can hide pockets that are invisible from the driveway. The crew clears nests and droppings from each section, checks around wiring and rail ends, sanitizes the underside, and then seals the whole system. On an older Nanini era home, that inspection also confirms how the mesh can clip to the existing hardware without drilling into the roof.",
+        proofingLocal:
+          "Casas Adobes resists a standard setup. Acre plus lots can carry larger arrays, while Nanini era ranch homes sit near later houses with different roofs and mounting hardware. A long perimeter creates more corners, rail ends, and changes in roof plane where a loose fit can leave an entrance. The work starts with measuring the array as built, not estimating from lot size or panel count alone. Mesh is then clipped to the panel frame or rails around the full perimeter. That roof by roof approach is slower to quote, but it is what keeps an older or unusually large system from getting a generic fit.",
         faqs: [
           {
             q: "Do larger Casas Adobes lots mean a bigger panel array to service?",
@@ -532,6 +568,18 @@ export const CITY_CONTEXT = {
           {
             q: "Do you remove pigeons or just install mesh in Casas Adobes?",
             a: "We remove existing nests and droppings, then seal the gap with mesh so pigeons cannot return.",
+          },
+          {
+            q: "Why can two Casas Adobes arrays with the same panel count need different mesh work?",
+            a: "Panel count does not describe the perimeter. Arrays can be split across roof planes, mounted on different hardware, or shaped around the roof. Casas Adobes also spans Nanini era homes and later construction. The quote should follow the measured edges, access, and cleanup found at the house.",
+          },
+          {
+            q: "Can mesh be fitted without drilling into an older Casas Adobes roof?",
+            a: "Yes. The mesh clips to the panel frame or mounting rails, not through the roof surface. An inspection still matters on older systems because rail position and hardware condition determine exactly how the barrier is secured around each edge.",
+          },
+          {
+            q: "Do big lots in Casas Adobes keep pigeons away from the array?",
+            a: "Not reliably. More space can mean a larger roof and more sheltered perimeter, and pigeons range well beyond one property. The deciding factor is whether the gap under the panels is open, not how far the next house sits from yours.",
           },
         ],
       },
@@ -569,6 +617,10 @@ export const CITY_CONTEXT = {
           `Flowing Wells grew out of a former ranch turned suburb during the mid-century housing boom, and it shows: homes here date from every decade since the 1950s, a mix of standard single-family houses and mobile/manufactured homes rather than one uniform subdivision era. That range of roof types and mounting hardware is exactly why we inspect before quoting rather than pricing off a flat rate. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">Why nesting risk depends on roof type as much as location</a>.`,
         permitNote:
           `Flowing Wells is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
+        proofingLocal:
+          "Flowing Wells changes from block to block. Mid century houses, later subdivisions, and manufactured homes can put similar panels over very different pitches, roof surfaces, and mounting hardware. A shallow roof may leave a lower working gap, while older racking can sit less evenly than a recent install. The mesh has to follow those real conditions instead of forcing one straight line around the array. Inspecting first also shows where nesting material has collected against wiring or at a low edge, so cleanup and fit are planned for that roof rather than the neighborhood average.",
+        removalLocal:
+          "Flowing Wells cleanup depends on what the inspection finds under that particular roof. Older racking and shallow manufactured home roofs can leave a tight, uneven void where nesting material packs against wiring and low edges. The nests and droppings come out first, the space is sanitized, and the mesh is fitted to the actual rails in the same visit. Skipping cleanup would trap the mess in the least accessible part of the system.",
         faqs: [
           {
             q: "Does an older roof or a manufactured home change how mesh is installed?",
@@ -585,6 +637,10 @@ export const CITY_CONTEXT = {
           {
             q: "When do Flowing Wells homeowners usually spot nesting starting?",
             a: `Spring is the peak, when pairs look for a sheltered spot to raise young, but Tucson area pigeons breed through much of the year, so a new array can be found in any season. The early signs are droppings on the driveway below the array edge, feathers and nesting material washing off the roof, and birds coming and going from the same spot under the panels. <a href="/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/">How nesting season runs in Tucson, month by month</a>.`,
+          },
+          {
+            q: "Can mesh be installed on a manufactured home in Flowing Wells?",
+            a: "Often, yes, after the roof and mounting hardware are inspected. Lower pitch and manufactured home structures can change access and the way the barrier is clipped to the rails. The answer depends on the actual system, which is why this is not quoted blind from the address alone.",
           },
         ],
       },
@@ -606,6 +662,10 @@ export const CITY_CONTEXT = {
             q: "Does a manufactured home's roof change how cleaning is done?",
             a: `Sometimes — lower-pitch manufactured-home roofs can actually be quicker to access than a steep standard-subdivision roof, which we account for when scheduling.`,
           },
+          {
+            q: "Why do neighboring Flowing Wells homes need different cleaning schedules?",
+            a: "Pitch and housing era change the result. Dust stays longer on shallow mid century and manufactured home roofs than on steeper later roofs, where wind and rain shed more of it. The useful schedule follows your roof and monitoring, not one rhythm for the whole area.",
+          },
         ],
       },
     },
@@ -624,6 +684,8 @@ export const CITY_CONTEXT = {
           `Tanque Verde is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
           "Water is what holds a flock in Tanque Verde. Stock troughs, horse waterers, and Tanque Verde Creek give pigeons everything they need within a short flight of most arrays, so the birds under a panel here are usually established residents, not passersby. Cleanup is the long part of the visit: nests and accumulated droppings come out first, the area is sanitized, and then we seal the gap so the flock has to move on.",
+        proofingLocal:
+          "Tanque Verde properties often give pigeons several roofs to choose from. The house array may be the most sheltered spot, while barns, stables, and other outbuildings keep the flock based nearby. Proofing the panels does not require pretending those buildings are going away. The array is cleared and closed as its own structure, with the full perimeter checked because birds already using the property will test the edges. Large lots can also mean larger systems and longer runs of mesh. Measuring the actual perimeter matters more here than applying a standard suburban assumption.",
         faqs: [
           {
             q: "Do larger Tanque Verde properties need more mesh than a standard house?",
@@ -636,6 +698,18 @@ export const CITY_CONTEXT = {
           {
             q: "Do you remove pigeons or just install mesh in Tanque Verde?",
             a: "We remove existing nests and droppings, then seal the gap with mesh so pigeons cannot return.",
+          },
+          {
+            q: "If pigeons also use our barn, will proofing the solar panels help?",
+            a: "Yes. The barn may keep birds on the property, but it does not give them a route under a properly sealed array. Cleanup and mesh protect the panels and roof even when outbuildings remain part of the landscape.",
+          },
+          {
+            q: "Does a large Tanque Verde array need the short sides sealed too?",
+            a: "Yes. Pigeons use whichever edge is open, and a long downhill barrier does not compensate for a gap at a corner or short side. The full perimeter is measured and closed after nesting material and droppings are removed.",
+          },
+          {
+            q: "Why is a Tanque Verde quote measured instead of priced by the home?",
+            a: "Lot size is a poor substitute for the work. Array perimeter, roof access, mounting height, and the amount of established nesting all change the visit. Measuring those details gives a quote tied to your system rather than a standard subdivision guess.",
           },
         ],
       },
@@ -679,6 +753,8 @@ export const CITY_CONTEXT = {
           `Rita Ranch is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
           "Rita Ranch is home to a lot of Davis-Monthan families, and homes here can sit empty through deployments and long TDYs. An unwatched array gives pigeons months to establish nests unnoticed, so the first job on a return is often a full clear-out: nests and droppings removed, the area under the panels sanitized, and then the gap sealed with mesh in the same visit. Once it is sealed, the array can sit through the next absence without the problem rebuilding.",
+        proofingLocal:
+          "Rita Ranch was built in a fairly consistent early 1990s pattern, and that uniformity shows up under the panels. Similar rooflines and raised gaps make the likely entry edges easier to predict, but they also make the next house an obvious substitute when one array is sealed. The practical response is a complete perimeter, including short sides and corners that are hard to see from the driveway. For Davis-Monthan families whose homes may sit empty, that complete fit matters more than a quick patch at the edge where birds were first noticed.",
         faqs: [
           {
             q: "Does Rita Ranch's HOA have its own architectural review?",
@@ -695,6 +771,10 @@ export const CITY_CONTEXT = {
           {
             q: "My neighbor just had their panels proofed. Will their pigeons move onto my roof?",
             a: `They often try. A flock pushed off one array looks for the nearest similar shelter, and Rita Ranch rooflines are uniform enough that the house next door is usually a close match. It does not always happen, but the weeks right after a neighbor proofs are a good time to check under your own panels for early signs. <a href="/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/">The early signs to look for</a>.`,
+          },
+          {
+            q: "Will bird mesh stand out on a uniform Rita Ranch roofline?",
+            a: "Usually not. It sits in the shadow under the panel edges and clips to the frame or rails, with no structure added above the array. Rita Ranch architectural review can still ask for documentation, and the spec sheet can be provided if your association requires it.",
           },
         ],
       },
@@ -716,6 +796,10 @@ export const CITY_CONTEXT = {
             q: "Since most Rita Ranch homes are the same era, does cleaning take the same amount of time everywhere?",
             a: `Mostly, yes — the community's relatively uniform early-1990s roof style means visits here tend to be quick and predictable.`,
           },
+          {
+            q: "Why does Rita Ranch dust build evenly from street to street?",
+            a: "The early 1990s rooflines sit at similar heights and pitches, while undeveloped lots and open desert leave little landscaped buffer. Desert facing homes collect the most, but interior streets still receive a steady film between visits.",
+          },
         ],
       },
     },
@@ -734,6 +818,8 @@ export const CITY_CONTEXT = {
           `Corona de Tucson is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
           "Most Corona de Tucson arrays are new, on homes in their first years in the Santa Rita foothills, and if birds find the gap before the first nesting season ends, the cleanup is worth doing properly. We remove whatever nesting material and droppings have collected, sanitize the area under the panels, and seal the gap with mesh in the same visit. On a new build the goal is to close the space before a flock treats it as an established site, because clearing out a small start is simpler than clearing out a colony later.",
+        proofingLocal:
+          "Corona de Tucson has added thousands of homes since 2000, so many arrays are still in their first years and many streets are still filling in. New racking leaves a clean sheltered gap from day one. Pigeons do not need an old roof or a mature neighborhood, only access and time. Early proofing is usually simpler because there may be little or no nesting material to remove, but the fit still has to cover the full perimeter. Waiting until droppings appear turns a prevention job into cleanup first, then the same mesh work afterward.",
         faqs: [
           {
             q: "Is Corona de Tucson's rapid growth changing what solar setups look like there?",
@@ -750,6 +836,10 @@ export const CITY_CONTEXT = {
           {
             q: "Does living in unincorporated Corona de Tucson change the proofing job?",
             a: `Not the work on the roof. Corona de Tucson has no town government, so Pima County handles permits and inspections here. Your array still gets an inspection before a quote, starting with mounting height and the size of the gap. We also check whether nesting material has to come out before mesh goes on. Newer racking usually makes for a clean fit, while older ranch-style homes can need a little more adjustment where the roofline is less even.`,
+          },
+          {
+            q: "What changes if we wait a year to proof a new Corona de Tucson array?",
+            a: "The mesh work is similar, but cleanup may not be. A flock that finds the gap can add nests and droppings through much of the year. Early proofing is prevention. Later proofing starts with removing what accumulated, sanitizing, and then closing the same perimeter.",
           },
         ],
       },
@@ -789,6 +879,8 @@ export const CITY_CONTEXT = {
           `SaddleBrooke is unincorporated, so permits and inspections go through Pinal County (with architectural review handled separately by the SaddleBrooke Community Association) rather than a local town government.`,
         removalLocal:
           "SaddleBrooke's golf courses and community lakes, in both SaddleBrooke and SaddleBrooke Ranch, keep a resident flock fed and watered on site all year. Nests under arrays here are usually established colonies by the time anyone notices them, which is why removal and sanitizing come first: we clear the nests and droppings out, clean the space under the panels, and then seal the gap in the same visit.",
+        proofingLocal:
+          "SaddleBrooke and SaddleBrooke Ranch share a predictable housing pattern, with single level homes and a fairly uniform raised gap under most arrays. Predictable does not mean identical. Architectural review is separate in the two communities, and the mesh still has to be measured against the actual rails, roof surface, and panel edges at the house. The golf courses and community lakes keep birds nearby through the year, so the useful test is not whether pigeons visit the neighborhood. It is whether every route under the array is closed after the nests and droppings come out.",
         faqs: [
           {
             q: "Is SaddleBrooke's HOA architectural review stricter than other 55+ communities?",
@@ -801,6 +893,18 @@ export const CITY_CONTEXT = {
           {
             q: "Do you remove pigeons or just install mesh in SaddleBrooke?",
             a: "We remove existing nests and droppings, then seal the gap with mesh so pigeons cannot return.",
+          },
+          {
+            q: "Do SaddleBrooke lakes and golf courses make mesh less effective?",
+            a: "No. They explain why birds stay nearby, but mesh does not depend on moving the flock out of the community. It closes the sheltered space under your panels after cleanup, so nearby water and food no longer come with a nesting site on your roof.",
+          },
+          {
+            q: "Will the mesh be visible from the street in SaddleBrooke?",
+            a: "It is hard to spot on most single level homes because it sits under the panel edge in shadow. The crew clips it to the panel frame or rails rather than drilling into the roof. SaddleBrooke and SaddleBrooke Ranch have separate architectural review, so the right association still needs to be checked.",
+          },
+          {
+            q: "Does bird mesh need a Pinal County permit in SaddleBrooke?",
+            a: "A standard mesh install on an existing array usually does not, because it clips to the panel frame and rails instead of changing the roof structure. SaddleBrooke is unincorporated and Pinal County handles permits, while architectural review is a separate community process.",
           },
         ],
       },
@@ -840,6 +944,8 @@ export const CITY_CONTEXT = {
           `Picture Rocks is unincorporated, so permits and inspections go through Pima County rather than a local town government.`,
         removalLocal:
           "Picture Rocks properties are spread out, with bigger arrays on ranchette lots and desert birds ranging in from open land in every direction. Removal out here means clearing nests and droppings from the full array, sanitizing the space underneath, and sealing the gap in the same visit, even when the nearest neighbor is a quarter mile away. The distance changes the logistics, not the job: a flock that has settled under an isolated array has no reason to leave on its own, so the clear-out has to be complete.",
+        proofingLocal:
+          "Picture Rocks arrays can be isolated without being protected. Wide ranchette lots and open desert around the Tucson Mountains give birds room to range, and a raised array still offers shade and cover that the surrounding land does not. Larger properties may also carry bigger systems, which means more perimeter and more places for nesting material to collect. Distance makes a complete first visit worthwhile. The underside is cleared, the wiring area checked, and the full edge sealed in the same trip instead of leaving a short side for the flock to rediscover.",
         faqs: [
           {
             q: "Does being this close to Saguaro National Park affect service in Picture Rocks?",
@@ -856,6 +962,10 @@ export const CITY_CONTEXT = {
           {
             q: "Are ground-mounted arrays on Picture Rocks ranchette lots at risk too?",
             a: `They can be, but the risk profile is different from a roof mount: a ground array sits closer to the desert floor, so the inspection looks at the mounting height, the clearance underneath, and what is roosting nearby before deciding how the gap gets sealed. Ranchette lots in Picture Rocks carry both styles, which is part of why the quote follows an in-person look rather than a panel count alone. <a href="/guides/pigeons-and-solar-panels/ground-mounted-vs-roof-mounted-pigeon-risk/">Ground-mounted versus roof-mounted pigeon risk, side by side</a>.`,
+          },
+          {
+            q: "Is one visit enough for an isolated Picture Rocks array?",
+            a: "For most homes, yes. Nest removal, sanitizing, and the full mesh perimeter are planned as one visit. That matters out here because leaving an edge open or returning later for cleanup gives a desert flock time to settle back under the panels.",
           },
         ],
       },
@@ -876,6 +986,10 @@ export const CITY_CONTEXT = {
           {
             q: "Does being this close to Saguaro National Park affect a cleaning visit?",
             a: `Not for permitting or access — there's no park-adjacency restriction — but larger, farther-apart properties out here do factor into scheduling.`,
+          },
+          {
+            q: "Does an unpaved road really change a Picture Rocks cleaning schedule?",
+            a: "It can. Passing vehicles lift fine dirt that settles on the nearest roofs, and ranchette lots have little landscaping to catch it first. Homes fronting dirt roads often collect more than homes a street back on pavement.",
           },
         ],
       },
