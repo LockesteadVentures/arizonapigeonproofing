@@ -29,6 +29,9 @@ If pigeons have been roosting under your array, cleaning without addressing the 
 
 Rather than publish a generic flat fee that doesn't hold up once a crew sees your roof, Arizona Pigeon Proofing quotes a flat per-panel rate based on your specific array — count, pitch, access, and condition all factored in before you get a number. Typical quote turnaround is 24-48 hours from when you call or submit the form, and most jobs finish same-day once scheduled, with before-and-after photos either way.
 
+
+Your quote is per home because roof access and soiling differ across the metro. The local pages for [Oro Valley](/solar-panel-cleaning/oro-valley/), [Catalina Foothills](/solar-panel-cleaning/catalina-foothills/), [Casas Adobes](/solar-panel-cleaning/casas-adobes/), [SaddleBrooke](/solar-panel-cleaning/saddlebrooke/), and [Tanque Verde](/solar-panel-cleaning/tanque-verde/) explain the conditions that shape each job.
+
 ## FAQ
 
 **Does the cleaning method affect the price?**
