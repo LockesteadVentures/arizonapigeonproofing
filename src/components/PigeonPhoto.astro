@@ -2,13 +2,28 @@
 // Supporting photo for the pigeon-proofing pages (hub + every city page).
 // Describes the scene only -- it is not presented as a completed customer job.
 import { Picture } from "astro:assets";
-import photo from "../assets/pigeons-on-solar-roof.jpg";
+import sharedPhoto from "../assets/pigeons-on-solar-roof.jpg";
+import oroValley from "../assets/pigeon-proofing-oro-valley.jpg";
+import meshCorner from "../assets/pigeon-proofing-mesh-corner.jpg";
+
+// Unique illustrative scenes for the hub and Oro Valley (Dec 11, 2026).
+// Generated atmosphere only: not a customer job or crew. Mesh is shown as a
+// skirt wrapping the full array perimeter. Keyed by URL, template untouched.
+const parts = Astro.url.pathname.split("/").filter(Boolean);
+const isHub = parts.length === 1;
+const isOroValley = parts[1] === "oro-valley";
+const photo = isHub ? meshCorner : isOroValley ? oroValley : sharedPhoto;
+const alt = isHub
+  ? "A pigeon on terracotta tile outside black stainless mesh wrapping the full perimeter of a rooftop solar array in Tucson, Arizona"
+  : isOroValley
+    ? "Pigeons walking, perching and landing outside black stainless mesh fitted around the full perimeter of a tile-roof solar array in Oro Valley, Arizona"
+    : "A pigeon standing on a terracotta tile roof in front of black stainless mesh fitted around the edge of a rooftop solar array";
 ---
 
 <figure class="pigeon-photo">
   <Picture
     src={photo}
-    alt="A pigeon standing on a terracotta tile roof in front of black stainless mesh fitted around the edge of a rooftop solar array"
+    alt={alt}
     widths={[480, 760, 1140]}
     sizes="(max-width: 800px) 100vw, 760px"
     formats={["avif", "webp"]}

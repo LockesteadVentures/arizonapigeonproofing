@@ -4,14 +4,34 @@
 import { Picture } from "astro:assets";
 import halfPhoto from "../assets/panel-cleaning-half.jpg";
 import techPhoto from "../assets/panel-cleaning-tech.jpg";
+import oroValley from "../assets/solar-panel-cleaning-oro-valley.jpg";
+import catalinaFoothills from "../assets/solar-panel-cleaning-catalina-foothills.jpg";
+import casasAdobes from "../assets/solar-panel-cleaning-casas-adobes.jpg";
+import saddlebrooke from "../assets/solar-panel-cleaning-saddlebrooke.jpg";
+import tanqueVerde from "../assets/solar-panel-cleaning-tanque-verde.jpg";
+import marana from "../assets/solar-panel-cleaning-marana.jpg";
+
+// Unique illustrative scenes for the highest-value cleaning pages (Dec 11, 2026).
+// Generated atmosphere only: not a customer job, crew, or before and after.
+// Keyed by URL so the shared city template needs no image props.
+const CITY_PHOTOS = {
+  "oro-valley": { photo: oroValley, alt: "Pollen and desert dust film on rooftop solar panels of a tile-roof stucco home below the Santa Catalina Mountains in Oro Valley, Arizona", caption: "Spring pollen and dust settle as a pale film on panels below the Catalinas." },
+  "catalina-foothills": { photo: catalinaFoothills, alt: "Monsoon-spotted solar panels on a hillside adobe home in the Catalina Foothills above Tucson, Arizona", caption: "Dried monsoon rain leaves mineral spots and dust streaks on the glass." },
+  "casas-adobes": { photo: casasAdobes, alt: "Dust-dulled solar panels on a low-pitch shingle roof of an older ranch home with a mesquite tree in Casas Adobes, Arizona", caption: "A thin film of dust and pollen dulls the glass on low-pitch roofs." },
+  saddlebrooke: { photo: saddlebrooke, alt: "Blotchy dew-cemented grime on rooftop solar panels near a golf fairway and desert lake in SaddleBrooke, Arizona", caption: "Morning dew can cement dust into blotchy patches that rain does not rinse off." },
+  "tanque-verde": { photo: tanqueVerde, alt: "Reddish-tan desert dust coating solar panels on a tile roof with saguaros and the Rincon Mountains in Tanque Verde, Arizona", caption: "Open desert dust builds up across the whole array." },
+  marana: { photo: marana, alt: "Pale agricultural dust on solar panels of a newer stucco home at the edge of flat farmland in Marana, Arizona", caption: "Field and desert dust leave panels chalky at the edge of town." },
+};
+const citySlug = Astro.url.pathname.split("/").filter(Boolean)[1];
+const cityPhoto = CITY_PHOTOS[citySlug];
 
 const { variant = "half" } = Astro.props;
 const isTech = variant === "tech";
-const photo = isTech ? techPhoto : halfPhoto;
-const alt = isTech
+const photo = isTech ? techPhoto : (cityPhoto?.photo ?? halfPhoto);
+const alt = !isTech && cityPhoto ? cityPhoto.alt : isTech
   ? "A technician in a safety harness washing a rooftop solar array with a water-fed pole brush in Tucson, Arizona"
   : "One half of a rooftop solar array coated in tan desert dust and monsoon spots, the other half freshly washed and gleaming";
-const caption = isTech
+const caption = !isTech && cityPhoto ? cityPhoto.caption : isTech
   ? "A water-fed pole and a soft brush, run from the roof."
   : "A season of desert dust on the left. Washed clean on the right.";
 ---
