@@ -19,7 +19,7 @@ const seo = SERVICE_SEO[SERVICE];
 const ctx = CITY_CONTEXT.tucson.content[SERVICE];
 const { signs, methodology } = SERVICE_CONTENT[SERVICE].hub;
 
-const quoteUrl = `/quote/?metro=tucson&address=${encodeURIComponent("Tucson")}&service=${encodeURIComponent("Pigeon proofing")}`;
+const quoteUrl = `/quote/?metro=tucson&service=${encodeURIComponent("Pigeon proofing")}`;
 
 // "Droppings" is one bullet on the pillar; here it is split so the patio/driveway case
 // the plan asks for reads as its own sign.
@@ -115,6 +115,7 @@ const nearby = [
       <div class="glance-box">
         <p class="glance-title">At a glance</p>
         <p class="glance-items">{"Cost: $750 to $2,500 per home, set by roof pitch, setup, and panel count · Timing: one visit for most homes · Material: stainless mesh clipped to the panel rails, never drilled into the roof · Quote: free, by form, reply in 24 to 48 hours"}</p>
+        <p class="glance-estimator"><a href="/pigeon-proofing-cost-estimator/" data-gtm-event="cta_click" data-gtm-params={`{"cta_location":"tucson_flagship_glance_estimator","metro":"tucson","service":"${SERVICE}"}`}>Estimate my cost</a> from your panel count and pigeon activity.</p>
       </div>
       <figure class="page-photo">
           <Picture src={flagshipPhoto} alt="A pigeon standing at the shaded gap under a raised solar array on a flat foam roof in Tucson, with two more pigeons on the array rail" widths={[480, 760, 1140]} sizes="(max-width: 800px) 100vw, 760px" formats={["avif", "webp"]} loading="eager" decoding="async" />
@@ -188,6 +189,16 @@ const nearby = [
   <section class="alt">
     <div class="wrap narrow">
       <PriceBlock service="proofing" heading="What solar panel bird proofing costs in Tucson" city="Tucson" />
+      <div class="mid-cta">
+        <div>
+          <h3>Want the exact price for your Tucson home?</h3>
+          <p>Most jobs run $750 to $2,500. The form asks for your name, phone, home address, and service, with Tucson and pigeon proofing preselected.</p>
+        </div>
+        <div class="mid-cta-actions">
+          <a href={quoteUrl} class="btn amber" data-gtm-event="cta_click" data-gtm-params={`{"cta_location":"tucson_flagship_midpage","metro":"tucson","service":"${SERVICE}"}`}>Get My Free Quote</a>
+          <a href="/pigeon-proofing-cost-estimator/" class="btn outline" data-gtm-event="cta_click" data-gtm-params={`{"cta_location":"tucson_flagship_midpage_estimator","metro":"tucson","service":"${SERVICE}"}`}>Estimate My Cost</a>
+        </div>
+      </div>
       <h2>Timing: clear nests before monsoon season</h2>
       <p>
         Arizona's official monsoon season runs June 15 to September 30. It is worth clearing nests and sealing the gap
@@ -242,7 +253,7 @@ const nearby = [
       <div class="cta-band">
         <div>
           <h2>Ready for a free Tucson quote?</h2>
-          <p>Tell us what you're seeing and a local crew gets back to you within 24-48 hours.</p>
+          <p>The form asks for your name, phone, home address, and service. A local crew replies within 24 to 48 hours.</p>
         </div>
         <a href={quoteUrl} class="btn amber" data-gtm-event="cta_click" data-gtm-params={`{"cta_location":"city_page_footer_cta","metro":"tucson","service":"${SERVICE}"}`}>Get a Free Tucson Quote</a>
       </div>
@@ -308,5 +319,28 @@ const nearby = [
 
   @media (max-width: 700px) {
     .cross-links { grid-template-columns: 1fr; }
+  }
+
+  .btn { min-height: 48px; justify-content: center; }
+  .cta-note { color: #c9d4d0; font-size: 0.9rem; margin: -0.7rem 0 1.4rem; }
+  .glance-box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.2rem; margin-bottom: 1.8rem; }
+  .glance-title { font-family: ui-monospace, monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--teal); font-weight: 700; margin: 0 0 0.4rem; }
+  .glance-items { margin: 0; font-size: 0.92rem; line-height: 1.6; }
+  .glance-estimator { margin: 0.7rem 0 0; font-size: 0.92rem; }
+  .glance-estimator a { font-weight: 700; color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
+  .mid-cta { margin-top: 2rem; padding: 1.3rem; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; }
+  .mid-cta h3 { font-size: 1.15rem; margin-bottom: 0.35rem; }
+  .mid-cta p { margin: 0; color: var(--text-dim); font-size: 0.92rem; max-width: 46ch; }
+  .mid-cta-actions { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+  .pill, .city-card { min-height: 48px; }
+  .pill { display: inline-flex; align-items: center; }
+  .city-card { display: flex; align-items: center; }
+
+  @media (max-width: 700px) {
+    section { padding: 3rem 0; }
+    .page-hero .wrap { padding: 2.6rem 1.25rem 3rem; }
+    .page-hero h1 { font-size: 2rem; }
+    .cta-band { padding: 1.6rem; }
+    .mid-cta-actions, .mid-cta-actions .btn { width: 100%; }
   }
 </style>
