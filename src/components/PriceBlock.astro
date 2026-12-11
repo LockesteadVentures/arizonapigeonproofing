@@ -25,10 +25,9 @@ const hasPlaceholder = JSON.stringify([ranges, bundleNote]).includes("[[CLIENT:"
 const visible = !(hasPlaceholder && import.meta.env.PROD);
 
 const serviceOption = service === "proofing" ? "Pigeon proofing" : "Solar panel cleaning";
-const quoteUrl =
-  `/quote/?metro=tucson` +
-  (city ? `&address=${encodeURIComponent(city)}` : "") +
-  `&service=${encodeURIComponent(serviceOption)}`;
+// No address param: a city name is not an address, and the quote form only
+// prefills an address that contains a digit and is at least 8 characters.
+const quoteUrl = `/quote/?metro=tucson&service=${encodeURIComponent(serviceOption)}`;
 ---
 
 {visible && (

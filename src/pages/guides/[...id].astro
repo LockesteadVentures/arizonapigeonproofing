@@ -30,10 +30,10 @@ const articleSchema = {
   headline: entry.data.title,
   description: entry.data.description,
   datePublished: entry.data.publishDate.toISOString(),
-  // No separate last-edited tracking on these static files -- publishDate is
-  // also the most recent truth we have, so it doubles as dateModified rather
-  // than omitting the field Google's Article guidelines recommend.
-  dateModified: entry.data.publishDate.toISOString(),
+  // updatedDate is set by hand only when a guide is actually revised. Without
+  // it, publishDate is the most recent truth we have, so it doubles as
+  // dateModified rather than omitting the field.
+  dateModified: (entry.data.updatedDate ?? entry.data.publishDate).toISOString(),
   author: { "@type": "Organization", name: "Arizona Pigeon Proofing Crew" },
   publisher: { "@type": "Organization", name: "Arizona Pigeon Proofing" },
   ...(guideImage ? { image: new URL(guideImage.src, Astro.site).toString() } : {}),

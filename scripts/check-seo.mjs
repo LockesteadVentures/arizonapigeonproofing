@@ -17,6 +17,8 @@
 //  6. Internal links resolve (page exists, #fragment exists), and no page in the
 //     sitemap is an orphan (zero inbound internal links).
 //  7. noindex pages (terms, privacy) are absent from the sitemap.
+//  8. Every built page has a canonical, an og:image, and exactly one h1.
+//     (walk() only collects index.html files, so 404.html is out of scope.)
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
 
@@ -110,6 +112,12 @@ for (const { path, html } of pages) {
   } else if (visible.length && !faqSchemas.length) {
     fail(path, "visible FAQ but no FAQPage schema");
   }
+
+  // 8
+  if (!/<link[^>]+rel="canonical"[^>]+href="[^"]+"/.test(html)) fail(path, "missing canonical");
+  if (!/<meta[^>]+property="og:image"[^>]+content="[^"]+"/.test(html)) fail(path, "missing og:image");
+  const h1Count = [...html.matchAll(/<h1[\s>]/g)].length;
+  if (h1Count !== 1) fail(path, `has ${h1Count} h1 elements (expected exactly 1)`);
 }
 
 for (const [t, ps] of titles) if (ps.length > 1) fail(ps.join(", "), `duplicate title: ${t}`);

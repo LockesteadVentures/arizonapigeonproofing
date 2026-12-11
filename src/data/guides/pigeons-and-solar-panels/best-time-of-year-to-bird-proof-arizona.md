@@ -1,11 +1,12 @@
 ---
-title: "Best Time of Year to Pigeon-Proof Solar Panels in Arizona"
-description: "When to bird proof solar panels in Arizona: aim for late winter through early spring, before nesting season and before monsoon heat complicates the job."
+title: "Best Time to Bird Proof Solar Panels in Tucson"
+description: "The best time to bird proof solar panels in Tucson is January through April, before nesting picks up. See the month by month calendar."
 publishDate: 2026-08-20
+updatedDate: 2026-12-11
 draft: false
 ---
 
-The best window to bird-proof solar panels in Arizona is late winter through early spring — roughly February through April — before pigeons start nesting in earnest and before summer heat and monsoon storms make roof work harder. Getting mesh installed before nesting season means you're sealing empty space instead of removing an established nest first, which is faster, cleaner, and cheaper. If you missed that window, fall (after monsoon season winds down) is the next-best option.
+The best window to bird proof solar panels in Tucson is January through April, before pigeons start nesting in earnest and before summer heat and monsoon storms make roof work harder. Getting mesh installed before nesting season means you're sealing empty space instead of removing an established nest first, which is faster, cleaner, and cheaper. If you missed that window, fall (after monsoon season winds down) is the next-best option.
 
 | Month | Nesting activity | Roof-work conditions | Verdict |
 |---|---|---|---|
@@ -39,6 +40,28 @@ Since a bird-proofing crew is already on your roof, it's worth pairing the visit
 
 If you're not sure where your roof or HOA stands on timing, a quick look at [why pigeons nest under solar panels in the first place](/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/) explains what makes the space so attractive to them, and our [monsoon season guide](/guides/solar-panel-cleaning-arizona/monsoon-season-solar-panels/) covers why cleaning timing matters just as much as bird-proofing timing. For the full picture on pigeons and solar panels, see our [complete guide](/guides/pigeons-and-solar-panels/).
 
+## A December and January planning checklist
+
+December is a fine month to get this sorted. Nesting activity is low, and January opens the prime window in the table above. A little groundwork now makes the quote faster.
+
+- Walk the yard and look up from the ground. Look for droppings below the panel edge. Nesting material poking out from under the array is worth noting too.
+- Listen for cooing from the roof in the morning. Note roughly when you first noticed any of it.
+- Take photos from the ground if they show the problem clearly. There is no need to get on the roof for this.
+- If your HOA has a process for exterior work, ask what it needs from you. That step can take longer than the install.
+- Send the quote form before spring, while the calendar is still in your favor.
+
+## If birds are already there
+
+Do not wait for the prime window. An occupied array gets messier, not cleaner. Start with the [signs of pigeons under solar panels](/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/) if you are not sure what you are seeing. The [what to do first guide](/guides/pigeons-and-solar-panels/pigeons-under-solar-panels-what-to-do/) covers the order of operations once you are sure.
+
+Species matters before anyone touches a nest. The [pigeons vs doves vs sparrows guide](/guides/pigeons-and-solar-panels/pigeons-vs-doves-vs-sparrows-under-solar-panels/) explains the identification cues. If you think a nest is active, say so in the quote form. For how the year usually runs here, see [pigeon nesting season in Tucson](/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/).
+
+## What proofing costs in Tucson
+
+Solar panel bird proofing runs $750 to $2,500 depending on roof pitch, setup, and number of panels. The [pigeon proofing cost estimator](/pigeon-proofing-cost-estimator/) gives you a rough figure for your home before you talk to anyone.
+
+For the service itself, see [solar panel pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/). Quotes are free and handled by form. Send the [quote form](/quote/) with what you have noticed and expect a reply in 24 to 48 hours.
+
 ## FAQ
 
 **Is winter too cold to bird-proof solar panels in Tucson?**
@@ -50,4 +73,6 @@ It can, but expect more scheduling flexibility to be needed. Storm cells can del
 **What if pigeons are already nesting under my panels right now?**
 Don't wait for a "better" season. An active nest should be addressed as soon as possible — the longer it sits, the more mess and potential panel damage accumulates. Nest removal and mesh installation can happen together in one visit regardless of time of year.
 
-Ready to get ahead of nesting season? [Get a quote](/quote/) or learn more about our [pigeon-proofing installation](/pigeon-proofing-solar-panels/) for Tucson-area homes.
+## Next step
+
+Ready to get ahead of nesting season? [Get a quote](/quote/) or learn more about our [pigeon proofing installation](/pigeon-proofing-solar-panels/) for Tucson area homes.

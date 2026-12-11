@@ -7,6 +7,7 @@ import CleaningPhoto from "./CleaningPhoto.astro";
 import { SERVICE_SEO } from "../lib/seo.js";
 import PriceBlock from "./PriceBlock.astro";
 import { LIVE_CITIES } from "../data/locations.js";
+import { CITY_SERVICE_EXTRAS } from "../data/cityServiceExtras.js";
 
 interface Props {
   city: { slug: string; name: string; region: string; tier: number };
@@ -40,14 +41,17 @@ const PILLAR_ANCHORS: Record<string, string[]> = {
 const cityIndex = Math.max(0, LIVE_CITIES.findIndex((c) => c.slug === city.slug));
 const pillarAnchor = PILLAR_ANCHORS[service.slug][cityIndex % PILLAR_ANCHORS[service.slug].length];
 const pageContent = cityContext.content[service.slug];
+// Optional hand-written additions for exactly this city and service, if any.
+const extra = CITY_SERVICE_EXTRAS[`${service.slug}/${city.slug}`];
+const faqs = [...pageContent.faqs, ...(extra?.faqs ?? [])];
 
-// Prefills the quote form's metro/city/service fields for whoever clicks through
+// Prefills the quote form's metro and service fields for whoever clicks through
 // from this page, instead of making them retype what we already know.
 const SERVICE_OPTION_TEXT: Record<string, string> = {
   "pigeon-proofing-solar-panels": "Pigeon proofing",
   "solar-panel-cleaning": "Solar panel cleaning",
 };
-const quoteUrl = `/quote/?metro=${encodeURIComponent(city.region)}&address=${encodeURIComponent(city.name)}&service=${encodeURIComponent(SERVICE_OPTION_TEXT[service.slug] ?? "")}`;
+const quoteUrl = `/quote/?metro=${encodeURIComponent(city.region)}&service=${encodeURIComponent(SERVICE_OPTION_TEXT[service.slug] ?? "")}`;
 
 // "At a glance" summary box items, one string per service, rendered under the hero
 // on every city page (AI-answer / snippet friendly quick facts).
@@ -66,7 +70,7 @@ const stripTags = (html: string) => html.replace(/<[^>]+>/g, "");
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: pageContent.faqs.map((f: any) => ({
+  mainEntity: faqs.map((f: any) => ({
     "@type": "Question",
     name: f.q,
     acceptedAnswer: { "@type": "Answer", text: stripTags(f.a) },
@@ -107,8 +111,8 @@ const breadcrumbSchema = {
 ---
 
 <BaseLayout
-  title={seo.title(city.name)}
-  description={seo.meta(city.name)}
+  title={extra?.seo?.title ?? seo.title(city.name)}
+  description={extra?.seo?.meta ?? seo.meta(city.name)}
   pageData={{ content_group: "city_service_page", metro: city.region, service: service.slug, city: city.slug }}
   areaServed={{ name: city.name }}
 >
@@ -201,11 +205,30 @@ const breadcrumbSchema = {
     </section>
   )}
 
+  {extra?.sections && (
+    <section>
+      <div class="wrap narrow">
+        {extra.sections.map((section: any) => (
+          <>
+            <h2>{section.heading}</h2>
+            {section.paragraphs.map((paragraph: string) => <p set:html={paragraph} />)}
+            {section.list && (
+              <ul class="extra-list">
+                {section.list.map((item: string) => <li>{item}</li>)}
+              </ul>
+            )}
+            {section.closing && <p>{section.closing}</p>}
+          </>
+        ))}
+      </div>
+    </section>
+  )}
+
   <section>
     <div class="wrap narrow">
       <h2>Frequently asked in {city.name}</h2>
       <div class="faq-list">
-        {pageContent.faqs.map((f: any) => (
+        {faqs.map((f: any) => (
           <details class="faq-item">
             <summary>{f.q}</summary>
             <p set:html={f.a} />
@@ -286,6 +309,7 @@ const breadcrumbSchema = {
   .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 0.9rem 1.1rem; }
   .faq-item summary { font-weight: 700; cursor: pointer; font-size: 0.95rem; }
   .faq-item p { margin: 0.7rem 0 0; color: var(--text-dim); font-size: 0.92rem; }
+  .extra-list { margin: 0.8rem 0 1rem; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.3rem; }
   .faq-pointer { margin-top: 1.2rem; font-size: 0.9rem; color: var(--text-dim); }
   .faq-pointer a { font-weight: 700; color: var(--teal); }
 
