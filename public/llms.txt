@@ -35,3 +35,15 @@ Informational guides for Arizona homeowners, organized as four topic hubs with i
 - [Contact](https://www.arizonapigeonproofing.com/contact/)
 - [Privacy Policy](https://www.arizonapigeonproofing.com/privacy/)
 - [Terms of Service](https://www.arizonapigeonproofing.com/terms/)
+
+## Dense markdown for AI agents
+
+Public markdown files with the same facts as the human pages, generated at build time from the site's canonical data. Not linked in site navigation. If a fact here and a human page ever disagree, the human page wins.
+
+- [Everything in one file](https://www.arizonapigeonproofing.com/llms-full.txt): business facts, both services, all live cities, every question and answer, and the full text of every published guide.
+- [Business facts](https://www.arizonapigeonproofing.com/agents/business.md): what the service is and is not, Tucson Metro only, form-only quotes, published proofing range.
+- [Pigeon proofing](https://www.arizonapigeonproofing.com/agents/pigeon-proofing.md): signs, process, mesh and mounting, cleanup, price model, timing.
+- [Solar panel cleaning](https://www.arizonapigeonproofing.com/agents/solar-panel-cleaning.md): deionized method, cadence, output loss with sources, what cleaning cannot fix.
+- [Service areas](https://www.arizonapigeonproofing.com/agents/service-areas.md): all 15 live Tucson-area cities with verified local context and canonical URLs.
+- [Questions and answers](https://www.arizonapigeonproofing.com/agents/faqs.md): general buyer questions plus every city question.
+- [Guides index](https://www.arizonapigeonproofing.com/agents/guides.md): every published guide with canonical URL and description.
