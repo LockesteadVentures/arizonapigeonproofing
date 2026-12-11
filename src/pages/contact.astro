@@ -30,7 +30,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
         <p>Send the form below and a local crew follows up within 24 to 48 hours with a quote based on your roof and your array. No obligation, and no pressure to book.</p>
       </div>
       <div class="quote-form-box">
-<form class="quote-form" id="quote-form">
+<form class="quote-form" id="quote-form" method="post">
           <label>
             Name
             <input type="text" name="name" autocomplete="name" required />
@@ -48,8 +48,8 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
           </label>
           <label>
             Address
-            <input type="text" name="address" placeholder="e.g. 123 W Calle Real, Oro Valley, AZ 85737" required />
-            <span class="field-note">Your address is only used to route your request and quote the job.</span>
+            <input type="text" name="address" autocomplete="street-address" aria-describedby="address-note" placeholder="e.g. 123 W Calle Real, Oro Valley, AZ 85737" required />
+            <span class="field-note" id="address-note">Your address is only used to route your request and quote the job.</span>
           </label>
           <label>
             What do you need?
@@ -75,7 +75,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
     </div>
   </section>
   {recaptchaSiteKey && (
-    <script is:inline src={`https://www.google.com/recaptcha/api.js?render=${recaptchaSiteKey}`}></script>
+    <script is:inline defer src={`https://www.google.com/recaptcha/api.js?render=${recaptchaSiteKey}`}></script>
   )}
 </BaseLayout>
 
@@ -96,7 +96,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   .quote-form { display: flex; flex-direction: column; gap: 1.1rem; }
   .quote-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem; font-weight: 600; }
   .quote-form input, .quote-form select {
-    font: inherit; font-size: 1rem; min-height: 48px; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
+    font: inherit; font-size: 1rem; min-height: 48px; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border-strong);
     background: var(--bg); color: var(--text);
   }
   .quote-form button { margin-top: 0.4rem; }
@@ -105,7 +105,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   .field-note { font-size: 0.78rem; font-weight: 400; color: var(--text-dim); }
   .form-status { font-size: 0.85rem; min-height: 1.2em; }
   .form-status[data-state="success"] { color: var(--teal); font-weight: 600; }
-  .form-status[data-state="error"] { color: var(--amber-dark); font-weight: 600; }
+  .form-status[data-state="error"] { color: var(--error); font-weight: 600; }
   @media (max-width: 640px) {
     section { padding: 1.5rem 0 2.5rem; }
     .page-hero { padding: 0; }
