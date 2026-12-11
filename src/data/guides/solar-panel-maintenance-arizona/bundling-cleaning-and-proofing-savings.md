@@ -2,6 +2,7 @@
 title: "Bundling Pigeon-Proofing and Cleaning: What You Actually Save"
 description: "Wondering whether to bundle solar panel cleaning and pigeon proofing into one visit? Here's the real math on roof access, crew time, and when it pays off."
 publishDate: 2026-08-20
+updatedDate: 2026-12-11
 draft: false
 ---
 
@@ -41,7 +42,7 @@ Bundling isn't free of tradeoffs. If your roof only needs proofing and the panel
 
 ## Next step
 
-If you're not sure whether your panels need proofing, cleaning, or both, that's exactly what a quote call sorts out — tell the crew what you're seeing (droppings, dust, a strange sound at dawn) and they'll quote the actual work your roof needs. [Get a quote](/quote/) or read more about [pigeon proofing](/pigeon-proofing-solar-panels/) and [solar panel cleaning](/solar-panel-cleaning/) as standalone services. If you're already dealing with pigeon-related damage rather than just deciding whether to bundle, see [what pigeon damage actually costs](/guides/pigeons-and-solar-panels/pigeon-damage-cost/); if you're still choosing who to hire, our guide on [how to choose a maintenance company](/guides/solar-panel-maintenance-arizona/how-to-choose-a-maintenance-company/) covers what to ask. Both are part of our broader [Arizona solar panel maintenance guide](/guides/solar-panel-maintenance-arizona/).
+If you're not sure whether your panels need proofing, cleaning, or both, that is exactly what the quote form sorts out. Describe what you are seeing, such as droppings, dust, or a strange sound at dawn, and the crew will quote the actual work your roof needs. [Get a quote](/quote/) or read more about [pigeon proofing](/pigeon-proofing-solar-panels/) and [solar panel cleaning](/solar-panel-cleaning/) as standalone services. If you're already dealing with pigeon-related damage rather than just deciding whether to bundle, see [what pigeon damage actually costs](/guides/pigeons-and-solar-panels/pigeon-damage-cost/); if you're still choosing who to hire, our guide on [how to choose a maintenance company](/guides/solar-panel-maintenance-arizona/how-to-choose-a-maintenance-company/) covers what to ask. Both are part of our broader [Arizona solar panel maintenance guide](/guides/solar-panel-maintenance-arizona/).
 
 ## FAQ
 
@@ -55,4 +56,4 @@ After. If a nest is removed as part of the proofing install, it typically leaves
 Then bundling doesn't help. If your panels are already proofed and were cleaned recently, or if there's no bird activity and no dust buildup, book only the service you actually need.
 
 **How do I know if I have an active pigeon problem before booking?**
-Look for droppings or feathers on or near the panels, and listen for cooing at dawn. If you're not sure, describe what you're seeing when you call — the crew can help you figure out if proofing is warranted before you book anything.
+Look for droppings or feathers on or near the panels, and listen for cooing at dawn. If you're not sure, describe what you are seeing on the quote form. The crew can help you figure out if proofing is warranted before you book anything.

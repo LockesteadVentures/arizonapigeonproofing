@@ -49,7 +49,7 @@ If you are seeing these signs now, use the [step by step triage for pigeons unde
 
 ## What to note before you ask for a quote
 
-You do not need to climb onto the roof to make the first call useful. From the ground, note which array edge shows droppings or debris, whether birds walk under the panels or only perch on top, how long the noise has been going on, and whether the roof is tile, foam, or a mix. Ground level photos of the array edge help. Roof profile matters because [bird mesh on Tucson roof types](/guides/pigeons-and-solar-panels/tucson-roof-types-bird-mesh/) is fitted differently on curved tile than on a raised foam roof array.
+You do not need to climb onto the roof to make the quote request useful. From the ground, note which array edge shows droppings or debris, whether birds walk under the panels or only perch on top, how long the noise has been going on, and whether the roof is tile, foam, or a mix. Ground level photos of the array edge help. Roof profile matters because [bird mesh on Tucson roof types](/guides/pigeons-and-solar-panels/tucson-roof-types-bird-mesh/) is fitted differently on curved tile than on a raised foam roof array.
 
 Pigeon proofing in Tucson typically runs $750 to $2,500 depending on roof pitch, setup, and number of panels. Run your panel count and activity level through the [cost estimator](/pigeon-proofing-cost-estimator/) for a planning range, then use the form for a quote on the actual roof.
 
