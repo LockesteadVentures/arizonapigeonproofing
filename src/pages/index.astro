@@ -167,10 +167,10 @@ const restCities = [
         <h2>Serving Arizona, metro by metro.</h2>
         <p>Live in Tucson Metro today, expanding to Phoenix and statewide as we bring on crews in new markets.</p>
       </div>
-      <div class="region-tabs" role="tablist">
-        <button class="region-tab" role="tab" aria-selected="true" data-region="tuc">Tucson Metro</button>
-        <button class="region-tab" role="tab" aria-selected="false" data-region="phx">Phoenix Metro</button>
-        <button class="region-tab" role="tab" aria-selected="false" data-region="rest">Rest of Arizona</button>
+      <div class="region-tabs">
+        <button class="region-tab" aria-pressed="true" data-region="tuc">Tucson Metro</button>
+        <button class="region-tab" aria-pressed="false" data-region="phx">Phoenix Metro</button>
+        <button class="region-tab" aria-pressed="false" data-region="rest">Rest of Arizona</button>
       </div>
       <div class="region-panel active" data-region-panel="tuc">
         <p class="pill-group-label">Primary service areas</p>
@@ -273,10 +273,10 @@ const restCities = [
 
   .locations-band { background: var(--surface-2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
   .region-tabs { display: flex; gap: 0.5rem; margin-bottom: 1.6rem; flex-wrap: wrap; }
-  .region-tab { padding: 0.5rem 1rem; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); font-size: 0.85rem; font-weight: 600; }
-  .region-tab[aria-selected="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .region-tab { min-height: 48px; padding: 0.5rem 1rem; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); font-size: 0.85rem; font-weight: 600; }
+  .region-tab[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
   .city-pills { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-  .city-pill { padding: 0.5rem 1rem; border-radius: 99px; background: var(--surface); border: 1px solid var(--border); font-size: 0.85rem; }
+  .city-pill { display: inline-flex; align-items: center; min-height: 48px; padding: 0.5rem 1rem; border-radius: 99px; background: var(--surface); border: 1px solid var(--border); font-size: 0.85rem; }
   .city-pill:hover { border-color: var(--teal); color: var(--teal); }
   .city-pill.soon { color: var(--text-dim); font-style: italic; }
   .city-pill.primary { font-weight: 700; border-color: var(--teal); background: var(--teal-soft); color: var(--teal); }
@@ -301,8 +301,8 @@ const restCities = [
   const tabs = document.querySelectorAll<HTMLButtonElement>(".region-tab");
   tabs.forEach((tab) => {
     tab.addEventListener("click", () => {
-      tabs.forEach((t) => t.setAttribute("aria-selected", "false"));
-      tab.setAttribute("aria-selected", "true");
+      tabs.forEach((t) => t.setAttribute("aria-pressed", "false"));
+      tab.setAttribute("aria-pressed", "true");
       document.querySelectorAll(".region-panel").forEach((p) => p.classList.remove("active"));
       document.querySelector(`[data-region-panel="${tab.dataset.region}"]`)?.classList.add("active");
       window.dataLayer = window.dataLayer || [];

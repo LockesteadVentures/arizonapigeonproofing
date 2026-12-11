@@ -90,9 +90,9 @@ const faqs = [
       <table class="tiers">
         <thead>
           <tr>
-            <th>Cleanup tier</th>
-            <th>What the crew finds</th>
-            <th>Added to the estimate</th>
+            <th scope="col">Cleanup tier</th>
+            <th scope="col">What the crew finds</th>
+            <th scope="col">Added to the estimate</th>
           </tr>
         </thead>
         <tbody>
@@ -137,7 +137,7 @@ const faqs = [
   .est-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
   .est-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem; font-weight: 600; }
   .est-form select {
-    font: inherit; font-size: 1rem; min-height: 48px; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border);
+    font: inherit; font-size: 1rem; min-height: 48px; padding: 0.65rem 0.8rem; border-radius: 8px; border: 1px solid var(--border-strong);
     background: var(--bg); color: var(--text);
   }
   @media (max-width: 560px) { .est-form { grid-template-columns: 1fr; } }
@@ -156,6 +156,8 @@ const faqs = [
     .page-hero .wrap { padding: 2rem 1.25rem 2.25rem; }
     .page-hero h1 { font-size: 2rem; }
     .estimator-box { padding: 1.2rem; }
+    .tiers { font-size: 0.85rem; }
+    .tiers th, .tiers td { padding: 0.45rem 0.5rem; }
   }
 </style>
 

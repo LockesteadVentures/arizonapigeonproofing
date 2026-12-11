@@ -16,13 +16,13 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
         Arizona <span class="state">Pigeon Proofing</span>
       </a>
 
-      <div class="nav-links">
+      <div class="nav-links" id="nav-links">
         <div class="nav-item">
-          <button aria-expanded="false" data-mega="services">
+          <button aria-expanded="false" aria-controls="mega-services" data-mega="services">
             Services
             <svg viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6"></path></svg>
           </button>
-          <div class="mega services" data-panel="services">
+          <div class="mega services" id="mega-services" data-panel="services">
             <div class="mega-grid">
               <a class="mega-card" href="/pigeon-proofing-solar-panels/">
                 <span class="t">Pigeon Proofing</span>
@@ -37,11 +37,11 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
         </div>
 
         <div class="nav-item">
-          <button aria-expanded="false" data-mega="locations">
+          <button aria-expanded="false" aria-controls="mega-locations" data-mega="locations">
             Locations
             <svg viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6"></path></svg>
           </button>
-          <div class="mega locations" data-panel="locations">
+          <div class="mega locations" id="mega-locations" data-panel="locations">
             <div class="mega-regions">
               <div>
                 <p class="region-label">{REGIONS.tucson.name}</p>
@@ -77,7 +77,7 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
 
       <div class="nav-cta">
         <a href="/quote/" class="btn amber" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"nav_header"}'>Get a Free Quote</a>
-        <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
           <svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
         </button>
       </div>
@@ -94,11 +94,11 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
 
   .nav-links { display: flex; align-items: center; gap: 0.2rem; flex: 1; justify-content: center; }
   .nav-item { position: relative; }
-  .nav-item > button { display: flex; align-items: center; gap: 0.3rem; background: none; border: none; padding: 0.6rem 0.8rem; font-size: 0.94rem; color: var(--text); border-radius: 8px; }
+  .nav-item > button { display: flex; align-items: center; min-height: 48px; gap: 0.3rem; background: none; border: none; padding: 0.6rem 0.8rem; font-size: 0.94rem; color: var(--text); border-radius: 8px; }
   .nav-item > button:hover, .nav-item > button[aria-expanded="true"] { background: var(--surface-2); }
   .nav-item > button svg { width: 11px; height: 11px; transition: transform .15s ease; }
   .nav-item > button[aria-expanded="true"] svg { transform: rotate(180deg); }
-  .nav-links > a.plain { padding: 0.6rem 0.8rem; font-size: 0.94rem; border-radius: 8px; }
+  .nav-links > a.plain { display: inline-flex; align-items: center; min-height: 48px; padding: 0.6rem 0.8rem; font-size: 0.94rem; border-radius: 8px; }
   .nav-links > a.plain:hover { background: var(--surface-2); }
 
   .mega { position: absolute; top: calc(100% + 8px); left: 50%; transform: translateX(-50%); background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); padding: 1.2rem; display: none; z-index: 50; }
@@ -113,19 +113,27 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
   .mega-regions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
   .mega-regions .region-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-dim); margin: 0 0 0.5rem; font-family: ui-monospace, monospace; font-weight: 700; }
   .mega-regions ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; }
-  .mega-regions a { font-size: 0.86rem; padding: 0.15rem 0; display: inline-block; }
+  .mega-regions a { font-size: 0.86rem; padding: 0.45rem 0; display: inline-block; }
   .mega-regions a:hover { color: var(--teal); }
   .mega-regions .see-all { margin-top: 0.6rem; font-size: 0.8rem; font-weight: 700; color: var(--teal); }
 
   .nav-cta { display: flex; align-items: center; gap: 0.9rem; }
   .mobile-cta { display: none; }
 
-  .hamburger { display: none; background: none; border: 1px solid var(--teal); border-radius: 8px; padding: 0.5rem; color: var(--teal); }
+  .hamburger { display: none; min-width: 48px; min-height: 48px; align-items: center; justify-content: center; background: none; border: 1px solid var(--teal); border-radius: 8px; padding: 0.5rem; color: var(--teal); }
   .hamburger svg { width: 20px; height: 20px; }
 
   @media (max-width: 920px) {
     .nav-links { display: none; }
     .hamburger { display: flex; }
+    /* The desktop panels are 460px and 620px wide, absolutely positioned and
+       centered on their button. In the mobile menu that put most of each
+       panel off screen, where overflow-x hidden clipped it. Stack them in
+       the menu at menu width instead. */
+    .nav-item { width: 100%; }
+    .mega, .mega.services, .mega.locations { position: static; transform: none; width: 100%; box-shadow: none; margin: 0.25rem 0 0.75rem; }
+    .mega-grid, .mega-regions { grid-template-columns: 1fr; }
+    .mega-regions a { display: flex; align-items: center; min-height: 48px; }
   }
 
   /* Below ~560px the logo + header CTA + hamburger no longer fit on one row
@@ -169,12 +177,24 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
     });
   });
   document.addEventListener("click", () => closeAll());
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    closeAll();
+    const navLinks = document.querySelector<HTMLElement>(".nav-links");
+    if (hamburger?.getAttribute("aria-expanded") === "true") {
+      hamburger.setAttribute("aria-expanded", "false");
+      hamburger.setAttribute("aria-label", "Open menu");
+      if (navLinks) navLinks.style.cssText = "";
+      hamburger.focus();
+    }
+  });
 
   const hamburger = document.querySelector<HTMLButtonElement>(".hamburger");
   hamburger?.addEventListener("click", (e) => {
     e.stopPropagation();
     const expanded = hamburger.getAttribute("aria-expanded") === "true";
     hamburger.setAttribute("aria-expanded", expanded ? "false" : "true");
+    hamburger.setAttribute("aria-label", expanded ? "Open menu" : "Close menu");
     const navLinks = document.querySelector<HTMLElement>(".nav-links");
     if (navLinks) {
       navLinks.style.cssText = expanded

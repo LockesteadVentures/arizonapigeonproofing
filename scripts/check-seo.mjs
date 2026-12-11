@@ -20,6 +20,10 @@
 //  8. Every built page has an exact self canonical, an og:image, and exactly one h1.
 //  9. Sitemap pages are indexable HTML only: no noindex, no agent markdown or txt.
 //     (walk() only collects index.html files, so 404.html is out of scope.)
+// 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
+//     fields its type needs, ids are unique, images carry alt, local assets
+//     exist, and no form defaults to GET (a failed script must not put lead
+//     details in the URL).
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
 
@@ -92,7 +96,19 @@ for (const { path, html } of pages) {
   for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     try {
       const json = JSON.parse(m[1]);
-      if (json["@type"] === "FAQPage") faqSchemas.push(json);
+      if (json["@context"] !== "https://schema.org" || !json["@type"]) fail(path, "JSON-LD missing @context or @type");
+      if (json["@type"] === "FAQPage") {
+        faqSchemas.push(json);
+        if (!Array.isArray(json.mainEntity) || !json.mainEntity.length) fail(path, "FAQPage has no questions");
+      }
+      if (json["@type"] === "BreadcrumbList") {
+        (json.itemListElement || []).forEach((item, i) => {
+          if (item.position !== i + 1 || !item.name || !item.item) fail(path, `breadcrumb ${i + 1} is malformed`);
+        });
+        if (!json.itemListElement?.length) fail(path, "BreadcrumbList is empty");
+      }
+      if (json["@type"] === "Article" && (!json.headline || !json.datePublished || !json.dateModified)) fail(path, "Article missing headline or dates");
+      if (json["@type"] === "Service" && (!json.name || !json.provider)) fail(path, "Service missing name or provider");
     } catch (e) {
       fail(path, `JSON-LD does not parse: ${e.message}`);
     }
@@ -120,6 +136,30 @@ for (const { path, html } of pages) {
   if (!canonical) fail(path, "missing canonical");
   else if (canonical !== expectedCanonical) fail(path, `canonical is ${canonical}, expected ${expectedCanonical}`);
   if (!/<meta[^>]+property="og:image"[^>]+content="[^"]+"/.test(html)) fail(path, "missing og:image");
+  // 10
+  const seenIds = new Set();
+  for (const m of html.matchAll(/\sid="([^"]+)"/g)) {
+    if (seenIds.has(m[1])) fail(path, `duplicate id: ${m[1]}`);
+    seenIds.add(m[1]);
+  }
+  for (const m of html.matchAll(/<img\s[^>]*>/g)) {
+    if (!/\salt="/.test(m[0])) fail(path, "img without alt attribute");
+    if (!/\swidth="/.test(m[0]) || !/\sheight="/.test(m[0])) fail(path, "img without width and height");
+  }
+  for (const m of html.matchAll(/<form\s[^>]*>/g)) {
+    if (!/\smethod="post"/i.test(m[0])) fail(path, "form without method post");
+  }
+  const localAssets = new Set();
+  for (const m of html.matchAll(/<(?:img|script|source|link)\s[^>]*?\s(?:src|href)="([^"]+)"/g)) localAssets.add(decode(m[1]));
+  for (const m of html.matchAll(/\ssrcset="([^"]+)"/g)) {
+    for (const part of m[1].split(",")) localAssets.add(decode(part.trim().split(/\s+/)[0]));
+  }
+  for (const asset of localAssets) {
+    // Vercel injects its analytics routes at the edge; they are not in dist.
+    if (!asset.startsWith("/") || asset.startsWith("/_vercel/")) continue;
+    const assetPath = asset.split(/[?#]/)[0];
+    if (assetPath && !existsSync(join(DIST, assetPath))) fail(path, `missing local asset: ${assetPath}`);
+  }
   const h1Count = [...html.matchAll(/<h1[\s>]/g)].length;
   if (h1Count !== 1) fail(path, `has ${h1Count} h1 elements (expected exactly 1)`);
 }
