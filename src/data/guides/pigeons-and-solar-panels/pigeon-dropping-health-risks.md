@@ -1,11 +1,14 @@
 ---
 title: "Health Risks of Pigeon Droppings and Nests Near Your Home"
-description: "Pigeon droppings health risk explained: histoplasmosis, allergy irritation, and nest mites. What's real, what's overblown, and when to call a pro."
+description: "Pigeon droppings near your home: histoplasmosis, dust irritation, and nest mites explained. What is low risk, what is not, and when to get help."
 publishDate: 2026-08-20
+updatedDate: 2026-12-11
 draft: false
 ---
 
 Pigeon droppings carry a real but often overstated health risk. The main concern is histoplasmosis, a fungal infection that can grow in soil enriched by accumulated droppings and become airborne as dust when disturbed. For most healthy people the risk from casual exposure is low, but dried droppings, active nests, and their mite populations are still worth handling carefully, and older adults or anyone with a weakened immune system should be more cautious. This is general health information, not medical advice.
+
+This page covers droppings and nests around a home in general: patios, eaves, vents, attics, and rooflines. If the accumulation is trapped under a solar array, use the separate guide to [pigeon droppings under solar panels](/guides/pigeons-and-solar-panels/pigeon-droppings-health-risks/), because the confined space and cleanup method change the job.
 
 ## Histoplasmosis: the fungal risk in dried droppings
 
@@ -25,11 +28,13 @@ An active pigeon nest is its own problem. Pigeons host several types of mites an
 
 Arizona has a large retiree population, and that's directly relevant here. Older adults, young children, and anyone who is immunocompromised — whether from a chronic condition, cancer treatment, or an organ transplant — face a higher risk of complications if histoplasmosis exposure does occur. If you fall into one of those groups, or care for someone who does, it's reasonable to be more careful about disturbing dried droppings yourself and to lean toward having someone else handle it.
 
-## Why professional removal beats DIY cleanup
+## When cleanup stops being a household job
 
-A few stray droppings on a walkway are fine to hose off. An established nest under a solar array, built up over a season or longer, is a different situation — dried, layered, and exactly the kind of material that shouldn't be disturbed without the right precautions. That's the core reason we recommend against DIY removal of an established nest: it's not about the difficulty of the job, it's about kicking up dust and mites into air you or your family will breathe. If you've noticed [signs of pigeons under your solar panels](/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/), that's the point to get it removed properly rather than climbing up with a shop vac. For the solar-specific side of this, including how droppings concentrate under an array and why removal there is wet-method work, see our guide to [pigeon droppings and health risks for solar homes](/guides/pigeons-and-solar-panels/pigeon-droppings-health-risks/).
+A few stray droppings on a walkway are fine to hose off. A thick, dried accumulation in an eave, vent area, attic edge, or old nest is different. The material may have built up over a season or longer, and dry scraping or sweeping is what puts dust into the air. Wet the material down for small, accessible messes, wash your hands afterward, and stop there if the accumulation is large, enclosed, overhead, or tied to an active or recently abandoned nest.
 
-Our [pigeon proofing service](/pigeon-proofing-solar-panels/) removes existing nests before sealing the array, so the mesh goes on clean and the birds don't come back to rebuild. If you want a straightforward look at what that costs for your roof, [get a quote](/quote/). For the full picture on pigeons and solar panels, see our [complete guide](/guides/pigeons-and-solar-panels/).
+Use three questions to judge it from the ground. How much is there: scattered splatters, or a layered mat? Where is it: an open hard surface, or a sheltered space near airflow into the house? Who would be exposed: a healthy adult doing a brief rinse, or an older or immunocompromised person disturbing old material? The more answers land in the second half of each pair, the stronger the case for professional removal.
+
+Do not use a leaf blower on dried droppings, and do not dry pressure wash an accumulation to see what is underneath. Those methods spread the material before they remove it. If birds are nesting under panels specifically, the [signs of pigeons under your solar panels](/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/) help you judge the size of the problem without climbing onto the roof.
 
 ## FAQ
 
@@ -44,3 +49,7 @@ Not every nest, but active or recently abandoned pigeon nests commonly host mite
 
 **Is this something to worry about for a small amount of droppings on my patio?**
 Generally no — small, everyday amounts on hard surfaces are a cleaning issue, not a health emergency. The concern scales up with the size and age of the accumulation, particularly a built-up nest.
+
+## Next step
+
+For a Tucson roof where pigeons are the source, removing the accumulation only helps for long if the nesting space is closed afterward. See [pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) or [get a quote by form](/quote/).

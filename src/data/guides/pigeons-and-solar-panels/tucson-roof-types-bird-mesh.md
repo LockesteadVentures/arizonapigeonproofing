@@ -2,6 +2,7 @@
 title: "Bird Mesh on Tucson Roof Types: Tile, Foam, and Flat"
 description: "How bird mesh is fitted on Tucson roofs: S-tile, flat concrete tile, foam and flat roofs with parapets, low pitch sections, and mixed custom rooflines."
 publishDate: 2026-12-05
+updatedDate: 2026-12-11
 draft: false
 ---
 
@@ -39,4 +40,22 @@ Custom homes in the Foothills, Oro Valley, and the east side foothills frequentl
 
 ## The constant on every roof
 
-Whatever the roof, the mesh itself is the same stainless material and the attachment is the same: clips on the panel frame or rails, following the perimeter, with the roof surface untouched. That is what keeps the install reversible, keeps roof warranties intact, and keeps the seal working when the roof underneath it changes from tile to foam to flat. If you want to see how this plays out on Tucson homes specifically, our [Tucson pigeon proofing page](/pigeon-proofing-solar-panels/tucson/) covers the local service in full, and you can [get a quote](/quote/) with a turnaround of 24 to 48 hours. For the full picture, see our [complete guide to pigeons and solar panels](/guides/pigeons-and-solar-panels/).
+Whatever the roof, the mesh itself is the same stainless material and the attachment is the same: clips on the panel frame or rails, following the perimeter, with the roof surface untouched. That is what keeps the install reversible, avoids new roof penetrations, and keeps the seal working when the roof underneath it changes from tile to foam to flat.
+
+## FAQ
+
+**Does bird mesh get screwed into tile or foam?**
+No. The mesh clips to the panel frame or mounting rails and follows the roof surface below. That avoids new penetrations in tile, foam coating, or the roof deck. Warranty terms still belong to your roofer and solar installer, so keep their paperwork if a question comes up.
+
+**Why does an S-tile array cost more to fit than flat tile?**
+It may, because the bottom edge has to follow the curved profile instead of running straight. Pitch, access, number of arrays, and cleanup also move the quote. Pigeon proofing typically runs $750 to $2,500 depending on roof pitch, setup, and number of panels.
+
+**Can one house need two different mesh fits?**
+Yes. A tile main roof and a foam garage or patio section have different gap heights and surfaces. Each array section is measured and sealed on its own profile, and the junctions get checked rather than assumed.
+
+**What should I send for a quote?**
+Your address, panel count if you know it, number of separate arrays, stories, roof type for each section, and ground level photos showing the array edges. The [cost estimator](/pigeon-proofing-cost-estimator/) gives a planning range first.
+
+## Next step
+
+If you want to see how this plays out on Tucson homes specifically, our [Tucson pigeon proofing page](/pigeon-proofing-solar-panels/tucson/) covers the local service in full, and you can [get a quote](/quote/) with a turnaround of 24 to 48 hours. For the full picture, see our [complete guide to pigeons and solar panels](/guides/pigeons-and-solar-panels/).

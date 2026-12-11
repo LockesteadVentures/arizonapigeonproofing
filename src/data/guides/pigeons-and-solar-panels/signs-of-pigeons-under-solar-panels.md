@@ -2,6 +2,7 @@
 title: "Signs of Pigeons Under Solar Panels: A Tucson Checklist"
 description: "Six signs of pigeons under solar panels Tucson homeowners can check for today, from dawn cooing to ammonia smell, plus what to do once you spot them."
 publishDate: 2026-08-20
+updatedDate: 2026-12-11
 draft: false
 ---
 
@@ -39,12 +40,18 @@ Droppings, feathers, and nesting material block sunlight and can trap heat and d
 
 One or two signs, especially cooing alone, might just mean pigeons are scouting the spot. Three or more, especially droppings plus smell plus sound, means they've likely settled in and started a nest. At that point, don't climb up and start pulling out debris yourself. Removing an active nest without sealing the space behind it just resets the clock. Pigeons are persistent, and if the gap is still open next week, they're often back.
 
-If you want to understand why panels attract pigeons in the first place, see [why pigeons nest under solar panels](/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/). If you're worried about the droppings themselves, our guide to [pigeon dropping health risks](/guides/pigeons-and-solar-panels/pigeon-dropping-health-risks/) covers what's actually in them and when to be concerned.
+If you want to understand why panels attract pigeons in the first place, see [why pigeons nest under solar panels](/guides/pigeons-and-solar-panels/why-pigeons-nest-under-solar-panels/). If you're worried about the droppings themselves, our guide to [pigeon droppings under solar panels](/guides/pigeons-and-solar-panels/pigeon-droppings-health-risks/) covers what's actually in them and when to be concerned.
 
 For the full picture on solving this rather than just spotting it, start at our [pigeons and solar panels guide hub](/guides/pigeons-and-solar-panels/).
 
 
 If you are seeing these signs now, use the [step by step triage for pigeons under solar panels](/guides/pigeons-and-solar-panels/pigeons-under-solar-panels-what-to-do/) to judge severity from the ground before anyone climbs up or seals a gap.
+
+## What to note before you ask for a quote
+
+You do not need to climb onto the roof to make the first call useful. From the ground, note which array edge shows droppings or debris, whether birds walk under the panels or only perch on top, how long the noise has been going on, and whether the roof is tile, foam, or a mix. Ground level photos of the array edge help. Roof profile matters because [bird mesh on Tucson roof types](/guides/pigeons-and-solar-panels/tucson-roof-types-bird-mesh/) is fitted differently on curved tile than on a raised foam roof array.
+
+Pigeon proofing in Tucson typically runs $750 to $2,500 depending on roof pitch, setup, and number of panels. Run your panel count and activity level through the [cost estimator](/pigeon-proofing-cost-estimator/) for a planning range, then use the form for a quote on the actual roof.
 
 ## FAQ
 
@@ -62,4 +69,4 @@ Not necessarily. A lone pigeon can produce a surprising amount of noise and mess
 
 ## Next step
 
-If you're checking off several of these signs, the fix is a proper inspection and a custom-fit mesh barrier, not a patch job. See how [pigeon proofing for solar panels](/pigeon-proofing-solar-panels/) works, or [get a quote](/quote/) and we'll tell you exactly what we find.
+If you're checking off several of these signs, the fix is a proper inspection and a custom-fit mesh barrier, not a patch job. See how [pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) works, or [get a quote](/quote/) and we'll tell you exactly what we find.

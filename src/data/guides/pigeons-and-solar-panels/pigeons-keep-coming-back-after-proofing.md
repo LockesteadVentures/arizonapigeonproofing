@@ -1,56 +1,61 @@
 ---
 title: "Pigeons Still Nesting After Bird Proofing? Here's Why"
-description: "Pigeons still nesting after bird proofing? Here's how to diagnose why the first attempt failed and what actually fixes it for good."
+description: "Pigeons still nesting after bird proofing? Check corners, loose edges and trapped debris before deciding whether a repair or redo fits."
+updatedDate: 2026-12-11
 publishDate: 2026-08-21
 draft: false
 ---
 
-If pigeons are still nesting after bird proofing, the first install almost always has a physical gap somewhere, not a pigeon problem that's unsolvable. The usual culprits are unsealed corners, draped netting instead of rail-mounted mesh, an old nest that got sealed in instead of removed first, or cheap plastic mesh that's degraded in the sun. Find which one happened, fix it properly, and a second attempt almost always holds for good.
+If pigeons are getting under the panels after bird proofing, look for a physical way in before paying for a full redo. Check unsealed corners and loose edges first. Then look for draped netting, damaged material, or an old nest sealed behind the barrier. The inspection should show whether a targeted repair makes sense or the installation needs replacing.
 
-That's worth saying up front, because it's easy to assume round two means the birds "win" or that pigeon proofing doesn't work. It's neither. The first job left an opening, and pigeons are very good at finding openings.
+That's worth saying up front, because it's easy to assume round two means the birds "win" or that pigeon proofing doesn't work. It's neither. Birds may be using an opening, or they may only be landing around an array that is still closed. Confirm where they enter before choosing the fix.
 
 ## Why the First Attempt Usually Fails
 
-Pigeons don't need much. About an inch of gap is enough for a bird to squeeze through, and they test edges the way water finds a crack. A proofing job that's 95% sealed isn't mostly working — it's fully open, because the birds only need the 5%.
+A barrier only works where it stays closed. One usable opening at a corner or edge can be enough, even when the rest of the run looks tidy from the yard.
 
-**Gaps at corners and edges where mesh wasn't fully sealed to the rail.** This is the single most common failure point. Mesh has to be cut and fitted to the exact profile of the mounting rail, then clipped tight at every corner. A straight run along a panel edge is easy to get right, but the turn at a corner requires overlap or a custom cut, and a rushed job leaves a small triangular gap exactly there — often invisible from the ground.
+**Gaps at corners and edges where mesh wasn't fully sealed to the rail.** Mesh has to be cut and fitted to the exact profile of the mounting rail, then clipped tight at every corner. A straight run along a panel edge is easy to get right, but the turn at a corner requires overlap or a custom cut, and a rushed job leaves a small triangular gap exactly there — often invisible from the ground.
 
-**Draped netting instead of rail-mounted mesh.** Netting laid loosely over the top of an array, rather than mesh fitted and clipped to the rails, moves. Monsoon wind lifts an edge, and the netting shifts a few inches over a season of heat expansion and contraction. Pigeons don't need to break through the material — they just need to find the edge that's come loose, which is what draped netting produces over time almost by design.
+**Draped netting instead of rail-mounted mesh.** Netting laid loosely over the top of an array, rather than mesh fitted and clipped to the rails, moves. Wind or movement can shift a loose edge. Pigeons don't need to break through the material — they just need to find the edge that's come loose, which can leave a usable opening.
 
-**DIY installs done without removing an existing nest first.** If birds were already living under the panels before proofing went up, and the nest and debris weren't cleared out before sealing, the install traps the problem instead of solving it. The same pair, or a new one, tends to return to the exact same spot the moment any gap reopens.
+**DIY installs done without removing an existing nest first.** If birds were already living under the panels before proofing went up, and the nest and debris weren't cleared out before sealing, the install traps the problem instead of solving it. It also makes later inspection harder because old material can be mistaken for new activity.
 
-**Settling and UV degradation of cheaper plastic materials.** Arizona sun is hard on plastic. Lower-grade mesh or clips get brittle and start to crack or shrink within a season or two of full sun exposure, especially on south- and west-facing roof slopes. An install that looked solid on day one can have compromised material by month eight — no single dramatic failure, just a slow give that eventually opens a gap.
+**Settling and UV degradation of cheaper plastic materials.** Arizona sun is hard on plastic. Some plastic mesh or clips can become brittle, crack, or lose their fit after sun exposure. Check the sun facing runs closely instead of judging the whole job by a shaded edge.
 
 ## How to Diagnose Which One Happened
 
-Before assuming you need to start over completely, walk the perimeter of the array and check each of these:
+Before assuming you need to start over completely, have the perimeter checked safely. Do not climb onto a roof just to run this list:
 
 1. **Inspect every corner and edge up close**, not just from the ground. Look for daylight gaps, loose clips, or mesh that's pulled away from the rail.
-2. **Check whether the material is mesh clipped to rails, or netting draped over the top.** If you can lift an edge by hand without tools, it's draped, not fitted — that's your likely answer.
-3. **Look for old nesting material still present underneath**, sealed in rather than cleared out. Debris trapped inside means the first install skipped removal.
-4. **Check the material itself for brittleness, cracking, or discoloration**, especially on the sun-facing side. Plastic that snaps or crumbles under light pressure has degraded past the point of holding a seal.
+2. **Check whether the material is mesh clipped to rails, or netting draped over the top.** Note any edge that is visibly loose or unsecured.
+3. **Look for old nesting material still present underneath**, sealed in rather than cleared out. Record where it sits before drawing a conclusion about when it got there.
+4. **Check the material itself for brittleness, cracking, or discoloration**, especially on the sun-facing side. Do not break material to test it.
 
-Most jobs turn out to have one clear cause once you actually look, not a mystery. It's rarely "pigeons found a way around good mesh" — it's almost always one of the four issues above, and usually visible once you're up close.
+Photograph each problem area before anything is moved. Note which array section it belongs to. That record helps separate a single failed corner from a barrier that is loose in several places.
 
-## The Honest Fix
+## Repair or redo?
 
-A second attempt with proper materials and a proper install almost always solves this for good. Stainless mesh custom-fit to the mounting rail profile, sealed tight at every corner, installed only after any existing nest and debris is fully removed, doesn't share the failure points above. It doesn't sag, and it doesn't degrade in Tucson sun the way plastic does. This isn't a sales pitch so much as a straightforward mechanical fact: seal the gap correctly and there's no gap left to exploit.
+A targeted repair may fit when the material is sound, the rest of the perimeter is secure, and no nest or debris is trapped inside. Get the opening and its cause documented so the repair is not just a patch over a loose run.
 
-If you're deciding whether to attempt a redo yourself or bring in a crew this time, our [DIY vs. professional pigeon proofing guide](/guides/pigeons-and-solar-panels/diy-vs-professional-pigeon-proofing/) walks through which situations genuinely suit DIY. And if the first install used spikes, a sonic device, or decoys instead of mesh, our [comparison of bird mesh vs. spikes vs. sonic vs. decoys](/guides/pigeons-and-solar-panels/bird-mesh-vs-spikes-vs-sonic-vs-decoys/) explains why those rarely hold up against nesting behavior, even when installed well.
+Consider pricing a redo when netting is draped, material is damaged in several places, or the space was sealed before nesting material was removed. For our Tucson work, stainless mesh is fitted to the array and clipped to the mounting rails after the nest question has been addressed. Ask any crew to explain the corner treatment and how they will check the full perimeter.
+
+If you are still sorting out the first step, read [pigeons under solar panels: what to do first](/guides/pigeons-and-solar-panels/pigeons-under-solar-panels-what-to-do/). The [signs of pigeons under solar panels](/guides/pigeons-and-solar-panels/signs-of-pigeons-under-solar-panels/) guide can also help you record what changed.
+
+If you're deciding whether to attempt a redo yourself or bring in a crew this time, our [DIY vs. professional pigeon proofing guide](/guides/pigeons-and-solar-panels/diy-vs-professional-pigeon-proofing/) walks through which situations genuinely suit DIY. And if the first install used spikes, a sonic device, or decoys instead of mesh, our [comparison of bird mesh vs. spikes vs. sonic vs. decoys](/guides/pigeons-and-solar-panels/bird-mesh-vs-spikes-vs-sonic-vs-decoys/) compares what each method does and does not close off.
 
 For the fuller picture on why pigeons target solar arrays in the first place, see our [pigeons and solar panels guide](/guides/pigeons-and-solar-panels/).
 
 ## FAQ
 
 **Why did my pigeon proofing work for a while and then stop?**
-Usually gradual material failure or a slow-shifting gap, not a sudden one. Draped netting loosening over a season of wind and heat, or plastic mesh going brittle in the sun, both tend to fail slowly rather than all at once.
+It may be a shifted edge, damaged material, or an opening that was missed at the start. The timing alone does not identify the cause, so inspect the entry point.
 
 **Do I need to remove the whole install and start over?**
-Not always. If the material itself is sound and the issue is one loose corner or edge, that section can sometimes be re-sealed. If the material is draped netting, degraded plastic, or there's still an old nest sealed underneath, a full redo with proper mesh is the more reliable fix.
+Not always. If the material itself is sound and the issue is one loose corner or edge, that section can sometimes be re-sealed. If the material is draped netting, degraded plastic, or there's still an old nest sealed underneath, ask for a redo scope as well as any repair option.
 
 **How do I know if there's still an old nest under my panels?**
-Look and listen. Cooing at dawn, droppings accumulating again quickly, and visible debris at any gap edge all point to an active or trapped nest rather than a clean seal.
+Look and listen. Cooing, new droppings, or visible debris are reasons to inspect. They do not by themselves prove an active nest or show when the material was left there.
 
-## Next Step
+## Next step
 
-If you've been through one round of proofing and the birds are back, the fastest way to get a straight answer is to have someone look at the actual install, not guess from the ground. See our [pigeon proofing service](/pigeon-proofing-solar-panels/) for how a proper rail-mounted mesh install works, or [request a quote](/quote/) and we'll tell you honestly what went wrong the first time.
+See [solar panel pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) before deciding. Pigeon proofing is published at $750 to $2,500 depending on roof pitch, setup, and number of panels. The [cost estimator](/pigeon-proofing-cost-estimator/) is a planning step, not a diagnosis of the failed install. [Request a quote by form](/quote/) and describe where the birds appear to enter.
