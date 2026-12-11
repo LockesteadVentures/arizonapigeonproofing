@@ -2,6 +2,7 @@
 title: "Does Bird Mesh Need Architectural Review in Tucson HOAs?"
 description: "Most Tucson HOAs allow bird mesh on solar panels, but architectural review submittal is still common practice. See the general pattern and what to confirm."
 publishDate: 2026-08-20
+updatedDate: 2026-12-11
 draft: false
 ---
 
@@ -38,4 +39,4 @@ Properly fitted mesh sits close to the panel edge and is generally hard to spot 
 
 ## Next Step
 
-If you're getting quotes and want mesh installed the way review boards expect to see it, along with a spec sheet ready for your HOA submittal, start with our [Pigeon Proofing service page](/pigeon-proofing-solar-panels/) or [request a quote](/quote/) and we'll walk you through what your community will likely ask for.
+If you're getting quotes and want mesh installed the way review boards expect to see it, along with a spec sheet ready for your HOA submittal, start with [solar panel pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) or [request a quote](/quote/) and we'll walk you through what your community will likely ask for.

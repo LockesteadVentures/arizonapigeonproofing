@@ -2,6 +2,7 @@
 title: "HOA Approval for Bird Mesh: Sample Request Letter"
 description: "How HOA architectural review for solar bird mesh usually works in Arizona, what to attach to your request, and a sample approval letter you can copy and adapt."
 publishDate: 2026-12-05
+updatedDate: 2026-12-11
 draft: false
 ---
 
@@ -93,4 +94,4 @@ Conditions like a dark finish are a common approval condition, and dark finishes
 **What if my request is denied?**
 Ask which concern drove the decision: material, visibility, color, or missing paperwork. Most denials are about the submittal rather than the mesh itself and can be resolved with a revised request that answers the stated concern.
 
-Ready to line up the install once your approval is in hand? [Get a free quote](/quote/) and we can provide the spec documentation your committee needs as part of the job.
+Ready to line up the install once your approval is in hand? See [how solar panel pigeon proofing works](/pigeon-proofing-solar-panels/), then [get a free quote](/quote/) and we can provide the spec documentation your committee needs as part of the job.
