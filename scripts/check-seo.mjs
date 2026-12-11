@@ -17,7 +17,8 @@
 //  6. Internal links resolve (page exists, #fragment exists), and no page in the
 //     sitemap is an orphan (zero inbound internal links).
 //  7. noindex pages (terms, privacy) are absent from the sitemap.
-//  8. Every built page has a canonical, an og:image, and exactly one h1.
+//  8. Every built page has an exact self canonical, an og:image, and exactly one h1.
+//  9. Sitemap pages are indexable HTML only: no noindex, no agent markdown or txt.
 //     (walk() only collects index.html files, so 404.html is out of scope.)
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
@@ -114,7 +115,10 @@ for (const { path, html } of pages) {
   }
 
   // 8
-  if (!/<link[^>]+rel="canonical"[^>]+href="[^"]+"/.test(html)) fail(path, "missing canonical");
+  const canonical = (html.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/) || [])[1];
+  const expectedCanonical = "https://www.arizonapigeonproofing.com" + path;
+  if (!canonical) fail(path, "missing canonical");
+  else if (canonical !== expectedCanonical) fail(path, `canonical is ${canonical}, expected ${expectedCanonical}`);
   if (!/<meta[^>]+property="og:image"[^>]+content="[^"]+"/.test(html)) fail(path, "missing og:image");
   const h1Count = [...html.matchAll(/<h1[\s>]/g)].length;
   if (h1Count !== 1) fail(path, `has ${h1Count} h1 elements (expected exactly 1)`);
@@ -156,8 +160,12 @@ for (const f of sitemapFiles) {
 }
 for (const p of sitemapUrls) {
   if (p.endsWith(".xml")) continue;
-  if (!byPath.has(p)) fail("sitemap", `lists a URL with no built page: ${p}`);
-  else if (p !== "/" && !inbound.get(p)) fail(p, "orphan page (no inbound internal links)");
+  if (/\.(md|txt)$/.test(p)) fail("sitemap", `lists a non-HTML agent file: ${p}`);
+  else if (!byPath.has(p)) fail("sitemap", `lists a URL with no built page: ${p}`);
+  else {
+    if (/<meta name="robots" content="[^"]*noindex/.test(byPath.get(p).html)) fail(p, "noindex page is in the sitemap");
+    if (p !== "/" && !inbound.get(p)) fail(p, "orphan page (no inbound internal links)");
+  }
 }
 for (const noindexed of ["/terms/", "/privacy/"]) {
   if (sitemapUrls.has(noindexed)) fail("sitemap", `${noindexed} must not be in the sitemap`);
