@@ -88,8 +88,9 @@ const localBusinessSchema = {
     {import.meta.env.DEV && (
       <div class="mockup-badge">DEV BUILD — placeholder copy, pending Byword.ai content pass</div>
     )}
+    <a class="skip-link" href="#main">Skip to main content</a>
     <Header />
-    <main>
+    <main id="main">
       <slot />
     </main>
     <Footer />

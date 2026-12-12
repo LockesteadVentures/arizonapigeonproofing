@@ -35,7 +35,8 @@ const articleSchema = {
   // dateModified rather than omitting the field.
   dateModified: (entry.data.updatedDate ?? entry.data.publishDate).toISOString(),
   author: { "@type": "Organization", name: "Arizona Pigeon Proofing Crew" },
-  publisher: { "@type": "Organization", name: "Arizona Pigeon Proofing" },
+  publisher: { "@type": "Organization", name: "Arizona Pigeon Proofing", "@id": `${Astro.site}#business` },
+  mainEntityOfPage: new URL(`/guides/${entry.id}/`, Astro.site).toString(),
   ...(guideImage ? { image: new URL(guideImage.src, Astro.site).toString() } : {}),
 };
 
@@ -93,17 +94,20 @@ const BRAND_SUFFIX = " | Arizona Pigeon Proofing";
 const pageTitle =
   entry.data.title.length + BRAND_SUFFIX.length <= 60 ? `${entry.data.title}${BRAND_SUFFIX}` : entry.data.title;
 
-const breadcrumbSchema = hub
-  ? {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Guides", item: new URL("/guides/", Astro.site) },
-        { "@type": "ListItem", position: 2, name: hub.data.title, item: new URL(`/guides/${hub.id}/`, Astro.site) },
-        { "@type": "ListItem", position: 3, name: entry.data.title, item: new URL(`/guides/${entry.id}/`, Astro.site) },
-      ],
-    }
-  : null;
+// Hub guides used to get no breadcrumb at all, in schema or on the page,
+// because this was built only when a parent hub existed. Every guide now
+// carries its real path: Guides, then the hub where there is one, then itself.
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Guides", item: new URL("/guides/", Astro.site) },
+    ...(hub
+      ? [{ "@type": "ListItem", position: 2, name: hub.data.title, item: new URL(`/guides/${hub.id}/`, Astro.site) }]
+      : []),
+    { "@type": "ListItem", position: hub ? 3 : 2, name: entry.data.title, item: new URL(`/guides/${entry.id}/`, Astro.site) },
+  ],
+};
 ---
 
 <BaseLayout
@@ -115,11 +119,9 @@ const breadcrumbSchema = hub
   <section class="page-hero">
     <div class="wrap narrow">
       <span class="eyebrow">Guide</span>
-      {hub && (
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="/guides/">Guides</a> / <a href={`/guides/${hub.id}/`}>{hub.data.title}</a>
-        </nav>
-      )}
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/guides/">Guides</a>{hub && <> / <a href={`/guides/${hub.id}/`}>{hub.data.title}</a></>}
+      </nav>
       <h1>{entry.data.title}</h1>
     </div>
   </section>
@@ -143,7 +145,7 @@ const breadcrumbSchema = hub
   </section>
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
-  {breadcrumbSchema && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 </BaseLayout>
 
 <style>

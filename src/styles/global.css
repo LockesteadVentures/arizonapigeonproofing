@@ -182,3 +182,20 @@ section {
 .faq-item summary {
   padding: 0.35rem 0;
 }
+
+/* Keyboard users should not tab through the full services and locations
+   navigation on every page to reach the page itself. */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.7rem 1rem;
+  border-radius: 0 0 8px 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+}
+.skip-link:focus-visible {
+  top: 0;
+}

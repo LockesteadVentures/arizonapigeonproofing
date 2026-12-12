@@ -1,0 +1,33 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Page Not Found | Arizona Pigeon Proofing"
+  description="That page is not here. See solar panel pigeon proofing in Tucson, solar panel cleaning, or the pigeon proofing cost estimator."
+  pageData={{ content_group: "not_found" }}
+  noindex
+>
+  <section>
+    <div class="wrap narrow">
+      <span class="eyebrow">404</span>
+      <h1>That page is not here</h1>
+      <p class="lede">The link may be old, or the address may have a typo. The work itself is still here: pigeon proofing and solar panel cleaning in the Tucson area, with a free quote from the form.</p>
+      <ul class="paths">
+        <li><a href="/pigeon-proofing-solar-panels/tucson/">Solar panel pigeon proofing in Tucson</a></li>
+        <li><a href="/solar-panel-cleaning/">Solar panel cleaning</a></li>
+        <li><a href="/pigeon-proofing-cost-estimator/">Pigeon proofing cost estimator</a></li>
+        <li><a href="/guides/">Guides</a></li>
+      </ul>
+      <a class="btn amber" href="/quote/" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"not_found"}'>Get a Free Quote</a>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .wrap.narrow { max-width: 680px; }
+  h1 { font-size: 2.3rem; margin: 0.6rem 0 0.9rem; }
+  .lede { color: var(--text-dim); max-width: 52ch; }
+  .paths { display: flex; flex-direction: column; gap: 0.4rem; margin: 1.6rem 0; padding: 0; list-style: none; }
+  .paths a { display: inline-flex; align-items: center; min-height: 48px; color: var(--teal); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+</style>

@@ -30,7 +30,7 @@ export default defineConfig({
   // The agent markdown layer (/agents/*.md, /llms-full.txt) stays out as well:
   // llms.txt is its discovery door, and the SEO checker treats sitemap URLs
   // with no built HTML page as failures.
-  integrations: [sitemap({ filter: (page) => !/\/(terms|privacy)\/$/.test(page) && !/\.(md|txt)$/.test(page) })],
+  integrations: [sitemap({ filter: (page) => !/\/(terms|privacy|404)\/$/.test(page) && !/\.(md|txt)$/.test(page) })],
   // Per-page CSS is only a couple KB (BaseLayout + page styles) but was
   // shipping as separate <link> files, each a render-blocking round trip
   // before first paint. Inlining folds it straight into the HTML response --
