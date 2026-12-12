@@ -5,18 +5,28 @@ import { Picture } from "astro:assets";
 import sharedPhoto from "../assets/pigeons-on-solar-roof.jpg";
 import oroValley from "../assets/pigeon-proofing-oro-valley.jpg";
 import meshCorner from "../assets/pigeon-proofing-mesh-corner.jpg";
+import tucson from "../assets/pigeon-proofing-tucson.jpg";
+import casasAdobes from "../assets/pigeon-proofing-casas-adobes.jpg";
+import marana from "../assets/pigeon-proofing-marana.jpg";
 
 // Unique illustrative scenes for the hub and Oro Valley (Dec 11, 2026).
 // Generated atmosphere only: not a customer job or crew. Mesh is shown as a
 // skirt wrapping the full array perimeter. Keyed by URL, template untouched.
+// Dec 12 additions: Tucson secondary, Casas Adobes, Marana. Same rules.
+const CITY_PHOTOS = {
+  "oro-valley": { photo: oroValley, alt: "Pigeons walking, perching and landing outside black stainless mesh fitted around the full perimeter of a tile-roof solar array in Oro Valley, Arizona" },
+  tucson: { photo: tucson, alt: "Two pigeons on terracotta tile outside black wire mesh closing the gap under a rooftop solar array in Tucson, Arizona" },
+  "casas-adobes": { photo: casasAdobes, alt: "Two pigeons on a shingle roof outside black wire mesh fitted around the perimeter of a solar array in Casas Adobes, Arizona" },
+  marana: { photo: marana, alt: "Two pigeons on a tan tile roof outside black wire mesh closing the gap under a solar array in Marana, Arizona" },
+};
 const parts = Astro.url.pathname.split("/").filter(Boolean);
 const isHub = parts.length === 1;
-const isOroValley = parts[1] === "oro-valley";
-const photo = isHub ? meshCorner : isOroValley ? oroValley : sharedPhoto;
+const cityPhoto = CITY_PHOTOS[parts[1]];
+const photo = isHub ? meshCorner : (cityPhoto?.photo ?? sharedPhoto);
 const alt = isHub
   ? "A pigeon on terracotta tile outside black stainless mesh wrapping the full perimeter of a rooftop solar array in Tucson, Arizona"
-  : isOroValley
-    ? "Pigeons walking, perching and landing outside black stainless mesh fitted around the full perimeter of a tile-roof solar array in Oro Valley, Arizona"
+  : cityPhoto
+    ? cityPhoto.alt
     : "A pigeon standing on a terracotta tile roof in front of black stainless mesh fitted around the edge of a rooftop solar array";
 ---
 
