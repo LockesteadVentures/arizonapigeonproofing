@@ -3,16 +3,28 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { REGIONS, liveCitiesByRegion } from "../../data/locations.js";
 import { Picture } from "astro:assets";
 import locationsPhoto from "../../assets/locations-vista.jpg";
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: new URL("/", Astro.site) },
+    { "@type": "ListItem", position: 2, name: "Locations", item: new URL("/locations/", Astro.site) },
+  ],
+};
 ---
 
 <BaseLayout
   title="Locations | Arizona Pigeon Proofing, Tucson AZ"
   description="Solar panel pigeon proofing and cleaning locations in Tucson Metro, Arizona. Live today, expanding to Phoenix and statewide."
   pageData={{ content_group: "locations_index" }}
+  image={locationsPhoto.src}
 >
   <section class="hub-hero">
     <div class="wrap">
       <span class="eyebrow">Locations</span>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> / <span aria-current="page">Locations</span>
+      </nav>
       <h1>Where we work in Arizona</h1>
       <p class="lede">Live in Tucson Metro today, expanding to Phoenix and the rest of the state as we bring on crews in new markets.</p>
     </div>
@@ -40,12 +52,16 @@ import locationsPhoto from "../../assets/locations-vista.jpg";
       </div>
     </div>
   </section>
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 </BaseLayout>
 
 <style>
   .hub-hero { background: linear-gradient(160deg, #0d1620 0%, #132430 55%, #173247 100%); color: #f2f5f1; }
   .hub-hero .wrap { padding: 3.5rem 1.5rem 4rem; }
   .hub-hero .eyebrow { color: #7fd1d6; }
+  .hub-hero .breadcrumb { display: block; margin-top: 0.7rem; font-size: 0.85rem; color: #c9d4d0; }
+  .hub-hero .breadcrumb a { color: #c9d4d0; text-decoration: underline; }
+  .hub-hero .breadcrumb a:hover { color: #7fd1d6; }
   .hub-hero h1 { font-size: 2.3rem; margin: 0.6rem 0 0.9rem; color: #fbfbf7; }
   .hub-hero .lede { font-size: 1.05rem; color: #c9d4d0; max-width: 52ch; margin: 0 0 1.6rem; }
 
@@ -55,7 +71,7 @@ import locationsPhoto from "../../assets/locations-vista.jpg";
   .region-block { margin-bottom: 2.5rem; }
   .region-block h2 { font-size: 1.3rem; margin-bottom: 1rem; }
   .city-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; }
-  .city-card { padding: 0.8rem 1rem; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-weight: 600; font-size: 0.92rem; }
+  .city-card { display: inline-flex; align-items: center; min-height: 48px; padding: 0.8rem 1rem; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-weight: 600; font-size: 0.92rem; }
   .city-card:hover { border-color: var(--teal); color: var(--teal); }
   .soon-note { color: var(--text-dim); font-style: italic; }
 
