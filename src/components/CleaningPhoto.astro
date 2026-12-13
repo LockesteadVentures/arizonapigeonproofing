@@ -13,6 +13,12 @@ import marana from "../assets/solar-panel-cleaning-marana.jpg";
 import tucson from "../assets/solar-panel-cleaning-tucson.jpg";
 import southTucson from "../assets/solar-panel-cleaning-south-tucson.jpg";
 import ritaRanch from "../assets/solar-panel-cleaning-rita-ranch.jpg";
+import sahuarita from "../assets/solar-panel-cleaning-sahuarita.jpg";
+import greenValley from "../assets/solar-panel-cleaning-green-valley.jpg";
+import vail from "../assets/solar-panel-cleaning-vail.jpg";
+import flowingWells from "../assets/solar-panel-cleaning-flowing-wells.jpg";
+import coronaDeTucson from "../assets/solar-panel-cleaning-corona-de-tucson.jpg";
+import pictureRocks from "../assets/solar-panel-cleaning-picture-rocks.jpg";
 
 // Unique illustrative scenes for the highest-value cleaning pages (Dec 11, 2026).
 // Generated atmosphere only: not a customer job, crew, or before and after.
@@ -27,6 +33,12 @@ const CITY_PHOTOS = {
   tucson: { photo: tucson, alt: "Tan desert dust film and dried monsoon spots on rooftop solar panels of a terracotta tile home below the Santa Catalina Mountains in Tucson, Arizona", caption: "Desert dust and dried rain spots dull the glass between washings." },
   "south-tucson": { photo: southTucson, alt: "Fine pale dust on solar panels of a low-pitch shingle roof with a mesquite tree and the Tucson Mountains in South Tucson, Arizona", caption: "Fine dust settles evenly on low-pitch roofs and rain leaves some behind." },
   "rita-ranch": { photo: ritaRanch, alt: "Chalky open-desert dust near the frames of solar panels on a tan tile roof with saguaros and the Rincon Mountains in Rita Ranch, Tucson, Arizona", caption: "Open-desert dust collects first along the panel frames." },
+  sahuarita: { photo: sahuarita, alt: "Pale pollen film and dried monsoon spots on rooftop solar panels of a tile-roof stucco home near pecan groves in the Santa Cruz River valley in Sahuarita, Arizona", caption: "Pecan pollen in spring, then monsoon rain bakes the mix into spots." },
+  "green-valley": { photo: greenValley, alt: "Fine dusty film on rooftop solar panels of a single story stucco home backing onto a golf fairway in Green Valley, Arizona", caption: "Irrigation overspray and turf residue leave a film plain dust does not." },
+  vail: { photo: vail, alt: "Windblown desert dust on rooftop solar panels of a newer tile-roof home with open preserved desert behind the fence in Vail, Arizona", caption: "Edge lots catch the dust first, with open ground right behind the fence." },
+  "flowing-wells": { photo: flowingWells, alt: "Settled dust on solar panels of an older ranch home with a low-pitch shingle roof and a mesquite tree in Flowing Wells, Arizona", caption: "On a shallow roof, dust settles and stays instead of washing down." },
+  "corona-de-tucson": { photo: coronaDeTucson, alt: "Pale graded-lot dust on rooftop solar panels of a new stucco home near freshly graded empty lots in Corona de Tucson, Arizona", caption: "Until a phase is built out, its panels sit downwind of graded dirt." },
+  "picture-rocks": { photo: pictureRocks, alt: "Reddish road dust filmed over rooftop solar panels of a ranchette home beside an unpaved dirt road with saguaros in Picture Rocks, Arizona", caption: "Every pass on a dirt road lifts fine dirt onto the nearest rooftops." },
 };
 const citySlug = Astro.url.pathname.split("/").filter(Boolean)[1];
 const cityPhoto = CITY_PHOTOS[citySlug];
