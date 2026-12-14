@@ -8,6 +8,7 @@ import ProblemPhoto from "../../components/ProblemPhoto.astro";
 import PriceBlock from "../../components/PriceBlock.astro";
 import { liveCitiesByRegion, REGIONS } from "../../data/locations.js";
 import { SERVICE_CONTENT } from "../../data/serviceContent.js";
+import hubPhoto from "../../assets/pigeon-proofing-mesh-corner.jpg";
 
 const { signs, methodology, trustPoints } = SERVICE_CONTENT["pigeon-proofing-solar-panels"].hub;
 
@@ -89,6 +90,8 @@ const stats = [
   title="Solar Panel Pigeon Proofing | Tucson Metro Bird Mesh"
   description="Pigeons nesting under your solar panels? Stainless bird mesh, nest removal and sanitizing by a local Tucson-area crew. Free quote in 24-48 hours."
   pageData={{ content_group: "service_hub", service: "pigeon-proofing-solar-panels" }}
+  image={hubPhoto}
+  imageAlt="A pigeon on terracotta tile outside black stainless mesh wrapping the full perimeter of a rooftop solar array in Tucson, Arizona"
 >
   <section class="hub-hero">
     <div class="wrap">

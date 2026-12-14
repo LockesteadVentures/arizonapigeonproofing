@@ -19,7 +19,9 @@
 //  7. noindex pages (terms, privacy) are absent from the sitemap.
 //  8. Every built page has an exact self canonical, an og:image, and exactly one h1.
 //  9. Sitemap pages are indexable HTML only: no noindex, no agent markdown or txt.
-//     (walk() only collects index.html files, so 404.html is out of scope.)
+// 11. Every indexable built page is in the sitemap, og and twitter images
+//     exist in dist, and the 404 (which walk() may miss) is noindex, has
+//     one h1, links only to real pages, and stays out of the sitemap.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -160,6 +162,15 @@ for (const { path, html } of pages) {
     const assetPath = asset.split(/[?#]/)[0];
     if (assetPath && !existsSync(join(DIST, assetPath))) fail(path, `missing local asset: ${assetPath}`);
   }
+  // 11: social images must point at files the build actually emitted.
+  for (const m of html.matchAll(/<meta[^>]+(?:property="og:image"|name="twitter:image")[^>]+content="([^"]+)"/g)) {
+    const raw = decode(m[1]);
+    const origin = "https://www.arizonapigeonproofing.com";
+    if (!raw.startsWith(origin + "/") && !raw.startsWith("/")) continue;
+    let imagePath = (raw.startsWith(origin) ? raw.slice(origin.length) : raw).split(/[?#]/)[0];
+    try { imagePath = decodeURIComponent(imagePath); } catch { /* keep the raw path */ }
+    if (imagePath && !existsSync(join(DIST, imagePath))) fail(path, `missing social image: ${imagePath}`);
+  }
   const h1Count = [...html.matchAll(/<h1[\s>]/g)].length;
   if (h1Count !== 1) fail(path, `has ${h1Count} h1 elements (expected exactly 1)`);
 }
@@ -211,6 +222,43 @@ for (const noindexed of ["/terms/", "/privacy/"]) {
   if (sitemapUrls.has(noindexed)) fail("sitemap", `${noindexed} must not be in the sitemap`);
   const page = byPath.get(noindexed);
   if (page && !/<meta name="robots" content="noindex, follow"/.test(page.html)) fail(noindexed, "missing noindex, follow meta");
+}
+
+// 11: the sitemap loop above cannot see a page silently dropped from it.
+for (const { path, html } of pages) {
+  if (/<meta name="robots" content="[^"]*noindex/.test(html)) continue;
+  if (!sitemapUrls.has(path)) fail(path, "indexable page is missing from the sitemap");
+}
+
+// 11: walk() only collects index.html, so check the 404 explicitly.
+const notFoundFile = [join(DIST, "404.html"), join(DIST, "404", "index.html")].find((f) => existsSync(f));
+if (!notFoundFile) {
+  fail("404", "no built 404.html or 404/index.html");
+} else {
+  const html = readFileSync(notFoundFile, "utf8");
+  if (!/<meta name="robots" content="[^"]*noindex/.test(html)) fail("404", "missing noindex meta");
+  const h1Count = [...html.matchAll(/<h1[\s>]/g)].length;
+  if (h1Count !== 1) fail("404", `has ${h1Count} h1 elements (expected exactly 1)`);
+  if (sitemapUrls.has("/404/") || sitemapUrls.has("/404.html")) fail("sitemap", "404 must not be in the sitemap");
+  const ownIds = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
+  for (const m of html.matchAll(/<a\s[^>]*?href="([^"]*)"/g)) {
+    let href = decode(m[1]);
+    if (/^(mailto:|tel:|https?:\/\/(?!www\.arizonapigeonproofing\.com))/.test(href)) continue;
+    href = href.replace(/^https?:\/\/www\.arizonapigeonproofing\.com/, "");
+    if (!href.startsWith("/") && !href.startsWith("#")) continue;
+    const [beforeFrag, frag] = href.split("#");
+    const target = beforeFrag.split("?")[0];
+    if (target === "") {
+      if (frag && !ownIds.has(frag)) fail("404", `link to missing anchor: ${href}`);
+      continue;
+    }
+    if (!byPath.has(target)) {
+      if (existsSync(join(DIST, target)) && statSync(join(DIST, target)).isFile()) continue;
+      fail("404", `broken internal link: ${href}`);
+      continue;
+    }
+    if (frag && !ids.get(target).has(frag)) fail("404", `link to missing anchor: ${href}`);
+  }
 }
 
 if (failures.length) {

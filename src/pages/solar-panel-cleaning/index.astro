@@ -6,6 +6,7 @@ import FaqSection from "../../components/FaqSection.astro";
 import CleaningPhoto from "../../components/CleaningPhoto.astro";
 import { liveCitiesByRegion, REGIONS } from "../../data/locations.js";
 import { SERVICE_CONTENT } from "../../data/serviceContent.js";
+import hubPhoto from "../../assets/panel-cleaning-half.jpg";
 
 const { signs, methodology, trustPoints } = SERVICE_CONTENT["solar-panel-cleaning"].hub;
 const quoteUrl = "/quote/?metro=tucson&service=Solar%20panel%20cleaning";
@@ -94,6 +95,8 @@ const stats = [
   title="Solar Panel Cleaning | Tucson Metro Deionized Water Wash"
   description="Dust, pollen and monsoon grime cut solar output. Spot-free deionized water cleaning by a local Tucson-area crew. Bundle with bird proofing. Free quote."
   pageData={{ content_group: "service_hub", service: "solar-panel-cleaning" }}
+  image={hubPhoto}
+  imageAlt="One half of a rooftop solar array coated in tan desert dust and monsoon spots, the other half freshly washed and gleaming"
 >
   <section class="hub-hero">
     <div class="wrap">
