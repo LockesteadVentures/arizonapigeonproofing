@@ -8,7 +8,7 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
   <div class="wrap">
     <nav class="main">
       <a href="/" class="logo">
-        <svg class="mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg class="mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <rect x="2" y="2" width="28" height="28" rx="7" fill="var(--teal)"></rect>
           <path d="M9 20c2-6 4-9 7-9s5 3 7 9" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"></path>
           <circle cx="16" cy="10" r="2.4" fill="#fff"></circle>
@@ -20,7 +20,7 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
         <div class="nav-item">
           <button aria-expanded="false" aria-controls="mega-services" data-mega="services">
             Services
-            <svg viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6"></path></svg>
+            <svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6"></path></svg>
           </button>
           <div class="mega services" id="mega-services" data-panel="services">
             <div class="mega-grid">
@@ -39,7 +39,7 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
         <div class="nav-item">
           <button aria-expanded="false" aria-controls="mega-locations" data-mega="locations">
             Locations
-            <svg viewBox="0 0 12 8" fill="none"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6"></path></svg>
+            <svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6"></path></svg>
           </button>
           <div class="mega locations" id="mega-locations" data-panel="locations">
             <div class="mega-regions">
@@ -78,7 +78,7 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
       <div class="nav-cta">
         <a href="/quote/" class="btn amber" data-gtm-event="cta_click" data-gtm-params='{"cta_location":"nav_header"}'>Get a Free Quote</a>
         <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
         </button>
       </div>
     </nav>

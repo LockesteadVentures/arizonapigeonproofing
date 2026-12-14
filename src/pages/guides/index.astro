@@ -70,8 +70,8 @@ const spokesFor = (hubId: string) =>
   .page-hero .lede { font-size: 1.05rem; color: #c9d4d0; max-width: 52ch; margin: 0; }
   .wrap.narrow { max-width: 760px; }
   .empty-note { color: var(--text-dim); font-style: italic; margin: 2rem 0; }
-  .guide-list { list-style: none; padding: 0; margin: 2rem 0; display: flex; flex-direction: column; gap: 1.4rem; }
-  .guide-list a { font-weight: 700; font-size: 1.05rem; }
+  .guide-list { list-style: none; padding: 0; margin: 2rem 0; display: flex; flex-direction: column; gap: 1.2rem; }
+  .guide-list a { display: inline-flex; align-items: center; min-height: 48px; font-weight: 700; font-size: 1.05rem; }
   .guide-list a:hover { color: var(--teal); }
   .guide-list p { margin: 0.3rem 0 0; color: var(--text-dim); font-size: 0.9rem; }
   .spoke-toggle { margin-top: 0.7rem; }
@@ -84,6 +84,7 @@ const spokesFor = (hubId: string) =>
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
+    min-height: 48px;
   }
   .spoke-toggle summary::-webkit-details-marker { display: none; }
   .spoke-toggle summary::before {
@@ -93,6 +94,6 @@ const spokesFor = (hubId: string) =>
   }
   .spoke-toggle[open] summary::before { transform: rotate(90deg); }
   .spoke-toggle summary:hover { text-decoration: underline; }
-  .spoke-list { list-style: none; padding: 0; margin: 0.7rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--border); display: flex; flex-direction: column; gap: 0.4rem; }
+  .spoke-list { list-style: none; padding: 0; margin: 0.2rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--border); display: flex; flex-direction: column; gap: 0; }
   .spoke-list a { font-weight: 400; font-size: 0.92rem; }
 </style>

@@ -7,7 +7,7 @@ import { REGIONS } from "../data/locations.js";
     <div class="footer-grid">
       <div>
         <div class="logo">
-          <svg class="mark" viewBox="0 0 32 32" fill="none">
+          <svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
             <rect x="2" y="2" width="28" height="28" rx="7" fill="var(--teal)"></rect>
             <path d="M9 20c2-6 4-9 7-9s5 3 7 9" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"></path>
             <circle cx="16" cy="10" r="2.4" fill="#fff"></circle>
@@ -55,10 +55,11 @@ import { REGIONS } from "../data/locations.js";
   footer .tag { color: var(--text-dim); font-size: 0.85rem; max-width: 32ch; margin: 0; }
   .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2rem; }
   .footer-grid h2 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-dim); margin: 0 0 0.8rem; font-family: ui-monospace, monospace; font-weight: 700; }
-  .footer-grid ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+  .footer-grid ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0; }
+  .footer-grid a { display: inline-flex; align-items: center; min-height: 48px; }
   .footer-grid a:hover { color: var(--teal); }
-  .footer-bottom { border-top: 1px solid var(--border); margin-top: 2.5rem; padding-top: 1.5rem; display: flex; justify-content: space-between; color: var(--text-dim); font-size: 0.8rem; flex-wrap: wrap; gap: 0.5rem; }
-  .footer-bottom a { color: var(--text-dim); }
+  .footer-bottom { border-top: 1px solid var(--border); margin-top: 2.5rem; padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; color: var(--text-dim); font-size: 0.8rem; flex-wrap: wrap; gap: 0.5rem; }
+  .footer-bottom a { display: inline-flex; align-items: center; min-height: 48px; color: var(--text-dim); }
   .footer-bottom a:hover { color: var(--teal); }
 
   @media (max-width: 920px) {
