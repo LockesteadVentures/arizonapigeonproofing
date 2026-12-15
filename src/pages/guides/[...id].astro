@@ -114,7 +114,8 @@ const breadcrumbSchema = {
   title={pageTitle}
   description={entry.data.description}
   pageData={{ content_group: "guide_article", guide_id: entry.id }}
-  image={guideImage?.src}
+  image={guideImage}
+  imageAlt={GUIDE_IMAGE_ALTS[entry.id]}
 >
   <section class="page-hero">
     <div class="wrap narrow">
