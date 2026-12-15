@@ -22,6 +22,9 @@
 // 11. Every indexable built page is in the sitemap, og and twitter images
 //     exist in dist, and the 404 (which walk() may miss) is noindex, has
 //     one h1, links only to real pages, and stays out of the sitemap.
+// 12. Agent files (llms.txt, llms-full.txt, agents/*.md) link only to URLs
+//     the build actually emitted, so a dead or renamed hardcoded URL cannot
+//     ship silently to answer engines.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -258,6 +261,32 @@ if (!notFoundFile) {
       continue;
     }
     if (frag && !ids.get(target).has(frag)) fail("404", `link to missing anchor: ${href}`);
+  }
+}
+
+
+// 12: absolute site URLs in the agent files must resolve in the build.
+const agentFiles = [];
+if (!existsSync(join(DIST, "llms.txt"))) fail("llms.txt", "missing from the build");
+else agentFiles.push("llms.txt");
+if (existsSync(join(DIST, "llms-full.txt"))) agentFiles.push("llms-full.txt");
+if (existsSync(join(DIST, "agents"))) {
+  for (const f of readdirSync(join(DIST, "agents")).filter((f) => f.endsWith(".md"))) agentFiles.push(join("agents", f));
+}
+for (const file of agentFiles) {
+  const body = readFileSync(join(DIST, file), "utf8");
+  const seen = new Set();
+  for (const m of body.matchAll(/https?:\/\/(?:www\.)?arizonapigeonproofing\.com[^\s<>"'`\]]*/g)) {
+    // Markdown closers and sentence punctuation are not part of the URL.
+    const url = m[0].replace(/[).,;:!?*_}]+$/, "");
+    if (seen.has(url)) continue;
+    seen.add(url);
+    let urlPath = url.replace(/^https?:\/\/(?:www\.)?arizonapigeonproofing\.com/, "").split(/[?#]/)[0] || "/";
+    try { urlPath = decodeURIComponent(urlPath); } catch { /* keep the raw path */ }
+    const builtFile = join(DIST, urlPath);
+    if (byPath.has(urlPath) || sitemapUrls.has(urlPath)) continue;
+    if (existsSync(builtFile) && statSync(builtFile).isFile()) continue;
+    fail(file, `unresolved site URL: ${url}`);
   }
 }
 

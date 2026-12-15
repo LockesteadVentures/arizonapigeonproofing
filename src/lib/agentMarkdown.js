@@ -57,7 +57,7 @@ ${generated()}
 - What it is not: not a storefront, not a walk-in office, not a franchise, and not a statewide operator. There is no Google Business Profile and no published street address, because there is no public premises to list.
 - Services, only two: pigeon proofing for solar panels, and solar panel cleaning. The same local crew handles both, so proofing and cleaning can happen in one visit.
 - Live coverage: Tucson Metro, Arizona, ${LIVE_CITIES.length} cities: ${LIVE_CITIES.map((c) => c.name).join(", ")}.
-- Not live: Phoenix Metro and the rest of Arizona. Pages exist and are marked coming soon, waiting on a confirmed local crew. Do not describe Phoenix or Arizona-wide coverage as available.
+- Not live: Phoenix Metro and the rest of Arizona. They are not served and have no service pages, only coming soon mentions. Do not describe Phoenix or Arizona-wide coverage as available.
 - Contact: form only, ${SITE}/quote/ and ${SITE}/contact/. No website phone number is published.
 
 ## Prices, stated plainly
@@ -238,7 +238,7 @@ const GENERAL_FAQS = [
   ["How much does solar panel bird mesh cost in Tucson?", "Most professional proofing jobs run $750 to $2,500 depending on roof pitch, setup, and the number of solar panels. The exact quote is based on the specific home and roof access. The estimator at " + SITE + "/pigeon-proofing-cost-estimator/ gives a planning range first."],
   ["How long does pigeon proofing take?", "Most jobs, including removing an existing nest, finish in a single visit."],
   ["Does bird mesh void a solar panel warranty?", "No. Mesh mounts to the panel rails, not the roof or the panels themselves, so it does not affect the manufacturer or installer warranty."],
-  ["What areas are served?", "Tucson Metro today, " + LIVE_CITIES.length + " cities. Phoenix Metro pages are built and waiting on a confirmed local crew, so Phoenix is not available yet."],
+  ["What areas are served?", "Tucson Metro today, " + LIVE_CITIES.length + " cities. Phoenix Metro and the rest of Arizona are not served and have no service pages, only coming soon mentions, so Phoenix is not available yet."],
   ["Bird mesh, spikes, sonic deterrents, or decoys: which works?", "Mesh is the only method that physically blocks the space under the array. Spikes and sonic deterrents can push pigeons to a neighboring roof, and decoys tend to stop working once pigeons get used to them."],
   ["How much damage can pigeons do to a solar array?", "Droppings are acidic enough to degrade panel coatings and roofing material over time, and nesting debris can block airflow panels need to run efficiently. Costs compound the longer nesting goes unaddressed."],
   ["Are pigeon droppings under solar panels a health risk?", "Dried droppings can carry histoplasmosis and other fungal spores that become airborne when disturbed, which is why removal uses PPE and sanitizing. No local case counts or risk percentages are published here."],

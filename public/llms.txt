@@ -1,6 +1,6 @@
 # Arizona Pigeon Proofing
 
-> Solar panel pigeon proofing and cleaning for Arizona homeowners, fulfilled by local crews. Currently live in Tucson Metro, AZ; Phoenix Metro and the rest of Arizona are built but not yet fulfilled by a confirmed local crew.
+> Solar panel pigeon proofing and cleaning for Arizona homeowners, fulfilled by local crews. Tucson Metro, AZ is the only live service area. Phoenix Metro and the rest of Arizona are not served and have no service pages, only coming soon mentions.
 
 Arizona Pigeon Proofing connects homeowners with local, licensed, insured crews for two services: bird mesh/deterrent installation for solar panel arrays ("pigeon proofing"), and deionized-water solar panel cleaning. Leads are routed to a confirmed local vendor per metro area; the site itself does not perform the work.
 
@@ -12,7 +12,7 @@ Arizona Pigeon Proofing connects homeowners with local, licensed, insured crews 
 ## Locations
 
 - [Tucson Metro](https://www.arizonapigeonproofing.com/locations/tucson-metro/), live now, 15 cities: Tucson, Oro Valley, Marana, Sahuarita, Green Valley, Vail, Catalina Foothills, Casas Adobes, South Tucson, Flowing Wells, Tanque Verde, Rita Ranch, Corona de Tucson, SaddleBrooke, Picture Rocks.
-- [All locations](https://www.arizonapigeonproofing.com/locations/): Phoenix Metro and the rest of Arizona, pages built, awaiting a confirmed local vendor.
+- [All locations](https://www.arizonapigeonproofing.com/locations/): Tucson Metro is the only live service area. Phoenix Metro and the rest of Arizona are not served and have no service pages, only coming soon mentions.
 
 ## Get a quote
 
