@@ -63,7 +63,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
             <input type="text" name="company" tabindex="-1" autocomplete="off" />
           </label>
           <button type="submit" class="btn amber">Request a Quote</button>
-          <p class="form-status" data-state="idle" role="status" aria-live="polite"></p>
+          <p class="form-status" data-state="idle" role="status" aria-live="polite" tabindex="-1"></p>
         </form>
         <ul class="trust-strip">
           <li>Licensed and insured local crew</li>
@@ -295,15 +295,18 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
         pushEvent("generate_lead", { form_name: "quote_request", name, phone, metro, address, service });
         form.reset();
         startedForm = false;
+        status.focus();
       } else {
         status.dataset.state = "error";
         status.textContent = result.error ?? "Something went wrong. Please try again in a moment.";
         pushEvent("form_error", { form_name: "quote_request", reason: result.error ?? "unknown" });
+        status.focus();
       }
     } catch {
       status.dataset.state = "error";
       status.textContent = "Something went wrong. Please try again in a moment.";
       pushEvent("form_error", { form_name: "quote_request", reason: "network_error" });
+      status.focus();
     } finally {
       button.disabled = false;
     }

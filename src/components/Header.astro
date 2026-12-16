@@ -88,7 +88,7 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
 <style>
   header.site { position: sticky; top: 0; z-index: 40; background: var(--bg); border-bottom: 1px solid var(--border); backdrop-filter: blur(6px); }
   nav.main { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 0.9rem 0; }
-  .logo { display: flex; align-items: center; gap: 0.55rem; font-family: Charter, Georgia, serif; font-weight: 700; font-size: 1.28rem; letter-spacing: -0.01em; white-space: nowrap; }
+  .logo { display: flex; align-items: center; min-height: 48px; gap: 0.55rem; font-family: Charter, Georgia, serif; font-weight: 700; font-size: 1.28rem; letter-spacing: -0.01em; white-space: nowrap; }
   .logo .mark { width: 30px; height: 30px; flex-shrink: 0; }
   .logo .state { color: var(--teal); }
 
