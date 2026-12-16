@@ -296,9 +296,11 @@ for (const file of agentFiles) {
 // 13: coverage parity. Dist only, so internal source comments cannot
 // false-positive. Corrected negations ("no service pages", "there are no
 // Phoenix service pages") must not match these claim patterns.
+// Scoped to coverage claims, not any "pages are built": a guide legitimately
+// says companion pages are built for a purpose, and that must keep passing.
 const coverageClaims = [
-  /\bpages\s+(?:are\s+)?built\b/i,
-  /\bPhoenix(?:\s+Metro)?\s+(?:service\s+)?pages\s+(?:exist|are\s+live|are\s+built)\b/i,
+  /\bpages\s+(?:are\s+)?built[,.]?\s+(?:and\s+)?waiting\b/i,
+  /\bPhoenix(?:\s+Metro)?\s+(?:service\s+)?pages\s+(?:exist|are\s+live|(?:are\s+)?built)\b/i,
 ];
 const coverageTargets = pages.map(({ path, html }) => [path, html]);
 if (notFoundFile) coverageTargets.push(["404", readFileSync(notFoundFile, "utf8")]);
