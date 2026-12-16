@@ -25,6 +25,9 @@
 // 12. Agent files (llms.txt, llms-full.txt, agents/*.md) link only to URLs
 //     the build actually emitted, so a dead or renamed hardcoded URL cannot
 //     ship silently to answer engines.
+// 13. No built HTML page or agent file claims unserved pages are built or
+//     exist. Tucson Metro is the only live service area; Phoenix Metro and
+//     the rest of Arizona have coming soon mentions only, no service pages.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -287,6 +290,23 @@ for (const file of agentFiles) {
     if (byPath.has(urlPath) || sitemapUrls.has(urlPath)) continue;
     if (existsSync(builtFile) && statSync(builtFile).isFile()) continue;
     fail(file, `unresolved site URL: ${url}`);
+  }
+}
+
+// 13: coverage parity. Dist only, so internal source comments cannot
+// false-positive. Corrected negations ("no service pages", "there are no
+// Phoenix service pages") must not match these claim patterns.
+const coverageClaims = [
+  /\bpages\s+(?:are\s+)?built\b/i,
+  /\bPhoenix(?:\s+Metro)?\s+(?:service\s+)?pages\s+(?:exist|are\s+live|are\s+built)\b/i,
+];
+const coverageTargets = pages.map(({ path, html }) => [path, html]);
+if (notFoundFile) coverageTargets.push(["404", readFileSync(notFoundFile, "utf8")]);
+for (const file of agentFiles) coverageTargets.push([file, readFileSync(join(DIST, file), "utf8")]);
+for (const [name, body] of coverageTargets) {
+  for (const claim of coverageClaims) {
+    const m = body.match(claim);
+    if (m) fail(name, `false coverage claim: "${m[0]}" (Tucson Metro only is live; Phoenix and the rest have no service pages)`);
   }
 }
 
