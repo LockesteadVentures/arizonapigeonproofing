@@ -166,19 +166,33 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
   // api/quote.ts treats a missing token the same way when its own secret
   // key isn't configured yet.
   function getRecaptchaToken(action: string): Promise<string> {
-    return new Promise((resolve) => {
-      const grecaptcha = (window as any).grecaptcha;
-      if (!RECAPTCHA_SITE_KEY || !grecaptcha) {
+    const token = new Promise<string>((resolve) => {
+      try {
+        const grecaptcha = (window as any).grecaptcha;
+        if (!RECAPTCHA_SITE_KEY || !grecaptcha) {
+          resolve("");
+          return;
+        }
+        grecaptcha.ready(() => {
+          try {
+            grecaptcha
+              .execute(RECAPTCHA_SITE_KEY, { action })
+              .then(resolve)
+              .catch(() => resolve(""));
+          } catch {
+            resolve("");
+          }
+        });
+      } catch {
         resolve("");
-        return;
       }
-      grecaptcha.ready(() => {
-        grecaptcha
-          .execute(RECAPTCHA_SITE_KEY, { action })
-          .then(resolve)
-          .catch(() => resolve(""));
-      });
     });
+    // A ready callback that never fires must not leave the form stuck on
+    // Sending; an empty token gets a visible, retryable server error.
+    return Promise.race([
+      token,
+      new Promise<string>((resolve) => setTimeout(() => resolve(""), 6000)),
+    ]);
   }
 
   // GA client id from the _ga cookie ("GA1.1.<id>.<timestamp>" -> "<id>.<timestamp>"),
@@ -222,26 +236,34 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
     status.dataset.state = "idle";
     status.textContent = "Sending…";
 
-    const recaptchaToken = await getRecaptchaToken("quote_submit");
-    const payload = {
-      name,
-      phone,
-      metro,
-      address,
-      service,
-      company: String(formData.get("company") ?? ""),
-      page: window.location.pathname,
-      recaptchaToken,
-      gaClientId: getGaClientId(),
-      browserTracked: browserTrackingActive(),
-    };
-
     try {
-      const res = await fetch("/api/quote/", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
+      const recaptchaToken = await getRecaptchaToken("quote_submit");
+      const payload = {
+        name,
+        phone,
+        metro,
+        address,
+        service,
+        company: String(formData.get("company") ?? ""),
+        page: window.location.pathname,
+        recaptchaToken,
+        gaClientId: getGaClientId(),
+        browserTracked: browserTrackingActive(),
+      };
+
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 20000);
+      let res: Response;
+      try {
+        res = await fetch("/api/quote/", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+          signal: controller.signal,
+        });
+      } finally {
+        clearTimeout(timeout);
+      }
       const result = await res.json();
 
       if (res.ok && result.ok) {
