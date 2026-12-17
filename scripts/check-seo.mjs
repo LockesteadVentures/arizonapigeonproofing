@@ -28,6 +28,8 @@
 // 13. No built HTML page or agent file claims unserved pages are built or
 //     exist. Tucson Metro is the only live service area; Phoenix Metro and
 //     the rest of Arizona have coming soon mentions only, no service pages.
+// 14. Guide articles (not the /guides/ index) carry og:type article and
+//     article times equal to their Article JSON-LD dates.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -101,6 +103,7 @@ for (const { path, html } of pages) {
 
   // 5
   const faqSchemas = [];
+  const articleSchemas = [];
   for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     try {
       const json = JSON.parse(m[1]);
@@ -115,7 +118,10 @@ for (const { path, html } of pages) {
         });
         if (!json.itemListElement?.length) fail(path, "BreadcrumbList is empty");
       }
-      if (json["@type"] === "Article" && (!json.headline || !json.datePublished || !json.dateModified)) fail(path, "Article missing headline or dates");
+      if (json["@type"] === "Article") {
+        articleSchemas.push(json);
+        if (!json.headline || !json.datePublished || !json.dateModified) fail(path, "Article missing headline or dates");
+      }
       if (json["@type"] === "Service" && (!json.name || !json.provider)) fail(path, "Service missing name or provider");
     } catch (e) {
       fail(path, `JSON-LD does not parse: ${e.message}`);
@@ -136,6 +142,25 @@ for (const { path, html } of pages) {
     }
   } else if (visible.length && !faqSchemas.length) {
     fail(path, "visible FAQ but no FAQPage schema");
+  }
+
+  // 14: guide article meta must match its Article schema. The guides index
+  // is a listing, not an article, so it is the one /guides/ path excluded.
+  if (path.startsWith("/guides/") && path !== "/guides/") {
+    const metaContent = (property) => {
+      for (const m of html.matchAll(/<meta\s[^>]*>/g)) {
+        const tag = m[0];
+        if ((tag.match(/\sproperty="([^"]*)"/) || [])[1] === property) return (tag.match(/\scontent="([^"]*)"/) || [])[1];
+      }
+      return undefined;
+    };
+    if (metaContent("og:type") !== "article") fail(path, `guide article og:type is ${metaContent("og:type")}, expected article`);
+    if (articleSchemas.length !== 1) {
+      fail(path, `guide article has ${articleSchemas.length} Article JSON-LD blocks (expected exactly 1)`);
+    } else {
+      if (metaContent("article:published_time") !== articleSchemas[0].datePublished) fail(path, "article:published_time differs from Article datePublished");
+      if (metaContent("article:modified_time") !== articleSchemas[0].dateModified) fail(path, "article:modified_time differs from Article dateModified");
+    }
   }
 
   // 8

@@ -24,16 +24,28 @@ const guideAlt = GUIDE_IMAGE_ALTS[entry.id] ?? entry.data.title;
 const slashIndex = entry.id.lastIndexOf("/");
 const hub = slashIndex === -1 ? null : await getEntry("guides", entry.id.slice(0, slashIndex));
 
+// Computed once so the article meta tags and the Article schema below
+// always carry the same dates. updatedDate is set by hand only when a guide
+// is actually revised. Without it, publishDate is the most recent truth we
+// have, so it doubles as dateModified rather than omitting the field.
+const articlePublishedTime = entry.data.publishDate.toISOString();
+const articleModifiedTime = (entry.data.updatedDate ?? entry.data.publishDate).toISOString();
+
+// The visible date matches the schema. Frontmatter dates parse as UTC
+// midnight, so format in UTC: a Phoenix format would shift them a day early.
+const isUpdated = Boolean(entry.data.updatedDate && entry.data.updatedDate.getTime() !== entry.data.publishDate.getTime());
+const visibleDate = isUpdated ? entry.data.updatedDate! : entry.data.publishDate;
+const visibleDateLabel = isUpdated ? "Updated" : "Published";
+const visibleDateText = new Intl.DateTimeFormat("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }).format(visibleDate);
+const visibleDateIso = visibleDate.toISOString().slice(0, 10);
+
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: entry.data.title,
   description: entry.data.description,
-  datePublished: entry.data.publishDate.toISOString(),
-  // updatedDate is set by hand only when a guide is actually revised. Without
-  // it, publishDate is the most recent truth we have, so it doubles as
-  // dateModified rather than omitting the field.
-  dateModified: (entry.data.updatedDate ?? entry.data.publishDate).toISOString(),
+  datePublished: articlePublishedTime,
+  dateModified: articleModifiedTime,
   author: { "@type": "Organization", name: "Arizona Pigeon Proofing Crew" },
   publisher: { "@type": "Organization", name: "Arizona Pigeon Proofing", "@id": `${Astro.site}#business` },
   mainEntityOfPage: new URL(`/guides/${entry.id}/`, Astro.site).toString(),
@@ -116,6 +128,9 @@ const breadcrumbSchema = {
   pageData={{ content_group: "guide_article", guide_id: entry.id }}
   image={guideImage}
   imageAlt={GUIDE_IMAGE_ALTS[entry.id]}
+  ogType="article"
+  articlePublishedTime={articlePublishedTime}
+  articleModifiedTime={articleModifiedTime}
 >
   <section class="page-hero">
     <div class="wrap narrow">
@@ -124,6 +139,7 @@ const breadcrumbSchema = {
         <a href="/guides/">Guides</a>{hub && <> / <a href={`/guides/${hub.id}/`}>{hub.data.title}</a></>}
       </nav>
       <h1>{entry.data.title}</h1>
+      <p class="guide-date">{visibleDateLabel}{" "}<time datetime={visibleDateIso}>{visibleDateText}</time></p>
     </div>
   </section>
   <section>
@@ -168,4 +184,15 @@ const breadcrumbSchema = {
      copy is the one place readers need to spot a link mid-sentence. */
   .article :global(a) { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
   .article :global(a:hover) { opacity: 0.75; }
+  .page-hero .guide-date { margin: 0.8rem 0 0; font-size: 0.9rem; color: #c9d4d0; }
+  /* Direct children only, so markdown tables, lists, and headings get
+     article styling without touching the PriceBlock or CTA components.
+     A wide markdown table scrolls inside its own box on a phone instead
+     of clipping against the page. Markup stays untouched. */
+  .article > :global(h3) { font-size: 1.1rem; margin: 1.6rem 0 0.6rem; }
+  .article > :global(ul), .article > :global(ol) { margin: 0.9rem 0; padding-left: 1.4rem; line-height: 1.7; color: var(--text); }
+  .article > :global(ul li), .article > :global(ol li) { margin: 0.35rem 0; }
+  .article > :global(table) { display: block; max-width: 100%; overflow-x: auto; margin: 1.2rem 0; border-collapse: collapse; font-size: 0.92rem; line-height: 1.5; color: var(--text); }
+  .article > :global(table th), .article > :global(table td) { border: 1px solid var(--border); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; min-width: 6.5rem; }
+  .article > :global(table th) { background: var(--surface-2); }
 </style>
