@@ -176,10 +176,22 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
       }
     });
   });
+  items.forEach((btn) => {
+    const item = btn.parentElement;
+    item?.addEventListener("focusout", (e) => {
+      const next = (e as FocusEvent).relatedTarget as Node | null;
+      if (next && item.contains(next)) return;
+      btn.setAttribute("aria-expanded", "false");
+      item.querySelector(".mega")?.classList.remove("open");
+    });
+  });
   document.addEventListener("click", () => closeAll());
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
+    const openBtn = [...items].find((btn) => btn.getAttribute("aria-expanded") === "true");
+    const focusInPanel = openBtn?.parentElement?.querySelector(".mega")?.contains(document.activeElement);
     closeAll();
+    if (focusInPanel) openBtn?.focus();
     const navLinks = document.querySelector<HTMLElement>(".nav-links");
     if (hamburger?.getAttribute("aria-expanded") === "true") {
       hamburger.setAttribute("aria-expanded", "false");
@@ -199,7 +211,7 @@ const tucsonCities = liveCitiesByRegion("tucson").filter((c) => c.tier === 1);
     if (navLinks) {
       navLinks.style.cssText = expanded
         ? ""
-        : "display:flex; position:absolute; top:100%; left:0; right:0; flex-direction:column; background:var(--bg); border-bottom:1px solid var(--border); padding:1rem 1.5rem; align-items:flex-start;";
+        : "display:flex; position:absolute; top:100%; left:0; right:0; flex-direction:column; background:var(--bg); border-bottom:1px solid var(--border); padding:1rem 1.5rem; align-items:flex-start; max-height:calc(100dvh - 80px); overflow-y:auto;";
     }
   });
 </script>
