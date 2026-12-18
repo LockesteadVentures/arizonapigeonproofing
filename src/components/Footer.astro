@@ -1,5 +1,7 @@
 ---
 import { REGIONS } from "../data/locations.js";
+
+const year = new Date().getFullYear();
 ---
 
 <footer class="site">
@@ -41,7 +43,7 @@ import { REGIONS } from "../data/locations.js";
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Arizona Pigeon Proofing. All rights reserved.</span>
+      <span>© {year} Arizona Pigeon Proofing. All rights reserved.</span>
       <span><a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms</a></span>
     </div>
   </div>

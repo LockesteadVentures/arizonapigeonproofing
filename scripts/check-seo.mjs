@@ -30,6 +30,10 @@
 //     the rest of Arizona have coming soon mentions only, no service pages.
 // 14. Guide articles (not the /guides/ index) carry og:type article and
 //     article times equal to their Article JSON-LD dates.
+// 15. Accessibility announcements and the footer year stay honest: a stars
+//     element labels its rating for screen readers, a source link that
+//     opens a new tab says so in its aria-label, and the footer copyright
+//     year is the current year (rendered dynamically, never hardcoded).
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -335,6 +339,18 @@ for (const [name, body] of coverageTargets) {
     const m = body.match(claim);
     if (m) fail(name, `false coverage claim: "${m[0]}" (Tucson Metro only is live; Phoenix and the rest have no service pages)`);
   }
+}
+
+// 15: stars label, new-tab source links announce themselves, footer year.
+for (const { path, html } of pages) {
+  for (const m of html.matchAll(/<div class="stars"([^>]*)>/g)) {
+    if (!/aria-label="Rated 5 out of 5 stars"/.test(m[1])) fail(path, "testimonial stars have no screen reader rating label");
+  }
+  for (const m of html.matchAll(/<a class="source"[^>]*target="_blank"[^>]*>/g)) {
+    if (!/aria-label="[^"]*\(opens in new tab\)"/.test(m[0])) fail(path, "source link opens a new tab without announcing it in its aria-label");
+  }
+  const yearMatch = html.match(/© (\d{4}) Arizona Pigeon Proofing/);
+  if (yearMatch && Number(yearMatch[1]) !== new Date().getFullYear()) fail(path, `footer copyright year is ${yearMatch[1]}, expected ${new Date().getFullYear()}`);
 }
 
 if (failures.length) {

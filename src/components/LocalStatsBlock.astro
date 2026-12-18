@@ -21,7 +21,7 @@ const { heading, stats } = Astro.props;
       <div class="stat-card">
         <div class="value">{s.value}</div>
         <p class="label">{s.label}</p>
-        <a class="source" href={s.sourceUrl} target="_blank" rel="noopener noreferrer">{s.source}</a>
+        <a class="source" href={s.sourceUrl} target="_blank" rel="noopener noreferrer" aria-label={`${s.source} (opens in new tab)`}>{s.source}</a>
       </div>
     ))}
   </div>
