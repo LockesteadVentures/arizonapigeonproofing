@@ -34,6 +34,12 @@
 //     element labels its rating for screen readers, a source link that
 //     opens a new tab says so in its aria-label, and the footer copyright
 //     year is the current year (rendered dynamically, never hardcoded).
+// 16. The icon set stays complete: every page links the ICO fallback, the
+//     PNG icon, the apple touch icon, and the SVG icon, and all four icon
+//     files ship in dist (SVG-only left Safari and iOS with no icon).
+// 17. vercel.json permanently redirects /sitemap.xml to the sitemap index,
+//     so tools that guess the conventional sitemap path land on the real
+//     sitemap instead of the 404 page.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -351,6 +357,27 @@ for (const { path, html } of pages) {
   }
   const yearMatch = html.match(/© (\d{4}) Arizona Pigeon Proofing/);
   if (yearMatch && Number(yearMatch[1]) !== new Date().getFullYear()) fail(path, `footer copyright year is ${yearMatch[1]}, expected ${new Date().getFullYear()}`);
+}
+
+// 16: icon links on every page, icon files in dist.
+for (const { path, html } of pages) {
+  if (!html.includes('href="/favicon.ico"')) fail(path, "missing ICO favicon link");
+  if (!html.includes('href="/favicon-192.png"')) fail(path, "missing PNG favicon link");
+  if (!html.includes('rel="apple-touch-icon"')) fail(path, "missing apple-touch-icon link");
+}
+for (const icon of ["favicon.ico", "favicon-192.png", "apple-touch-icon.png", "favicon.svg"]) {
+  if (!existsSync(join(DIST, icon))) fail("dist", `icon file ${icon} missing from build output`);
+}
+
+// 17: /sitemap.xml permanently redirects to the sitemap index.
+try {
+  const vercelConfig = JSON.parse(readFileSync("vercel.json", "utf8"));
+  const sitemapRedirect = (vercelConfig.redirects || []).some(
+    (r) => r.source === "/sitemap.xml" && r.destination === "/sitemap-index.xml" && r.permanent === true
+  );
+  if (!sitemapRedirect) fail("vercel.json", "missing permanent /sitemap.xml to /sitemap-index.xml redirect");
+} catch (e) {
+  fail("vercel.json", `cannot verify sitemap redirect: ${e.message}`);
 }
 
 if (failures.length) {
