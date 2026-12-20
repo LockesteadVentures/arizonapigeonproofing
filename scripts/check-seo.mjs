@@ -37,6 +37,8 @@
 // 16. The icon set stays complete: every page links the ICO fallback, the
 //     PNG icon, the apple touch icon, and the SVG icon, and all four icon
 //     files ship in dist (SVG-only left Safari and iOS with no icon).
+// 18. Every Service JSON-LD block carries a url equal to its page
+//     canonical, matching the city page pattern (guard in section 5).
 // 17. vercel.json permanently redirects /sitemap.xml to the sitemap index,
 //     so tools that guess the conventional sitemap path land on the real
 //     sitemap instead of the 404 page.
@@ -133,6 +135,7 @@ for (const { path, html } of pages) {
         if (!json.headline || !json.datePublished || !json.dateModified) fail(path, "Article missing headline or dates");
       }
       if (json["@type"] === "Service" && (!json.name || !json.provider)) fail(path, "Service missing name or provider");
+      if (json["@type"] === "Service" && json.url !== "https://www.arizonapigeonproofing.com" + path) fail(path, `Service schema url is ${json.url}, expected the page canonical`);
     } catch (e) {
       fail(path, `JSON-LD does not parse: ${e.message}`);
     }
