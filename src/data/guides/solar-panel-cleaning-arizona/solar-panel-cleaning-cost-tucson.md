@@ -2,7 +2,7 @@
 title: "What Drives Solar Panel Cleaning Cost in Tucson, Arizona"
 description: "Solar panel cleaning cost in Tucson depends on system size, roof access, and buildup. See what drives your price and get a fast, accurate quote today."
 publishDate: 2026-08-20
-updatedDate: 2026-12-11
+updatedDate: 2026-12-20
 draft: false
 ---
 
@@ -24,7 +24,7 @@ Dust that's been baking on since spring accumulates differently than dust from s
 
 ## The pigeon-proofing bundle discount
 
-If pigeons have been roosting under your array, cleaning without addressing the birds is a short-term fix — they'll re-soil the panels within weeks. Because of that, Arizona Pigeon Proofing bundles cleaning and proofing as a discounted package rather than pricing them as two separate truck rolls. It's the same crew, the same visit, one quote covering both. If you've got droppings, nesting material, or you've heard pigeons at dawn under the panels, ask about the bundle before booking a standalone clean — it typically works out cheaper than doing each service separately down the road. For a full breakdown of how that discount works, see our guide on [bundling cleaning and proofing for savings](/guides/solar-panel-maintenance-arizona/bundling-cleaning-and-proofing-savings/).
+If pigeons have been roosting under your array, cleaning without addressing the birds is a short-term fix — they'll re-soil the panels within weeks. Because of that, Arizona Pigeon Proofing bundles cleaning and proofing as a discounted package rather than pricing them as two separate truck rolls. It's the same crew, the same visit, one quote covering both. If you've got droppings, nesting material, or you've heard pigeons at dawn under the panels, ask about the bundle before booking a standalone clean — it typically works out cheaper than doing each service separately down the road. For a full breakdown of how that discount works, see our guide on [bundling cleaning and proofing for savings](/guides/solar-panel-maintenance-arizona/bundling-cleaning-and-proofing-savings/). You can get a planning range for the proofing half first with the [pigeon proofing cost estimator](/pigeon-proofing-cost-estimator/).
 
 ## How quoting actually works
 
