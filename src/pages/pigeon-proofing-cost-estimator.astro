@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import FaqSection from "../components/FaqSection.astro";
+import estimatorPhoto from "../assets/pigeon-proofing-mesh-corner.jpg";
 
 const faqs = [
   {
@@ -35,6 +36,8 @@ const breadcrumbSchema = {
   title="Pigeon Proofing Cost Estimator | Arizona Pigeon Proofing"
   description="Estimate the cost of pigeon proofing your Tucson solar panels. Enter your panel count and pigeon activity for an instant range, then get a free exact quote."
   pageData={{ content_group: "estimator" }}
+  image={estimatorPhoto}
+  imageAlt="A pigeon on terracotta tile outside black stainless mesh wrapping the full perimeter of a rooftop solar array in Tucson, Arizona"
 >
   <section class="page-hero">
     <div class="wrap">

@@ -42,6 +42,9 @@
 // 17. vercel.json permanently redirects /sitemap.xml to the sitemap index,
 //     so tools that guess the conventional sitemap path land on the real
 //     sitemap instead of the 404 page.
+// 19. The cost estimator carries its own social image (the mesh corner
+//     photo object, with dimensions and alt), not the default site hero:
+//     it is the cost cluster asset answer engines and social shares pull.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -174,6 +177,17 @@ for (const { path, html } of pages) {
       if (metaContent("article:published_time") !== articleSchemas[0].datePublished) fail(path, "article:published_time differs from Article datePublished");
       if (metaContent("article:modified_time") !== articleSchemas[0].dateModified) fail(path, "article:modified_time differs from Article dateModified");
     }
+  }
+
+  // 19: the estimator must not fall back to the default hero social
+  // image, and its page-correct image must carry dimensions and alt.
+  if (path === "/pigeon-proofing-cost-estimator/") {
+    const ogImage = (html.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/) || [])[1] || "";
+    if (ogImage.includes("hero-solar-roof")) fail(path, "estimator og:image is the default site hero, expected the mesh corner photo");
+    if (!/<meta[^>]+property="og:image:width"[^>]+content="[^"]+"/.test(html)) fail(path, "estimator missing og:image:width");
+    if (!/<meta[^>]+property="og:image:height"[^>]+content="[^"]+"/.test(html)) fail(path, "estimator missing og:image:height");
+    if (!/<meta[^>]+property="og:image:alt"[^>]+content="[^"]+"/.test(html)) fail(path, "estimator missing og:image:alt");
+    if (!/<meta[^>]+name="twitter:image:alt"[^>]+content="[^"]+"/.test(html)) fail(path, "estimator missing twitter:image:alt");
   }
 
   // 8
