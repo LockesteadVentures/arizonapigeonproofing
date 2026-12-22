@@ -9,6 +9,14 @@ Arizona law limits how much an HOA can restrict solar panels, but it doesn't eli
 
 This page is general information, not legal advice. HOA rules vary by community, get amended over time, and are enforced differently depending on who's on the board that year. Nothing here should be read as a guarantee of what your specific HOA will or won't approve. Always confirm current requirements with your own HOA board or management company before you install anything.
 
+## Arizona HOA solar panel rules at a glance
+
+- An HOA generally cannot ban solar panels outright. Arizona's solar access protections limit that.
+- It can regulate placement, mounting, and appearance through architectural review.
+- Submit an architectural review application before you install, not after.
+- Bird mesh added to an existing array can need its own review, because it is a visible exterior change.
+- If pigeons are already nesting under your panels, [pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) covers nest removal and mesh in one visit, and a spec sheet for your HOA submittal can be part of the job.
+
 ## How HOA approval typically works for solar in Arizona
 
 Most Arizona HOAs handle solar the same general way, even though the fine print differs from one set of CC&Rs to the next.
