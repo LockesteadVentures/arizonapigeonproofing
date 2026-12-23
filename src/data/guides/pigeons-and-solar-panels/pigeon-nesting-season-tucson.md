@@ -2,6 +2,7 @@
 title: "Pigeon Nesting Season in Tucson: When to Proof"
 description: "Pigeons nest most of the year in southern Arizona, with the heaviest pressure in spring. A month by month guide to Tucson nesting pressure and when to proof."
 publishDate: 2026-12-05
+updatedDate: 2026-12-23
 draft: false
 ---
 
@@ -38,7 +39,7 @@ A raised rooftop array gives pigeons exactly what they look for in a nest site: 
 
 ## What if birds are already nesting?
 
-Proofing does not have to wait for a quiet month. When nests are already under an array, the standard sequence is to remove the nests and droppings first, clean the space under the panels, and then fit the mesh in the same visit, so the birds come back to a sealed array rather than a cleaned one they can move back into. The one timing note is that a nest with eggs or young is handled as part of that removal visit; you do not need to wait for the young to fledge before calling, but you should mention the nest when you ask for the quote so the crew plans the cleanup time. For what a full job typically runs, the cost section of our [pigeon proofing hub](/pigeon-proofing-solar-panels/) is the place to start.
+Proofing does not have to wait for a quiet month. When nests are already under an array, the standard sequence is to remove the nests and droppings first, clean the space under the panels, and then fit the mesh in the same visit, so the birds come back to a sealed array rather than a cleaned one they can move back into. The one timing note is that a nest with eggs or young is handled as part of that removal visit; you do not need to wait for the young to fledge before calling, but you should mention the nest when you ask for the quote so the crew plans the cleanup time. For what a full job typically runs, start with the [pigeon proofing cost estimator](/pigeon-proofing-cost-estimator/), which works from your panel count and how much pigeon activity you already have, or the cost section of our [pigeon proofing hub](/pigeon-proofing-solar-panels/).
 
 
 Just had solar installed? The [new solar pigeon prevention guide](/guides/pigeons-and-solar-panels/new-solar-panels-pigeon-prevention-tucson/) covers the install timing, installer questions, and mesh sequence for a clean array.
