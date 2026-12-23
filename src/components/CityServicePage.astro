@@ -8,6 +8,27 @@ import { SERVICE_SEO } from "../lib/seo.js";
 import PriceBlock from "./PriceBlock.astro";
 import { LIVE_CITIES } from "../data/locations.js";
 import { CITY_SERVICE_EXTRAS } from "../data/cityServiceExtras.js";
+import pigeonShared from "../assets/pigeons-on-solar-roof.jpg";
+import pigeonOroValley from "../assets/pigeon-proofing-oro-valley.jpg";
+import pigeonTucson from "../assets/pigeon-proofing-tucson.jpg";
+import pigeonCasasAdobes from "../assets/pigeon-proofing-casas-adobes.jpg";
+import pigeonMarana from "../assets/pigeon-proofing-marana.jpg";
+import cleaningHalf from "../assets/panel-cleaning-half.jpg";
+import cleaningOroValley from "../assets/solar-panel-cleaning-oro-valley.jpg";
+import cleaningCatalinaFoothills from "../assets/solar-panel-cleaning-catalina-foothills.jpg";
+import cleaningCasasAdobes from "../assets/solar-panel-cleaning-casas-adobes.jpg";
+import cleaningSaddlebrooke from "../assets/solar-panel-cleaning-saddlebrooke.jpg";
+import cleaningTanqueVerde from "../assets/solar-panel-cleaning-tanque-verde.jpg";
+import cleaningMarana from "../assets/solar-panel-cleaning-marana.jpg";
+import cleaningTucson from "../assets/solar-panel-cleaning-tucson.jpg";
+import cleaningSouthTucson from "../assets/solar-panel-cleaning-south-tucson.jpg";
+import cleaningRitaRanch from "../assets/solar-panel-cleaning-rita-ranch.jpg";
+import cleaningSahuarita from "../assets/solar-panel-cleaning-sahuarita.jpg";
+import cleaningGreenValley from "../assets/solar-panel-cleaning-green-valley.jpg";
+import cleaningVail from "../assets/solar-panel-cleaning-vail.jpg";
+import cleaningFlowingWells from "../assets/solar-panel-cleaning-flowing-wells.jpg";
+import cleaningCoronaDeTucson from "../assets/solar-panel-cleaning-corona-de-tucson.jpg";
+import cleaningPictureRocks from "../assets/solar-panel-cleaning-picture-rocks.jpg";
 
 interface Props {
   city: { slug: string; name: string; region: string; tier: number };
@@ -63,6 +84,38 @@ const GLANCE_ITEMS: Record<string, string> = {
 };
 const glanceItems = GLANCE_ITEMS[service.slug];
 
+// Social image for this page: the same photo PigeonPhoto or CleaningPhoto
+// renders on the page, with that photo's on-page alt verbatim, so the city
+// templates emit og:image dimensions and alt like the hubs and estimator
+// already do. The maps mirror the photo components' city selections.
+const PIGEON_OG_PHOTOS: Record<string, { photo: any; alt: string }> = {
+  "oro-valley": { photo: pigeonOroValley, alt: "Pigeons walking, perching and landing outside black stainless mesh fitted around the full perimeter of a tile-roof solar array in Oro Valley, Arizona" },
+  tucson: { photo: pigeonTucson, alt: "Two pigeons on terracotta tile outside black wire mesh closing the gap under a rooftop solar array in Tucson, Arizona" },
+  "casas-adobes": { photo: pigeonCasasAdobes, alt: "Two pigeons on a shingle roof outside black wire mesh fitted around the perimeter of a solar array in Casas Adobes, Arizona" },
+  marana: { photo: pigeonMarana, alt: "Two pigeons on a tan tile roof outside black wire mesh closing the gap under a solar array in Marana, Arizona" },
+};
+const CLEANING_OG_PHOTOS: Record<string, { photo: any; alt: string }> = {
+  "oro-valley": { photo: cleaningOroValley, alt: "Pollen and desert dust film on rooftop solar panels of a tile-roof stucco home below the Santa Catalina Mountains in Oro Valley, Arizona" },
+  "catalina-foothills": { photo: cleaningCatalinaFoothills, alt: "Monsoon-spotted solar panels on a hillside adobe home in the Catalina Foothills above Tucson, Arizona" },
+  "casas-adobes": { photo: cleaningCasasAdobes, alt: "Dust-dulled solar panels on a low-pitch shingle roof of an older ranch home with a mesquite tree in Casas Adobes, Arizona" },
+  saddlebrooke: { photo: cleaningSaddlebrooke, alt: "Blotchy dew-cemented grime on rooftop solar panels near a golf fairway and desert lake in SaddleBrooke, Arizona" },
+  "tanque-verde": { photo: cleaningTanqueVerde, alt: "Reddish-tan desert dust coating solar panels on a tile roof with saguaros and the Rincon Mountains in Tanque Verde, Arizona" },
+  marana: { photo: cleaningMarana, alt: "Pale agricultural dust on solar panels of a newer stucco home at the edge of flat farmland in Marana, Arizona" },
+  tucson: { photo: cleaningTucson, alt: "Tan desert dust film and dried monsoon spots on rooftop solar panels of a terracotta tile home below the Santa Catalina Mountains in Tucson, Arizona" },
+  "south-tucson": { photo: cleaningSouthTucson, alt: "Fine pale dust on solar panels of a low-pitch shingle roof with a mesquite tree and the Tucson Mountains in South Tucson, Arizona" },
+  "rita-ranch": { photo: cleaningRitaRanch, alt: "Chalky open-desert dust near the frames of solar panels on a tan tile roof with saguaros and the Rincon Mountains in Rita Ranch, Tucson, Arizona" },
+  sahuarita: { photo: cleaningSahuarita, alt: "Pale pollen film and dried monsoon spots on rooftop solar panels of a tile-roof stucco home near pecan groves in the Santa Cruz River valley in Sahuarita, Arizona" },
+  "green-valley": { photo: cleaningGreenValley, alt: "Fine dusty film on rooftop solar panels of a single story stucco home backing onto a golf fairway in Green Valley, Arizona" },
+  vail: { photo: cleaningVail, alt: "Windblown desert dust on rooftop solar panels of a newer tile-roof home with open preserved desert behind the fence in Vail, Arizona" },
+  "flowing-wells": { photo: cleaningFlowingWells, alt: "Settled dust on solar panels of an older ranch home with a low-pitch shingle roof and a mesquite tree in Flowing Wells, Arizona" },
+  "corona-de-tucson": { photo: cleaningCoronaDeTucson, alt: "Pale graded-lot dust on rooftop solar panels of a new stucco home near freshly graded empty lots in Corona de Tucson, Arizona" },
+  "picture-rocks": { photo: cleaningPictureRocks, alt: "Reddish road dust filmed over rooftop solar panels of a ranchette home beside an unpaved dirt road with saguaros in Picture Rocks, Arizona" },
+};
+const ogSelection =
+  service.slug === "pigeon-proofing-solar-panels"
+    ? (PIGEON_OG_PHOTOS[city.slug] ?? { photo: pigeonShared, alt: "A pigeon standing on a terracotta tile roof in front of black stainless mesh fitted around the edge of a rooftop solar array" })
+    : (CLEANING_OG_PHOTOS[city.slug] ?? { photo: cleaningHalf, alt: "One half of a rooftop solar array coated in tan desert dust and monsoon spots, the other half freshly washed and gleaming" });
+
 // FAQ answers are pre-authored HTML (see cityContext.js) so the page can render inline
 // guide links; schema.org text should be plain, so strip tags for the JSON-LD copy.
 const stripTags = (html: string) => html.replace(/<[^>]+>/g, "");
@@ -115,6 +168,8 @@ const breadcrumbSchema = {
   description={extra?.seo?.meta ?? seo.meta(city.name)}
   pageData={{ content_group: "city_service_page", metro: city.region, service: service.slug, city: city.slug }}
   areaServed={{ name: city.name }}
+  image={ogSelection.photo}
+  imageAlt={ogSelection.alt}
 >
   <section class="page-hero">
     <div class="wrap">

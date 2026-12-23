@@ -45,6 +45,10 @@
 // 19. The cost estimator carries its own social image (the mesh corner
 //     photo object, with dimensions and alt), not the default site hero:
 //     it is the cost cluster asset answer engines and social shares pull.
+// 20. City service pages carry their on-page photo as the social image
+//     object, with dimensions and alt, not the default site hero: the
+//     city templates were the last indexable templates on string or
+//     default social images.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -188,6 +192,17 @@ for (const { path, html } of pages) {
     if (!/<meta[^>]+property="og:image:height"[^>]+content="[^"]+"/.test(html)) fail(path, "estimator missing og:image:height");
     if (!/<meta[^>]+property="og:image:alt"[^>]+content="[^"]+"/.test(html)) fail(path, "estimator missing og:image:alt");
     if (!/<meta[^>]+name="twitter:image:alt"[^>]+content="[^"]+"/.test(html)) fail(path, "estimator missing twitter:image:alt");
+  }
+
+  // 20: city service pages must not fall back to the default hero social
+  // image, and their on-page photo must carry dimensions and alt.
+  if (/^\/(pigeon-proofing-solar-panels|solar-panel-cleaning)\/[^/]+\/$/.test(path)) {
+    const ogImage = (html.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/) || [])[1] || "";
+    if (ogImage.includes("hero-solar-roof")) fail(path, "city page og:image is the default site hero, expected the on-page photo");
+    if (!/<meta[^>]+property="og:image:width"[^>]+content="[^"]+"/.test(html)) fail(path, "city page missing og:image:width");
+    if (!/<meta[^>]+property="og:image:height"[^>]+content="[^"]+"/.test(html)) fail(path, "city page missing og:image:height");
+    if (!/<meta[^>]+property="og:image:alt"[^>]+content="[^"]+"/.test(html)) fail(path, "city page missing og:image:alt");
+    if (!/<meta[^>]+name="twitter:image:alt"[^>]+content="[^"]+"/.test(html)) fail(path, "city page missing twitter:image:alt");
   }
 
   // 8
