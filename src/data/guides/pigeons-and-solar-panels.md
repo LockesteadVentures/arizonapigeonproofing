@@ -2,6 +2,7 @@
 title: "Pigeons and Solar Panels: The Complete Arizona Guide"
 description: "Pigeons and solar panels are a bad match in Arizona. Nesting, droppings, and wiring damage are common. Here's why, what it costs, and how to stop it."
 publishDate: 2026-08-21
+updatedDate: 2026-12-23
 draft: false
 ---
 
@@ -83,6 +84,7 @@ Where you go from here depends on what you are actually seeing on your roof:
 - **You are not sure which bird you have.** Check [pigeons vs. doves vs. sparrows under solar panels](/guides/pigeons-and-solar-panels/pigeons-vs-doves-vs-sparrows-under-solar-panels/) first. The species changes what you can legally do about an active nest.
 - **You already proofed once and the pigeons came back.** Read [why pigeons keep coming back after proofing](/guides/pigeons-and-solar-panels/pigeons-keep-coming-back-after-proofing/). A failed first attempt usually traces back to a specific gap or shortcut, not bad luck.
 - **No signs of birds yet.** See the [best time of year to bird-proof in Arizona](/guides/pigeons-and-solar-panels/best-time-of-year-to-bird-proof-arizona/) and get mesh on before nesting season turns an empty gap into an occupied one.
+- **You want to know what proofing would cost.** Run the [pigeon proofing cost estimator](/pigeon-proofing-cost-estimator/) for a planning range based on your panel count and how much pigeon activity you are seeing, before you talk quotes with anyone.
 
 Ready to skip ahead? Arizona Pigeon Proofing installs custom-fit stainless mesh on solar arrays across Tucson Metro, removes existing nests before sealing, and can work around HOA requirements on request. Most jobs finish same-day, with before-and-after photos either way. See the [Pigeon Proofing service page](/pigeon-proofing-solar-panels/) for how the process works, or head straight to [get a quote](/quote/) and a local crew will look at your specific array, usually within 24-48 hours.
 
