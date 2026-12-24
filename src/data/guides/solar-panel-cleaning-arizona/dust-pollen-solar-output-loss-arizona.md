@@ -2,6 +2,7 @@
 title: "How Much Does Dust Actually Cut Solar Output in Arizona?"
 description: "NREL found rain alone doesn't reliably clear dust and pollen from solar panels. See why Arizona's dry climate makes soiling loss worse, and what to do about it."
 publishDate: 2026-08-20
+updatedDate: 2026-12-24
 draft: false
 ---
 
@@ -39,7 +40,7 @@ If your panels have visible clumps or streaks rather than an even haze, you migh
 
 Since rain isn't a dependable fix, the practical answer is a scheduled wash timed around the seasons that cause the buildup — after heavy pollen drops in spring, and after dust storms kick up through the summer. That's the whole reason we schedule cleanings around monsoon season and pollen rather than on a generic calendar. We use deionized water, which leaves no mineral spots or streaking behind to attract the next layer of grime, and most jobs finish same-day with before-and-after photos so you can see the difference.
 
-If your production has been trending down and you haven't had the panels washed this season, see our [Arizona solar panel cleaning guide](/guides/solar-panel-cleaning-arizona/) for the full picture, check out [solar panel cleaning](/solar-panel-cleaning/), or [get a quote](/quote/) and a local crew will look at your specific array.
+Before you book, [what drives solar panel cleaning cost in Tucson](/guides/solar-panel-cleaning-arizona/solar-panel-cleaning-cost-tucson/) breaks down what sets the price of a wash, so you can weigh it against the output the film is costing you. If your production has been trending down and you haven't had the panels washed this season, see our [Arizona solar panel cleaning guide](/guides/solar-panel-cleaning-arizona/) for the full picture, check out [solar panel cleaning](/solar-panel-cleaning/), or [get a quote](/quote/) and a local crew will look at your specific array.
 
 ## FAQ
 
