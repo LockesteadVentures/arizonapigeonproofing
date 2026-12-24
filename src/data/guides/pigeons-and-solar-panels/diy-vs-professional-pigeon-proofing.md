@@ -2,6 +2,7 @@
 title: "DIY vs. Professional Pigeon Proofing: An Honest Look"
 description: "Thinking about DIY solar panel bird proofing? Here's an honest breakdown of the real risks, real savings, and how to tell which one fits your roof."
 publishDate: 2026-08-20
+updatedDate: 2026-12-24
 draft: false
 ---
 
@@ -56,7 +57,7 @@ It can, depending on how you mount it. Fasteners or clips that penetrate the pan
 Listen at dawn — cooing and scratching sounds under the array, along with a buildup of droppings and nesting material (twigs, debris) visible from the ground with binoculars, both point to an established nest rather than casual roosting.
 
 **Is DIY mesh actually cheaper once you account for redos?**
-Sometimes, if the first install is done right. It's rarely cheaper if pigeons get back in and you're buying materials twice, especially once you factor in the time and roof-access risk of doing the job again.
+Sometimes, if the first install is done right. It's rarely cheaper if pigeons get back in and you're buying materials twice, especially once you factor in the time and roof-access risk of doing the job again. To price the professional side before you decide, run your array through our [pigeon proofing cost estimator](/pigeon-proofing-cost-estimator/). It builds the range from your panel count and pigeon activity, and published proofing work runs $750 to $2,500 depending on roof pitch, setup, and number of panels.
 
 ## Get a Straight Answer for Your Roof
 
