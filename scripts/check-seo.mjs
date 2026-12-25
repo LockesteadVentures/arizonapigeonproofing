@@ -49,6 +49,9 @@
 //     object, with dimensions and alt, not the default site hero: the
 //     city templates were the last indexable templates on string or
 //     default social images.
+// 21. Quote form accessibility round 2 stays in place on /quote/ and
+//     /contact/: every visible field carries an id with a matching
+//     explicit label, and the form status region announces atomically.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -410,6 +413,33 @@ try {
   if (!sitemapRedirect) fail("vercel.json", "missing permanent /sitemap.xml to /sitemap-index.xml redirect");
 } catch (e) {
   fail("vercel.json", `cannot verify sitemap redirect: ${e.message}`);
+}
+
+// 21: quote form accessibility round 2, on the two pages that carry the
+// form. The honeypot field (name="company") is hidden from assistive tech
+// on purpose and is exempt from the label rule.
+for (const { path, html } of pages) {
+  if (path !== "/quote/" && path !== "/contact/") continue;
+  const formMatch = html.match(/<form class="quote-form"[\s\S]*?<\/form>/);
+  if (!formMatch) {
+    fail(path, "quote form missing");
+    continue;
+  }
+  const formHtml = formMatch[0];
+  const labelFors = new Set([...formHtml.matchAll(/<label[^>]*\sfor="([^"]+)"/g)].map((m) => m[1]));
+  for (const m of formHtml.matchAll(/<(?:input|select|textarea)\s[^>]*>/g)) {
+    const tag = m[0];
+    const name = (tag.match(/\sname="([^"]+)"/) || [])[1] || "";
+    if (name === "company") continue;
+    const id = (tag.match(/\sid="([^"]+)"/) || [])[1];
+    if (!id) {
+      fail(path, `quote form field "${name}" has no id for its label`);
+      continue;
+    }
+    if (!labelFors.has(id)) fail(path, `quote form field "${name}" id "${id}" has no matching label for`);
+  }
+  if (!/<p class="form-status"[^>]*aria-live="polite"[^>]*aria-atomic="true"/.test(formHtml))
+    fail(path, "quote form status region must carry aria-live polite and aria-atomic true");
 }
 
 if (failures.length) {
