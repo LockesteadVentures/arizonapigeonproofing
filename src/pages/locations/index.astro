@@ -39,7 +39,11 @@ const breadcrumbSchema = {
         <h2>{REGIONS.tucson.name}</h2>
         <div class="city-grid">
           {liveCitiesByRegion("tucson").map((c) => (
-            <a class="city-card" href={`/pigeon-proofing-solar-panels/${c.slug}/`}>{c.name}</a>
+            <div class="city-block">
+              <p class="city-name">{c.name}</p>
+              <a class="city-card" href={`/pigeon-proofing-solar-panels/${c.slug}/`}>Pigeon Proofing in {c.name}</a>
+              <a class="city-card" href={`/solar-panel-cleaning/${c.slug}/`}>Solar Panel Cleaning in {c.name}</a>
+            </div>
           ))}
         </div>
       </div>
@@ -72,6 +76,8 @@ const breadcrumbSchema = {
   .region-block { margin-bottom: 2.5rem; }
   .region-block h2 { font-size: 1.3rem; margin-bottom: 1rem; }
   .city-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; }
+  .city-block { display: flex; flex-direction: column; gap: 0.45rem; }
+  .city-name { font-weight: 700; font-size: 0.95rem; margin: 0; }
   .city-card { display: inline-flex; align-items: center; min-height: 48px; padding: 0.8rem 1rem; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-weight: 600; font-size: 0.92rem; }
   .city-card:hover { border-color: var(--teal); color: var(--teal); }
   .soon-note { color: var(--text-dim); font-style: italic; }
