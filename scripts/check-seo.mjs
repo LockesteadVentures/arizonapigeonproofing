@@ -52,6 +52,11 @@
 // 21. Quote form accessibility round 2 stays in place on /quote/ and
 //     /contact/: every visible field carries an id with a matching
 //     explicit label, and the form status region announces atomically.
+// 22. Heading and landmark hygiene from the Dec 26 audit: footer column
+//     titles are labels, not headings (they were h2 on every page, and
+//     the only h2s on /quote/); the primary nav carries aria-label
+//     "Primary" so it is distinguishable from breadcrumb navs; city
+//     cross-link section titles are h2, not h3 under the FAQ h2.
 // 10. Technical defects found 2026-12-11 stay fixed: JSON-LD carries the
 //     fields its type needs, ids are unique, images carry alt, local assets
 //     exist, and no form defaults to GET (a failed script must not put lead
@@ -440,6 +445,20 @@ for (const { path, html } of pages) {
   }
   if (!/<p class="form-status"[^>]*aria-live="polite"[^>]*aria-atomic="true"/.test(formHtml))
     fail(path, "quote form status region must carry aria-live polite and aria-atomic true");
+}
+
+// 22: heading and landmark hygiene, on every built page. Footer column
+// titles render as <p class="footer-heading">, the header nav is the
+// labelled primary landmark, and city cross-link titles are h2.
+for (const { path, html } of pages) {
+  if (/<h2>\s*(?:Services|Locations|Company)\s*<\/h2>/.test(html))
+    fail(path, "footer column title is an h2; footer titles are labels, not headings");
+  if (!/<p class="footer-heading">Services<\/p>/.test(html))
+    fail(path, "footer column titles missing their label markup");
+  if (!/<nav class="main" aria-label="Primary">/.test(html))
+    fail(path, "primary nav landmark must carry aria-label Primary");
+  if (/<h3>\s*Also serving nearby\s*<\/h3>/.test(html) || /<h3>\s*Other service in /.test(html))
+    fail(path, "city cross-link section title is an h3; it is a top-level section and must be h2");
 }
 
 if (failures.length) {

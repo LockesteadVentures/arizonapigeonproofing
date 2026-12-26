@@ -313,7 +313,7 @@ const breadcrumbSchema = {
     <div class="wrap narrow">
       <div class="cross-links">
         <div>
-          <h3>Also serving nearby</h3>
+          <h2>Also serving nearby</h2>
           <div class="pill-row">
             {nearby.map((n) => (
               <a class="pill" href={`/${service.slug}/${n.slug}/`}>{n.name}</a>
@@ -321,7 +321,7 @@ const breadcrumbSchema = {
           </div>
         </div>
         <div>
-          <h3>Other service in {city.name}</h3>
+          <h2>Other service in {city.name}</h2>
           <a class="pill teal" href={`/${otherService.slug}/${city.slug}/`}>{otherService.name}</a>
         </div>
       </div>
@@ -384,7 +384,7 @@ const breadcrumbSchema = {
   .faq-pointer a { font-weight: 700; color: var(--teal); }
 
   .cross-links { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-  .cross-links h3 { font-size: 1rem; margin-bottom: 0.7rem; }
+  .cross-links h2 { font-size: 1rem; margin-bottom: 0.7rem; }
   .pill-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .pill { display: inline-block; padding: 0.4rem 0.9rem; border-radius: 99px; border: 1px solid var(--border); background: var(--surface); font-size: 0.85rem; }
   .pill:hover { border-color: var(--teal); color: var(--teal); }

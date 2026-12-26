@@ -19,14 +19,14 @@ const year = new Date().getFullYear();
         <p class="tag">Solar panel bird proofing and cleaning, fulfilled by local Arizona crews.</p>
       </div>
       <div>
-        <h2>Services</h2>
+        <p class="footer-heading">Services</p>
         <ul>
           <li><a href="/pigeon-proofing-solar-panels/">Pigeon Proofing</a></li>
           <li><a href="/solar-panel-cleaning/">Solar Panel Cleaning</a></li>
         </ul>
       </div>
       <div>
-        <h2>Locations</h2>
+        <p class="footer-heading">Locations</p>
         <ul>
           <li><a href={`/locations/${REGIONS.tucson.slug}/`}>{REGIONS.tucson.name}</a></li>
           <li><a href="/locations/">{REGIONS.phoenix.name} (coming soon)</a></li>
@@ -34,7 +34,7 @@ const year = new Date().getFullYear();
         </ul>
       </div>
       <div>
-        <h2>Company</h2>
+        <p class="footer-heading">Company</p>
         <ul>
           <li><a href="/guides/">Resources</a></li>
           <li><a href="/about/">About</a></li>
@@ -56,7 +56,7 @@ const year = new Date().getFullYear();
   footer .logo .state { color: var(--teal); }
   footer .tag { color: var(--text-dim); font-size: 0.85rem; max-width: 32ch; margin: 0; }
   .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2rem; }
-  .footer-grid h2 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-dim); margin: 0 0 0.8rem; font-family: ui-monospace, monospace; font-weight: 700; }
+  .footer-grid .footer-heading { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-dim); margin: 0 0 0.8rem; font-family: ui-monospace, monospace; font-weight: 700; }
   .footer-grid ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0; }
   .footer-grid a { display: inline-flex; align-items: center; min-height: 48px; }
   .footer-grid a:hover { color: var(--teal); }
