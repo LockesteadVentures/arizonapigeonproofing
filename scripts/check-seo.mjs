@@ -453,9 +453,9 @@ for (const { path, html } of pages) {
 for (const { path, html } of pages) {
   if (/<h2>\s*(?:Services|Locations|Company)\s*<\/h2>/.test(html))
     fail(path, "footer column title is an h2; footer titles are labels, not headings");
-  if (!/<p class="footer-heading">Services<\/p>/.test(html))
+  if (!/<p class="footer-heading"[^>]*>Services<\/p>/.test(html))
     fail(path, "footer column titles missing their label markup");
-  if (!/<nav class="main" aria-label="Primary">/.test(html))
+  if (!/<nav class="main"[^>]*aria-label="Primary"/.test(html))
     fail(path, "primary nav landmark must carry aria-label Primary");
   if (/<h3>\s*Also serving nearby\s*<\/h3>/.test(html) || /<h3>\s*Other service in /.test(html))
     fail(path, "city cross-link section title is an h3; it is a top-level section and must be h2");
