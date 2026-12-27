@@ -461,6 +461,21 @@ for (const { path, html } of pages) {
     fail(path, "city cross-link section title is an h3; it is a top-level section and must be h2");
 }
 
+// 23: city photo weight budget. The two shared city photo components cap
+// generated variant quality at 70 and widths at 1140, after the Dec 27, 2026
+// audit found 1140w JPG and WebP variants at 195 to 218 KB on cleaning city
+// pages with no quality cap set. Source check, like the vercel.json guard.
+try {
+  const { readFileSync: readSrc } = await import("node:fs");
+  for (const comp of ["src/components/PigeonPhoto.astro", "src/components/CleaningPhoto.astro"]) {
+    const src = readSrc(comp, "utf8");
+    if (!src.includes("quality={70}")) fail(comp, "city photo Picture must cap quality at 70 (Dec 27 weight budget)");
+    if (!src.includes("widths={[480, 760, 1140]}")) fail(comp, "city photo Picture widths must stay [480, 760, 1140]");
+  }
+} catch (e) {
+  fail("scripts/check-seo.mjs", "cannot verify city photo weight budget: " + e.message);
+}
+
 if (failures.length) {
   console.error(`\nSEO checks FAILED (${failures.length}):`);
   for (const f of failures) console.error("  - " + f);
