@@ -6,6 +6,23 @@
 // FAQ answers here render visibly and in FAQPage schema from the same array.
 
 export const CITY_SERVICE_EXTRAS = {
+  "pigeon-proofing-solar-panels/oro-valley": {
+    sections: [
+      {
+        heading: "Pigeon control for solar homes in Oro Valley",
+        paragraphs: [
+          "Homeowners searching for pigeon control in Oro Valley usually mean one thing: the birds under the panels have to go, and they have to stay gone. For a solar home, control is exclusion. We clear the nests and droppings from under the array, sanitize the space, and fit stainless mesh around the full perimeter, so pigeons lose the sheltered gap they came for.",
+          "That is different from trapping or treating a whole property for birds, and we do not claim those services. If pigeons are roosting on a patio cover away from the array, or on a roof without panels, mesh on the array will not solve that part. What it does solve is the part that damages panels and wiring: nesting, droppings, and repeat roosting in the space under the panels. In Rancho Vistoso and Sun City Oro Valley, where single story rooflines put that gap close to patios and driveways, closing it is usually the whole job.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is pigeon proofing the same as pigeon control in Oro Valley?",
+        a: "For a solar home, mostly yes. Pigeon control here means removing the nests and droppings already under the array and sealing the gap with stainless mesh so the birds cannot return. It does not mean trapping or a property wide pest treatment. If the birds are only under your panels, proofing is the control step that lasts.",
+      },
+    ],
+  },
   "solar-panel-cleaning/oro-valley": {
     seo: {
       title: "Solar Panel Cleaning in Oro Valley and Rancho Vistoso",
