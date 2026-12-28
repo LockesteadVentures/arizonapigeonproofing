@@ -52,6 +52,11 @@
 // 21. Quote form accessibility round 2 stays in place on /quote/ and
 //     /contact/: every visible field carries an id with a matching
 //     explicit label, and the form status region announces atomically.
+// 24. Redirect integrity from the Dec 28, 2026 audit: no vercel.json
+//     redirect destination is itself a redirect source (no chains in
+//     repo controlled config), every destination resolves to a built
+//     page or an emitted file, and no built page links to a redirect
+//     source instead of linking the destination directly.
 // 22. Heading and landmark hygiene from the Dec 26 audit: footer column
 //     titles are labels, not headings (they were h2 on every page, and
 //     the only h2s on /quote/); the primary nav carries aria-label
@@ -474,6 +479,33 @@ try {
   }
 } catch (e) {
   fail("scripts/check-seo.mjs", "cannot verify city photo weight budget: " + e.message);
+}
+
+// 24: redirect integrity. Repo controlled redirects must land in one
+// hop: a destination that is itself a source is a chain, a destination
+// that is not a built page or an emitted file is a dead end, and an
+// internal link to a source makes every visitor pay the hop.
+try {
+  const vercelConfig24 = JSON.parse(readFileSync("vercel.json", "utf8"));
+  const redirects24 = vercelConfig24.redirects || [];
+  const sources24 = new Set(redirects24.map((r) => r.source));
+  const norm24 = (u) => (u.endsWith("/") ? u : u + "/");
+  for (const r of redirects24) {
+    if (!r.destination.startsWith("/")) continue;
+    if (sources24.has(r.destination) || sources24.has(r.destination.replace(/\/$/, "")))
+      fail("vercel.json", `redirect destination ${r.destination} is itself a redirect source (chain)`);
+    const asPage = sitemapUrls.has("https://www.arizonapigeonproofing.com" + norm24(r.destination));
+    const asFile = existsSync(join(DIST, r.destination.replace(/^\//, "")));
+    if (!asPage && !asFile)
+      fail("vercel.json", `redirect destination ${r.destination} is not a built page or emitted file`);
+  }
+  for (const { path, html } of pages) {
+    for (const m of html.matchAll(/href="(\/[^"#]*)"/g)) {
+      if (sources24.has(m[1])) fail(path, `internal link points at redirect source ${m[1]}; link the destination directly`);
+    }
+  }
+} catch (e) {
+  fail("vercel.json", `cannot verify redirect integrity: ${e.message}`);
 }
 
 if (failures.length) {
