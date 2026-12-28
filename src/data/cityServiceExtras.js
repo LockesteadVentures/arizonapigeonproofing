@@ -212,4 +212,21 @@ export const CITY_SERVICE_EXTRAS = {
       },
     ],
   },
+  "pigeon-proofing-solar-panels/tucson": {
+    sections: [
+      {
+        heading: "Roof types change the mesh fit in Tucson",
+        paragraphs: [
+          "Tucson arrays sit on curved S-tile, flat concrete tile, foam coated flat roofs, and low pitch patio sections, sometimes two or three of those on one house. The mesh job changes with each one. On S-tile the bottom edge is worked into the tile wave so no crescent opening is left at the low points. On foam, nothing can be fastened into the coating, so the clip to frame method is what protects the waterproofing.",
+          "Our guide to <a href=\"/guides/pigeons-and-solar-panels/tucson-roof-types-bird-mesh/\">bird mesh on Tucson roof types</a> walks through each surface, including mixed roofs and parapet sections. If you know your roof type, name it in the quote form. It is one of the details that sets the fitting time before the crew arrives.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does my Tucson roof type change how bird mesh is fitted?",
+        a: "Yes. The mesh and clips are the same, but the fit follows the roof. S-tile needs the mesh worked into its curved profile, flat foam roofs need a taller seal with no fasteners in the coating, and low pitch sections are sealed as their own sections. Mixed roofs get each section fitted on its own profile.",
+      },
+    ],
+  },
 };

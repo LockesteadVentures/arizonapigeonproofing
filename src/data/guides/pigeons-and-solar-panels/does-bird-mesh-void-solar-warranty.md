@@ -14,7 +14,7 @@ That sounds less tidy than a blanket yes or no. It is the useful answer, because
 
 Different documents may cover the panels, racking, roof work, and installation labor. Do not assume a panel warranty answers every part of the question. Check who issued each warranty and what work by another contractor it allows.
 
-In the rail mounted scope described on our Tucson page, stainless mesh clips to the mounting rails around the array rather than being drilled into the roof. Confirm in the written scope whether anything touches a panel surface. That avoids panel penetrations, but the racking and workmanship terms still need checking.
+In the rail mounted scope described on our Tucson page, stainless mesh clips to the mounting rails around the array rather than being drilled into the roof. Confirm in the written scope whether anything touches a panel surface. That avoids panel penetrations, but the racking and workmanship terms still need checking. The roof surface under the array matters as well, because the mesh follows it without penetrating it: [bird mesh on Tucson roof types](/guides/pigeons-and-solar-panels/tucson-roof-types-bird-mesh/) covers tile, foam, and flat roofs.
 
 Look for terms about modification, attachments, added loads, and work performed by someone other than the installer. If the wording is unclear, ask the warranty provider about the exact clip and rail method rather than asking about bird mesh in general.
 
@@ -61,3 +61,4 @@ HOA architectural rules vary by community and can change over time, so this isn'
 ## Next step
 
 Read [solar panel pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) and, if birds are already present, [what to do first](/guides/pigeons-and-solar-panels/pigeons-under-solar-panels-what-to-do/). Pigeon proofing is published at $750 to $2,500 depending on roof pitch, setup, and number of panels. Use the [cost estimator](/pigeon-proofing-cost-estimator/) for planning, then [request a quote by form](/quote/). Bring your warranty questions to that conversation before approving work.
+

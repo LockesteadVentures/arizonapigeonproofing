@@ -27,7 +27,7 @@ This is mesh custom-cut and clipped to the panel's own mounting rails, not drape
 
 It also doesn't block airflow the way people worry it might. The mesh sits at the edge of the gap, not across the underside of the panel, so the ventilation path that keeps panels cool stays open — see whether [bird mesh voids your solar warranty](/guides/pigeons-and-solar-panels/does-bird-mesh-void-solar-warranty/) if that's on your mind.
 
-The honest tradeoff: it's the most expensive option here, and doing it correctly — measuring the rail profile, cutting mesh without gaps at the corners, securing it so monsoon wind doesn't work it loose — isn't a weekend project for most homeowners. It either goes right the first time or needs redoing. See our comparison of [DIY vs. professional pigeon proofing](/guides/pigeons-and-solar-panels/diy-vs-professional-pigeon-proofing/) if you're weighing whether to tackle it yourself.
+The honest tradeoff: it's the most expensive option here, and doing it correctly — measuring the rail profile, cutting mesh without gaps at the corners, securing it so monsoon wind doesn't work it loose — isn't a weekend project for most homeowners. It either goes right the first time or needs redoing. See our comparison of [DIY vs. professional pigeon proofing](/guides/pigeons-and-solar-panels/diy-vs-professional-pigeon-proofing/) if you're weighing whether to tackle it yourself. The roof under the array changes the fitting work, too: mesh on curved S-tile has to follow the tile wave, and a raised array on a flat foam roof leaves a taller gap to seal. [Bird mesh on Tucson roof types](/guides/pigeons-and-solar-panels/tucson-roof-types-bird-mesh/) covers how the fit changes on tile, foam, and flat roofs.
 
 ## Plastic spikes
 
@@ -67,3 +67,4 @@ You can, but stacking weak deterrents doesn't add up to a strong one. None seal 
 
 **Does mesh installation affect how my panels are cleaned or maintained?**
 No. Properly fitted mesh sits at the rail edge and doesn't interfere with cleaning or maintenance access.
+
