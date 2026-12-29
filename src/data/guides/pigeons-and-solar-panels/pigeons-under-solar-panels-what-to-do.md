@@ -68,7 +68,7 @@ There is one exception to think through. If the glass is heavily fouled right no
 
 ## Your decision in one pass
 
-If birds are only visiting, monitor the edges and consider proofing before they settle. If birds enter the same gap repeatedly, get the underside checked. If you see nesting material or heavy accumulation, plan on removal before mesh and leave the dried material alone until the right method is in place.
+If birds are only visiting, monitor the edges and consider proofing before they settle. If the array itself is new, [new solar pigeon prevention](/guides/pigeons-and-solar-panels/new-solar-panels-pigeon-prevention-tucson/) covers sealing it before the first pair ever claims the gap. If birds enter the same gap repeatedly, get the underside checked. If you see nesting material or heavy accumulation, plan on removal before mesh and leave the dried material alone until the right method is in place.
 
 We serve the Tucson Metro today. Send the details through the [quote form](/quote/) and include what you saw from the ground. That is enough to start.
 
