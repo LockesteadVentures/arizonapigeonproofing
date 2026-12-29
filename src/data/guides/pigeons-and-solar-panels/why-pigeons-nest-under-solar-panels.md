@@ -39,7 +39,7 @@ If you're not sure whether birds have already found your roof, our guide on [the
 
 ## The straightforward fix
 
-Custom-fit stainless mesh around the edge of the array closes off the gap while leaving the airflow the panels need. It's a one-time install, not a recurring chore, and it's the difference between a roof that never gets a nesting problem and one that does it every spring. See how [pigeon proofing for solar panels](/pigeon-proofing-solar-panels/) works, or [get a quote](/quote/) for your specific roof — most Tucson Metro jobs are quoted within 24-48 hours and finished the same day.
+Custom-fit stainless mesh around the edge of the array closes off the gap while leaving the airflow the panels need. It's a one-time install, not a recurring chore, and it's the difference between a roof that never gets a nesting problem and one that does it every spring. When that pressure peaks and when it eases is mapped in our [Tucson pigeon nesting season guide](/guides/pigeons-and-solar-panels/pigeon-nesting-season-tucson/). See how [pigeon proofing for solar panels](/pigeon-proofing-solar-panels/) works, or [get a quote](/quote/) for your specific roof — most Tucson Metro jobs are quoted within 24-48 hours and finished the same day.
 
 ## FAQ
 
