@@ -52,4 +52,4 @@ Generally no — small, everyday amounts on hard surfaces are a cleaning issue, 
 
 ## Next step
 
-For a Tucson roof where pigeons are the source, removing the accumulation only helps for long if the nesting space is closed afterward. See [pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) or [get a quote by form](/quote/).
+For a Tucson roof where pigeons are the source, removing the accumulation only helps for long if the nesting space is closed afterward. [Pigeon proofing for solar panels](/pigeon-proofing-solar-panels/) is how that space gets closed: fitted mesh around the full perimeter of the array, so birds cannot get back under the panels to nest. See [pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) or [get a quote by form](/quote/).
