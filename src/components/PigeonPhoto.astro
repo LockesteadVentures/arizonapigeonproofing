@@ -8,16 +8,41 @@ import meshCorner from "../assets/pigeon-proofing-mesh-corner.jpg";
 import tucson from "../assets/pigeon-proofing-tucson.jpg";
 import casasAdobes from "../assets/pigeon-proofing-casas-adobes.jpg";
 import marana from "../assets/pigeon-proofing-marana.jpg";
+import catalinaFoothills from "../assets/pigeon-proofing-catalina-foothills.jpg";
+import saddlebrooke from "../assets/pigeon-proofing-saddlebrooke.jpg";
+import tanqueVerde from "../assets/pigeon-proofing-tanque-verde.jpg";
+import sahuarita from "../assets/pigeon-proofing-sahuarita.jpg";
+import greenValley from "../assets/pigeon-proofing-green-valley.jpg";
+import vail from "../assets/pigeon-proofing-vail.jpg";
+import southTucson from "../assets/pigeon-proofing-south-tucson.jpg";
+import flowingWells from "../assets/pigeon-proofing-flowing-wells.jpg";
+import ritaRanch from "../assets/pigeon-proofing-rita-ranch.jpg";
+import coronaDeTucson from "../assets/pigeon-proofing-corona-de-tucson.jpg";
+import pictureRocks from "../assets/pigeon-proofing-picture-rocks.jpg";
 
 // Unique illustrative scenes for the hub and Oro Valley (Dec 11, 2026).
 // Generated atmosphere only: not a customer job or crew. Mesh is shown as a
 // skirt wrapping the full array perimeter. Keyed by URL, template untouched.
 // Dec 12 additions: Tucson secondary, Casas Adobes, Marana. Same rules.
+// Dec 30 close-out: the remaining 11 pigeon cities, each briefed from its own
+// page copy and visually checked. Every pigeon city now serves its own photo;
+// the shared photo remains only as a fallback for an unkeyed slug.
 const CITY_PHOTOS = {
   "oro-valley": { photo: oroValley, alt: "Pigeons walking, perching and landing outside black stainless mesh fitted around the full perimeter of a tile-roof solar array in Oro Valley, Arizona" },
   tucson: { photo: tucson, alt: "Two pigeons on terracotta tile outside black wire mesh closing the gap under a rooftop solar array in Tucson, Arizona" },
   "casas-adobes": { photo: casasAdobes, alt: "Two pigeons on a shingle roof outside black wire mesh fitted around the perimeter of a solar array in Casas Adobes, Arizona" },
   marana: { photo: marana, alt: "Two pigeons on a tan tile roof outside black wire mesh closing the gap under a solar array in Marana, Arizona" },
+  "catalina-foothills": { photo: catalinaFoothills, alt: "Two pigeons on a terracotta tile roof outside black stainless mesh fitted around the full perimeter of a solar array, with saguaros and the Santa Catalina Mountains behind the home in Catalina Foothills, Arizona" },
+  saddlebrooke: { photo: saddlebrooke, alt: "Two pigeons on a flat tile roof outside black stainless mesh fitted around the full perimeter of a solar array, with a golf fairway and the Santa Catalina foothills behind the home in SaddleBrooke, Arizona" },
+  "tanque-verde": { photo: tanqueVerde, alt: "Two pigeons on a terracotta tile roof outside black wire mesh fitted around the full perimeter of a solar array, with a horse corral and the Rincon Mountains behind the home in Tanque Verde, Arizona" },
+  sahuarita: { photo: sahuarita, alt: "Two pigeons on a tan tile roof outside black stainless mesh fitted around the full perimeter of a solar array, with mesquite trees and a community lake behind the street in Sahuarita, Arizona" },
+  "green-valley": { photo: greenValley, alt: "Two pigeons on a flat tile roof outside black stainless mesh fitted around the full perimeter of a solar array, with a golf fairway behind the home in Green Valley, Arizona" },
+  vail: { photo: vail, alt: "Two pigeons on a terracotta tile roof outside black stainless mesh fitted around the full perimeter of a solar array, with preserved desert at the edge of the lot in Vail, Arizona" },
+  "south-tucson": { photo: southTucson, alt: "Two pigeons on a shingle roof outside black wire mesh fitted around the full perimeter of a solar array, with a mesquite tree and an older neighborhood behind the home in South Tucson, Arizona" },
+  "flowing-wells": { photo: flowingWells, alt: "Two pigeons on a low-pitch shingle roof outside black stainless mesh fitted around the full perimeter of a solar array, with mature shade trees in the gravel yard of a mid-century ranch home in Flowing Wells, Arizona" },
+  "rita-ranch": { photo: ritaRanch, alt: "Two pigeons on a tan tile roof outside black stainless mesh fitted around the full perimeter of a solar array, with a newer subdivision street and open desert behind the home in Rita Ranch, Arizona" },
+  "corona-de-tucson": { photo: coronaDeTucson, alt: "Two pigeons on a terracotta tile roof outside black stainless mesh fitted around the full perimeter of a solar array, with the Santa Rita Mountain foothills behind the neighborhood in Corona de Tucson, Arizona" },
+  "picture-rocks": { photo: pictureRocks, alt: "Two pigeons on a terracotta tile roof outside black stainless mesh fitted around the full perimeter of a solar array, with a dirt road and dense saguaro desert around the ranchette in Picture Rocks, Arizona" },
 };
 const parts = Astro.url.pathname.split("/").filter(Boolean);
 const isHub = parts.length === 1;
