@@ -2,7 +2,7 @@
 title: "Solar Panel Maintenance Checklist for Tucson, Arizona Homes"
 description: "A Tucson solar panel maintenance checklist for before and after monsoon: monitoring, pigeon signs, storm checks, and what to leave to a pro."
 publishDate: 2026-08-20
-updatedDate: 2026-12-11
+updatedDate: 2027-01-02
 draft: false
 ---
 
@@ -85,7 +85,7 @@ Shade is one of the few items on this checklist a homeowner can usually manage w
 
 ## Professional inspection
 
-Everything above is homeowner level: a look, a listen, and a check of an app. There is no single inspection cadence in this guide. Your manufacturer and installer documents, the age and condition of the system, and what your ground checks turn up should set the timing.
+Everything above is homeowner level: a look, a listen, and a check of an app. There is no single inspection cadence in this guide. Your manufacturer and installer documents, the age and condition of the system, and what your ground checks turn up should set the timing. For the full list of what a professional visit should cover, from soiling and mesh condition to storm damage, see [what a professional solar inspection includes](/guides/solar-panel-maintenance-arizona/what-a-professional-solar-inspection-includes/).
 
 - [ ] **When a professional visit is due or a check raises a question,** ask what the visit covers. Do not assume a cleaning includes a close look at mounting, mesh, or panel condition unless the crew says so.
 - [ ] **Ask for before-and-after photos** of the inspection, not just a verbal "looks fine."
@@ -124,3 +124,4 @@ Most of it, yes. The app check, perimeter walk, shade notes, and record keeping 
 ## Next step
 
 If the checklist turned up droppings, nesting material, or birds slipping under an edge, start with [pigeon proofing in Tucson](/pigeon-proofing-solar-panels/tucson/) rather than another wash. If the glass is simply carrying dust and pollen film, see [solar panel cleaning](/solar-panel-cleaning/). You can also read the [Solar Panel Maintenance in Arizona hub](/guides/solar-panel-maintenance-arizona/) for the related guides. When you want your own array priced, use the [quote form](/quote/) and mention what the checklist showed.
+

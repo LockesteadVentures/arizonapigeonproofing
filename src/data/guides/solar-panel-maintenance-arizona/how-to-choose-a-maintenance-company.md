@@ -2,7 +2,7 @@
 title: "How to Choose a Solar Panel Maintenance Company in Arizona"
 description: "Learn how to choose a solar panel maintenance company in Arizona: what to ask about cleaning methods, bird-proofing, pricing, and reviews before you hire."
 publishDate: 2026-08-20
-updatedDate: 2026-12-11
+updatedDate: 2027-01-02
 draft: false
 ---
 
@@ -53,7 +53,7 @@ Some answers should close the conversation, not just raise an eyebrow:
 
 ## What to do with this checklist
 
-Whichever company you choose, hold them to these five things: Arizona-specific experience, a deionized-water process, clarity on whether they cover both cleaning and bird-proofing, a firm written quote for your array, and a 24-48 hour response time. If you'd rather skip the vetting process and start with a company built around exactly this standard, [request a quote](/quote/) and a local crew will look at your specific setup, whether the answer turns out to be [bird-proofing](/pigeon-proofing-solar-panels/), [cleaning](/solar-panel-cleaning/), or both. For the full picture on maintaining a system in Arizona's climate, see our [hub guide](/guides/solar-panel-maintenance-arizona/).
+Whichever company you choose, hold them to these five things: Arizona-specific experience, a deionized-water process, clarity on whether they cover both cleaning and bird-proofing, a firm written quote for your array, and a 24-48 hour response time. If you'd rather skip the vetting process and start with a company built around exactly this standard, [request a quote](/quote/) and a local crew will look at your specific setup, whether the answer turns out to be [bird-proofing](/pigeon-proofing-solar-panels/), [cleaning](/solar-panel-cleaning/), or both. When the job is an inspection rather than a wash, hold the crew to [what a professional solar inspection includes](/guides/solar-panel-maintenance-arizona/what-a-professional-solar-inspection-includes/) so the visit covers soiling, mesh condition, and storm damage, not just a glance from the ladder. For the full picture on maintaining a system in Arizona's climate, see our [hub guide](/guides/solar-panel-maintenance-arizona/).
 
 ## FAQ
 
@@ -68,3 +68,4 @@ A company with a real process should be able to quote your specific array within
 
 **What's the difference between deionized water and tap water for cleaning panels?**
 Deionized water has minerals removed, so it evaporates without leaving spots or mineral film. Tap water can leave a hazy residue behind as it dries.
+
