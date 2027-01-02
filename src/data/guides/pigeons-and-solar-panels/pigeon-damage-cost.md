@@ -2,6 +2,7 @@
 title: "How Much Does Pigeon Damage Cost Solar Panel Owners?"
 description: "Pigeon damage solar panel cost ranges from minor output loss to costly wiring, roof, and warranty problems. See what actually breaks and why it adds up."
 publishDate: 2026-08-20
+updatedDate: 2027-01-02
 draft: false
 ---
 
@@ -25,7 +26,7 @@ Pigeon droppings are acidic, and a heavy, sustained deposit sitting on roofing m
 
 ## Insurance and warranty complications
 
-Panel manufacturers generally exclude damage caused by pests or lack of maintenance from their warranty coverage, and homeowners insurance carriers can treat a known, unaddressed pigeon infestation as a maintenance failure rather than a covered loss. Every policy and every warranty is different, and this isn't legal or insurance advice — confirm your specific coverage with your carrier and the panel manufacturer's documentation. But the pattern is common enough to matter: damage that could have been prevented is damage an insurer or manufacturer may not pay to fix.
+Panel manufacturers generally exclude damage caused by pests or lack of maintenance from their warranty coverage, and homeowners insurance carriers can treat a known, unaddressed pigeon infestation as a maintenance failure rather than a covered loss. Every policy and every warranty is different, and this isn't legal or insurance advice — confirm your specific coverage with your carrier and the panel manufacturer's documentation. But the pattern is common enough to matter: damage that could have been prevented is damage an insurer or manufacturer may not pay to fix. Our guide to [whether home insurance covers pigeon damage to solar panels](/guides/pigeons-and-solar-panels/does-insurance-cover-pigeon-damage-solar-panels/) goes deeper on the policy wording to check and the documentation to gather before you call your carrier.
 
 ## Why prevention costs less than the damage it prevents
 
@@ -46,3 +47,4 @@ Sometimes, sometimes not. Insurers can treat a known, unaddressed infestation di
 Get the array inspected and proofed before the next nesting cycle. Removing existing nests and sealing the gap is a one-time job, not an ongoing cost.
 
 If you're seeing pigeons around your panels, don't wait for a wiring fault to force the issue. Our [pigeon proofing service](/pigeon-proofing-solar-panels/) removes existing nests and seals the array with custom-fit stainless mesh, and you can [get a quote](/quote/) with a turnaround of 24-48 hours and a quote based on your roof and the damage found, not a flat rate. For the full picture on pigeons and solar panels, see our [complete guide](/guides/pigeons-and-solar-panels/).
+
